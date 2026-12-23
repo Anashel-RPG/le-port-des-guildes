@@ -59,4 +59,4 @@ Unity에서 프로젝트를 닫고 폴더 최상위에서 다음 명령을 실�
 
 ## 앱으로 만들기
 
-Unity에서 **File → Build Profiles**를 엽니다. 플랫폼을 고르고 내 장면을 목록 맨 위에 둔 뒤 Build를 눌러 빈 폴더를 선택합니다. 도우미에게 맡겨도 됩니다.
+`python3 Outils/atelier.py construire --scene Assets/MonJeu/Atelier.unity --lancer`를 실행합니다. Unity가 뒤에서 작업한 뒤 게임이 열립니다. 플랫폼을 고르려면 `--pour windows`나 `--pour mac`을 덧붙이세요. 플레이할 수 있는 사본은 Jeu/Sorties에 있습니다.

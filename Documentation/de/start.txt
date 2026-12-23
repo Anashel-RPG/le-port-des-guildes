@@ -6,7 +6,7 @@ Halte dreimal an, um mir das Ergebnis zu zeigen und meine Zustimmung einzuholen.
 
 1. Zeige mir vor dem Bauen das Referenzbild, einen Plan des Raums und den Weg vom Kai aus. Erkläre, was ich tun kann. Wenn ich einen anderen Ort vorgeschlagen habe, passe Plan und Tests an meine Idee an.
 
-2. Lass mich das Modell in Unity spielen. Prüfe, dass ich eintreten, handeln und zum Ausgangspunkt zurückkehren kann, ohne dass die Kamera hängen bleibt. Gib mir die Steuerung und zeige mir, was getestet wurde.
+2. Öffne das Modell, damit ich es spielen kann. Prüfe, dass ich eintreten, handeln und zum Ausgangspunkt zurückkehren kann, ohne dass die Kamera hängen bleibt. Gib mir die Steuerung und zeige mir, was getestet wurde.
 
 3. Stelle Materialien, Licht und Schatten fertig. Vergleiche das Ergebnis aus demselben Blickwinkel mit unserer Referenz. Zeige mir auch die Gegenansicht und die Aktion in Bewegung.
 

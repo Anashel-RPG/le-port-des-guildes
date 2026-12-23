@@ -6,7 +6,7 @@ Stop three times to show me the result and get my approval. Wait for my answer e
 
 1. Before building, show me the reference image, a plan of the room and the path from the quay. Explain what I will be able to do. If I suggested another place, adapt the plan and the tests to my idea.
 
-2. Let me play the mock-up in Unity. Check that I can enter, act and return to the starting point without blocking the camera. Give me the controls and show me what was tested.
+2. Open the mock-up so I can play it. Check that I can enter, act and return to the starting point without blocking the camera. Give me the controls and show me what was tested.
 
 3. Finish the materials, the light and the shadows. Compare the result with our reference from the same angle. Show me the reverse view and the action in motion too.
 

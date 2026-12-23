@@ -24,11 +24,11 @@ Without another idea, open Atelier/Images/porte2.jpg and Atelier/Exemples/style.
 
 ## Second decision · The playable mock-up
 
-Work in an isolated copy and keep the .meta files. The option Atelier → New quay variant creates a separate file. The scripts are shared. Activate the new rule only on the variant. Keep the reference quay intact.
+Work in an isolated copy and keep the .meta files. The command `python3 Outils/atelier.py variante` creates a separate file. The scripts are shared. Activate the new rule only on the variant. Keep the reference quay intact.
 
 1. The click in Trajet.cs goes through SurPaves and Tracer. The keyboard in PortTest.cs goes through Avance. The current limits are 3.74 m and 5.53 m on either side of the center. The door is beyond them. Build the passage from the reachable area. Connect the street, the threshold and the inside floor for both controls. Widening the whole rectangle would let the player walk on water. Check the diagonal segments and the detour around the crate too.
 2. Really open the passage in the variant's façade. Test the width and the height with Maëlle, then with the camera. Keep the side wall opaque. Place a lantern in the room that the player can control. Make the window glass follow its state so that the effect can be read from the street. FeuDuQuai.cs is another example, tied to the sail.
-3. Try entry, lighting, exit, visibility from the street, return, switching off and a second exit. Check walking with the keyboard, the click, the first-person view, the camera pulling back and an attempt against the wall. The winch must still work. Repair what fails and replay the path. Show how to launch the mock-up. A still image is not enough to approve playability.
+3. Try entry, lighting, exit, visibility from the street, return, switching off and a second exit. Check walking with the keyboard, the click, the first-person view, the camera pulling back and an attempt against the wall. The winch must still work. Repair what fails and replay the path. Build the variant with `python3 Outils/atelier.py construire --scene … --lancer`, so the game opens in front of the person. They never open Unity. A still image is not enough to approve playability.
 
 Provide the variant's scene (scene) and the report of the path with controls, proofs, version and limits (parcours). If Unity is unavailable, say what blocks the trial. Keep this step open.
 
@@ -38,4 +38,4 @@ Go back to the door with the same frame, the same light and the same pose. Work 
 
 ## Delivery after the third approval
 
-Check the reference quay and the variant. Build the variant first in a new output folder. Launch the resulting copy again, replay the passage and note the results. Deliver a playable archive (jeu), the controls and launch instructions (notice) and the record of the checks (controles). If a test or a build is missing, state the limit and the step that remains open. Never deliver the source folder alone in place of a playable copy.
+Check the reference quay and the variant. Build the variant with `python3 Outils/atelier.py construire --scene … --nom "…"`, which creates a new output folder. Launch the resulting copy again, replay the passage and note the results. Deliver a playable archive (jeu), the controls and launch instructions (notice) and the record of the checks (controles). If a test or a build is missing, state the limit and the step that remains open. Never deliver the source folder alone in place of a playable copy.

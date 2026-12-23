@@ -6,7 +6,7 @@ Pare três vezes para me mostrar o resultado e obter a minha aprovação. Espere
 
 1. Antes de construir, me mostre a imagem de referência, uma planta do cômodo e o trajeto a partir do cais. Explique o que vou poder fazer. Se eu tiver proposto outro lugar, adapte a planta e os testes à minha ideia.
 
-2. Me deixe jogar a maquete no Unity. Verifique que posso entrar, agir e voltar ao ponto de partida sem bloquear a câmera. Me dê os comandos e me mostre o que foi testado.
+2. Abra a maquete para eu jogar. Verifique que posso entrar, agir e voltar ao ponto de partida sem bloquear a câmera. Me dê os comandos e me mostre o que foi testado.
 
 3. Termine os materiais, a luz e as sombras. Compare o resultado com a nossa referência do mesmo ângulo. Me mostre também a vista inversa e a ação em movimento.
 

@@ -59,4 +59,4 @@ A [ficha do Blender](../../Outils/BLENDER.md) explica como recalcular as sombras
 
 ## Criar um aplicativo
 
-No Unity, abra **File → Build Profiles**. Escolha a sua plataforma, coloque a sua cena no topo da lista, clique em Build e selecione uma pasta vazia. Você também pode pedir ao seu assistente que cuide disso.
+Execute `python3 Outils/atelier.py construire --scene Assets/MonJeu/Atelier.unity --lancer`. O Unity trabalha em segundo plano e depois o jogo se abre. Acrescente `--pour windows` ou `--pour mac` para escolher a plataforma. A cópia jogável fica em Jeu/Sorties.

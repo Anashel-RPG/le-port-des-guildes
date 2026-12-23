@@ -59,4 +59,4 @@ Unityでプロジェクトを閉じ、フォルダーの最上位で次のコマ
 
 ## アプリを作る
 
-Unityで **File → Build Profiles** を開きます。プラットフォームを選び、自分のシーンを一覧の先頭に置き、Buildを押して空のフォルダーを選びます。アシスタントに任せることもできます。
+`python3 Outils/atelier.py construire --scene Assets/MonJeu/Atelier.unity --lancer` を実行します。Unityが裏側で作業し、終わるとゲームが開きます。プラットフォームを選ぶには `--pour windows` か `--pour mac` を付けます。遊べるコピーはJeu/Sortiesにできます。

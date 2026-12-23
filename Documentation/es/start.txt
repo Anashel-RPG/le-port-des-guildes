@@ -6,7 +6,7 @@ Detente tres veces para mostrarme el resultado y obtener mi aprobación. Espera 
 
 1. Antes de construir, muéstrame la imagen de referencia, un plano de la habitación y el recorrido desde el muelle. Explica qué podré hacer. Si propuse otro lugar, adapta el plano y las pruebas a mi idea.
 
-2. Déjame jugar la maqueta en Unity. Comprueba que puedo entrar, actuar y volver al punto de partida sin bloquear la cámara. Dame los controles y muéstrame lo que se probó.
+2. Abre la maqueta para que pueda jugarla. Comprueba que puedo entrar, actuar y volver al punto de partida sin bloquear la cámara. Dame los controles y muéstrame lo que se probó.
 
 3. Termina los materiales, la luz y las sombras. Compara el resultado con nuestra referencia desde el mismo ángulo. Muéstrame también la vista inversa y la acción en movimiento.
 

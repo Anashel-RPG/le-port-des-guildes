@@ -6,7 +6,7 @@ Arrête-toi trois fois pour me montrer le résultat et obtenir mon accord. Atten
 
 1. Avant de construire, montre-moi l’image de référence, un plan de la pièce et le trajet depuis le quai. Explique ce que je pourrai faire. Si j’ai proposé un autre lieu, adapte le plan et les essais à mon idée.
 
-2. Fais-moi jouer la maquette dans Unity. Vérifie que je peux entrer, agir et revenir au point de départ sans bloquer la caméra. Donne-moi les commandes et montre-moi ce qui a été testé.
+2. Ouvre la maquette pour que je puisse y jouer. Vérifie que je peux entrer, agir et revenir au point de départ sans bloquer la caméra. Donne-moi les commandes et montre-moi ce qui a été testé.
 
 3. Termine les matières, la lumière et les ombres. Compare le résultat à notre référence sous le même angle. Montre-moi aussi la vue inverse et l’action en mouvement.
 

@@ -59,4 +59,4 @@ Das [Blender-Blatt](../../Outils/BLENDER.md) erklärt, wie du die Schatten nach 
 
 ## Eine Anwendung erstellen
 
-Öffne in Unity **File → Build Profiles**. Wähle deine Plattform, setze deine Szene an den Anfang der Liste, klicke auf Build und wähle einen leeren Ordner. Du kannst auch deinen Assistenten darum bitten.
+Führe `python3 Outils/atelier.py construire --scene Assets/MonJeu/Atelier.unity --lancer` aus. Unity arbeitet im Hintergrund, danach öffnet sich das Spiel. Mit `--pour windows` oder `--pour mac` wählst du die Plattform. Die spielbare Kopie liegt in Jeu/Sorties.

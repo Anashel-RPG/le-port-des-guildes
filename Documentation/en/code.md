@@ -59,4 +59,4 @@ The [Blender sheet](../../Outils/BLENDER.md) explains how to recalculate the sha
 
 ## Building an application
 
-In Unity, open **File → Build Profiles**. Choose your platform, put your scene at the top of the list, then click Build and select an empty folder. You can also ask your assistant to do it.
+Run `python3 Outils/atelier.py construire --scene Assets/MonJeu/Atelier.unity --lancer`. Unity works in the background, then the game opens. Add `--pour windows` or `--pour mac` to choose the platform. The playable copy is in Jeu/Sorties.

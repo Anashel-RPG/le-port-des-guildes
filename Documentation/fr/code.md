@@ -59,4 +59,4 @@ La [fiche Blender](../../Outils/BLENDER.md) explique comment recalculer les ombr
 
 ## Fabriquer une application
 
-Dans Unity, ouvre **File → Build Profiles**. Choisis ta plateforme, place ta scène en tête de la liste, puis clique sur Build et sélectionne un dossier vide. Tu peux aussi demander à ton assistant de s’en charger.
+Lance `python3 Outils/atelier.py construire --scene Assets/MonJeu/Atelier.unity --lancer`. Unity travaille en arrière-plan, puis le jeu s’ouvre. Ajoute `--pour windows` ou `--pour mac` pour choisir la plateforme. La copie jouable est dans Jeu/Sorties.

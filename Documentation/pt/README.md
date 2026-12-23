@@ -4,11 +4,17 @@
 
 <p><img src="../Images/banniere-pt.jpg" alt="O porto das guildas, um porto medieval para explorar e o começo do seu próprio jogo" width="100%"></p>
 
-**[Começar](#começar)** · **[Crie a sua cena](#crie-a-sua-cena)** · **[Jogar](#jogar)** · **[O livro](#o-livro)** · **[Entender o código](code.md)**
+**[Jogar](#jogar)** · **[Começar](#começar)** · **[Crie a sua cena](#crie-a-sua-cena)** · **[O livro](#o-livro)** · **[Entender o código](code.md)**
 
 </div>
 
 O porto das guildas é um pequeno jogo Unity feito com a IA Astra. O Claude acrescentou a interface do jogo. Você pode passear por ele e depois usá-lo para criar a sua própria cena jogável com o Claude ou a Astra. Você não precisa saber programar.
+
+<div align="center">
+
+**[Jogar no Mac](https://github.com/Anashel-RPG/le-port-des-guildes/releases/latest/download/Harbor-of-the-Guilds-Mac.zip)** · **[Jogar no Windows](https://github.com/Anashel-RPG/le-port-des-guildes/releases/latest/download/Harbor-of-the-Guilds-Windows.zip)** · **[Ler o livro](https://github.com/Anashel-RPG/le-port-des-guildes/releases/latest/download/The-Harbor-of-the-Guilds.pdf)**
+
+</div>
 
 ## Da referência ao jogo
 
@@ -23,6 +29,14 @@ O projeto partiu da ilustração da esquerda. À direita, você vê o mesmo âng
 
 A imagem da direita é uma captura do Unity. Só acrescentamos a etiqueta. A câmera foi posicionada para repetir o enquadramento da ilustração. A interface reproduz a da referência, no mesmo lugar e no mesmo tamanho. Bram e Lise têm ali o seu retrato, mas ainda não estão no cais. A multidão também não está. Nas duas imagens, os textos estão em francês.
 
+## O livro
+
+Um livro ilustrado de 39 páginas conta como o porto foi feito, da primeira imagem ao jogo. Você vai ver os testes, os defeitos e como foram corrigidos, além do número de tokens e do custo do projeto.
+
+<p><a href="https://github.com/Anashel-RPG/le-port-des-guildes/releases/latest/download/The-Harbor-of-the-Guilds.pdf"><img src="../Images/livre-en.jpg" alt="O livro: a capa e quatro páginas internas" width="100%"></a></p>
+
+**[Baixar o livro](https://github.com/Anashel-RPG/le-port-des-guildes/releases/latest/download/The-Harbor-of-the-Guilds.pdf)** (PDF, 38 MB). Ele é gratuito e está em inglês. Também existe [em francês](https://github.com/Anashel-RPG/le-port-des-guildes/releases/latest/download/Le-port-des-guildes.pdf).
+
 ## Começar
 
 1. Baixe o projeto com **Code → Download ZIP** e descompacte-o em uma pasta sua.
@@ -31,10 +45,19 @@ A imagem da direita é uma captura do Unity. Só acrescentamos a etiqueta. A câ
 
 <p><img src="../Images/allo-pt.jpg" alt="Exemplo de uma primeira conversa. Você escreve Olá e o seu assistente propõe um passeio, uma cena a partir da sua ideia ou a casa do barqueiro." width="100%"></p>
 
-Você pode escrever no seu idioma. O seu assistente verifica o computador e ajuda a instalar o Unity se ele faltar. A resposta pode variar um pouco em relação a este exemplo.
+Você pode escrever no seu idioma. A resposta pode variar um pouco em relação a este exemplo.
+
+### O que é instalado
+
+O seu assistente instala o Unity e o usa em segundo plano. **Você nunca abre o Unity.** Conte com menos de 30 minutos em uma conexão de 50 Mb/s ou mais. Quase todo esse tempo vai para baixar cerca de 5 GB.
+
+| Programa | Para que serve | O que você faz |
+|:---|:---|:---|
+| Unity | Ele monta o seu jogo. | Você cria uma conta Unity, entra nela e aceita os termos. |
+| Blender, só se for preciso | Ele serve para criar novas formas. | Você dá a sua aprovação. O seu assistente cuida do resto. |
 
 > [!NOTE]
-> Você precisa de um Mac ou um PC, cerca de 20 GB livres para instalar o Unity e uma conta Unity. A licença Unity Personal é gratuita para quem atende aos requisitos.
+> Você precisa de um Mac ou um PC e de cerca de 20 GB livres. A licença Unity Personal é gratuita para quem atende aos requisitos. O Blender é gratuito.
 
 ## Crie a sua cena
 
@@ -42,7 +65,7 @@ Você descreve a sua ideia uma vez e pode anexar uma imagem. O seu assistente pa
 
 | 1. O plano | 2. A maquete | 3. O acabamento |
 |:---|:---|:---|
-| Você vê o lugar e o trajeto antes da construção. | Você experimenta a cena no Unity. | Você compara a luz e os materiais com a sua referência. |
+| Você vê o lugar e o trajeto antes da construção. | O seu assistente abre o jogo e você experimenta a cena. | Você compara a luz e os materiais com a sua referência. |
 
 O Claude e a Astra mantêm o mesmo diário, então você pode começar com um e continuar com o outro. Para um pedido mais detalhado, cole o texto de [start.txt](start.txt).
 
@@ -61,9 +84,14 @@ O Claude e a Astra mantêm o mesmo diário, então você pode começar com um e 
 
 ## Jogar
 
-1. Instale o **Unity 6000.7.1f1** e ative a sua licença. Adicione a pasta **Jeu/Projet** no Unity Hub. Espere o fim da importação.
-2. Abra **Assets/Depart/Quai.unity**. Clique em Play. Escolha o seu idioma abaixo do título e pressione Enter. O jogo começa em inglês e lembra a sua escolha.
+1. Baixe o jogo para [Mac](https://github.com/Anashel-RPG/le-port-des-guildes/releases/latest/download/Harbor-of-the-Guilds-Mac.zip) ou para [Windows](https://github.com/Anashel-RPG/le-port-des-guildes/releases/latest/download/Harbor-of-the-Guilds-Windows.zip) e descompacte o arquivo. Não há mais nada para instalar.
+2. Abra **The Harbor of the Guilds**. Escolha o seu idioma abaixo do título e pressione Enter. O jogo começa em inglês e lembra a sua escolha.
 3. Clique perto do navio para correr. No guincho, pressione <kbd>E</kbd> para abrir a vela. O objetivo passa então de 2/3 para 3/3.
+
+> [!NOTE]
+> Na primeira vez, o computador pode bloquear o jogo porque ele não tem um certificado pago. No Mac, abra **Ajustes do Sistema → Privacidade e Segurança** e clique em **Abrir Mesmo Assim**. No Windows, clique em **Mais informações** e depois em **Executar assim mesmo**.
+
+O jogo abre em tela cheia. Para sair, pressione <kbd>Cmd</kbd> <kbd>Q</kbd> no Mac ou <kbd>Alt</kbd> <kbd>F4</kbd> no Windows.
 
 A barra de baixo responde ao clique e às teclas <kbd>1</kbd> a <kbd>8</kbd>.
 
@@ -94,12 +122,6 @@ Os outros comandos usam o mouse e o teclado.
 | <kbd>T</kbd> | Voltar ao título e mudar de idioma |
 | <kbd>Échap</kbd> | Voltar a caminhar |
 
-**Assets/MonJeu/Atelier.unity** é uma variante para modificar. O menu **Atelier → New quay variant** cria outras.
-
-## O livro
-
-Um livro de 39 páginas conta como o porto foi feito, da primeira imagem ao jogo. Ele está em francês. Baixe-o com [a versão mais recente](https://github.com/Anashel-RPG/le-port-des-guildes/releases/latest).
-
 ## Conteúdo da pasta
 
 | Pasta | O que você vai encontrar |
@@ -118,7 +140,7 @@ Um livro de 39 páginas conta como o porto foi feito, da primeira imagem ao jogo
 
 As barras de vida e o nível 12 vêm da ilustração. Eles não mudam durante a partida.
 
-O projeto foi compilado no Mac com o Unity 6000.7.1f1. Falta verificar a compilação para Windows desta versão modificável.
+As duas versões do jogo foram compiladas em um Mac com o Unity 6000.7.1f1. A versão para Mac já foi testada. A versão para Windows ainda não foi testada em um PC.
 
 As traduções foram feitas por uma IA. A versão em inglês é a referência. O texto do jogo pode ser corrigido em [Langues.txt](../../Jeu/Projet/Assets/Resources/Langues.txt). Os comentários do código e os nomes das pastas estão em francês.
 

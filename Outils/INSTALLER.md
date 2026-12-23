@@ -1,10 +1,10 @@
-# Installing or repairing Unity
+# Installing or repairing Unity and Blender
 
 This sheet is for the assistant. First run `python3 Outils/preparer.py`, or `py -3 Outils/preparer.py` on Windows. Do only the steps the result asks for. Run the same command again after each step.
 
 ## Before you start
 
-Tell the person what you are going to install, where the download comes from and how much space it takes. The editor downloads as one file of about 5 GB. Plan for 20 GB of free space. Wait for their approval. They enter their password, their Unity sign-in and the system permissions themselves. They read and accept Unity's terms themselves.
+Tell the person that you install Unity and use it in the background, and that they never have to open it. Say that it takes less than 30 minutes with a connection of 50 Mb/s or faster, almost all of it for the download. Then say where the download comes from and how much space it takes. The editor downloads as one file of about 5 GB. Plan for 20 GB of free space. Wait for their approval. They enter their password, their Unity sign-in and the system permissions themselves. They read and accept Unity's terms themselves.
 
 Use only unity.com addresses for Unity and python.org addresses for Python. If a step fails, give the exact message and the next useful action. Don't uninstall any other version of Unity.
 
@@ -52,19 +52,37 @@ The first command opens the browser. The person signs in or creates their accoun
 unity license activate --personal --accept-eula
 ~~~
 
-On first opening, Unity may also ask to accept the editor's terms. Let the person answer.
-
-## 4. First opening
+Show the person the Unity Editor Software Terms, https://unity.com/legal/editor-terms-of-service/software. Once they have read them and given you their approval, this command keeps the terms window from appearing:
 
 ~~~sh
-unity open Jeu/Projet
+unity terms accept 6000.7.1f1 --yes
 ~~~
 
-The import takes a few minutes. Then open Assets/Depart/Quai.unity and press Play.
+## 4. First game
+
+~~~sh
+python3 Outils/atelier.py construire --lancer
+~~~
+
+Unity prepares the project and builds the game without showing a window. The first time takes a few minutes. Then the game opens. If the command stops, read the unity.log file it names.
+
+## Blender, only when the work needs it
+
+Playing, changing a color, moving an object and adding a light don't need Blender. Install it to model a new shape or to recalculate the shadows. It is free. Say what it is for, ask for approval, then use the official address or package.
+
+Windows
+
+~~~powershell
+winget install --id BlenderFoundation.Blender --exact
+~~~
+
+Mac: download version 5.2 from https://www.blender.org/download/ and put Blender in the Applications folder.
+
+Run Blender in the background with `-b`. The person never has to open it.
 
 ## Starting again from a clean import
 
-If the project shows errors although its files are complete, close Unity. The folder Jeu/Projet/Library only contains data that Unity recalculates. With the person's approval, rename it, open the project again and check that it works. They can then delete the old folder. Don't touch Assets, Packages, ProjectSettings or Atelier/Essais.
+If the project shows errors although its files are complete, close Unity if it is open. The folder Jeu/Projet/Library only contains data that Unity recalculates. With the person's approval, rename it, open the project again and check that it works. They can then delete the old folder. Don't touch Assets, Packages, ProjectSettings or Atelier/Essais.
 
 ## Without Python
 

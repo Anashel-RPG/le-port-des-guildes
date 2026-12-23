@@ -4,11 +4,17 @@
 
 <p><img src="../Images/banniere-zh.jpg" alt="公会之港，一座可以漫步的中世纪港口，也是你自己游戏的起点" width="100%"></p>
 
-**[开始](#开始)** · **[创建你的场景](#创建你的场景)** · **[游玩](#游玩)** · **[书](#书)** · **[了解代码](code.md)**
+**[游玩](#游玩)** · **[开始](#开始)** · **[创建你的场景](#创建你的场景)** · **[书](#书)** · **[了解代码](code.md)**
 
 </div>
 
 《公会之港》是用 AI Astra 制作的一款 Unity 小游戏。游戏界面由 Claude 添加。你可以先在港口里走走，再和 Claude 或 Astra 一起，用它做出自己的可玩场景。你不需要会编程。
+
+<div align="center">
+
+**[在 Mac 上玩](https://github.com/Anashel-RPG/le-port-des-guildes/releases/latest/download/Harbor-of-the-Guilds-Mac.zip)** · **[在 Windows 上玩](https://github.com/Anashel-RPG/le-port-des-guildes/releases/latest/download/Harbor-of-the-Guilds-Windows.zip)** · **[阅读这本书](https://github.com/Anashel-RPG/le-port-des-guildes/releases/latest/download/The-Harbor-of-the-Guilds.pdf)**
+
+</div>
 
 ## 从原画到游戏
 
@@ -23,6 +29,14 @@
 
 右图是 Unity 的截图，我们只加了标签。摄像机按插画的构图摆放。界面的位置和大小都与原画一致。Bram 和 Lise 目前只有头像，还没有出现在码头上。人群也还没有。两张图里的文字都是法语。
 
+## 书
+
+这本 39 页的图文书讲述港口从第一张图到游戏的制作过程。你会看到各种尝试、出现的问题和修正方法，还有项目用掉的 token 数量和费用。
+
+<p><a href="https://github.com/Anashel-RPG/le-port-des-guildes/releases/latest/download/The-Harbor-of-the-Guilds.pdf"><img src="../Images/livre-en.jpg" alt="书的封面和四张内页" width="100%"></a></p>
+
+**[下载这本书](https://github.com/Anashel-RPG/le-port-des-guildes/releases/latest/download/The-Harbor-of-the-Guilds.pdf)**（PDF，38 MB）。免费，英语版。另有[法语版](https://github.com/Anashel-RPG/le-port-des-guildes/releases/latest/download/Le-port-des-guildes.pdf)。
+
 ## 开始
 
 1. 用 **Code → Download ZIP** 下载项目，解压到你自己的文件夹。
@@ -31,10 +45,19 @@
 
 <p><img src="../Images/allo-zh.jpg" alt="第一次对话的示例。你输入你好，助手会提议散步、用你的想法做一个场景，或者打开摆渡人的家。" width="100%"></p>
 
-你可以用自己的语言输入。助手会检查你的电脑，如果没有 Unity，会帮你安装。实际回答可能和示例略有不同。
+你可以用自己的语言输入。实际回答可能和示例略有不同。
+
+### 会安装什么
+
+助手会安装 Unity，并在后台使用它。**你完全不用打开 Unity。** 网速在 50 Mb/s 以上时，不到 30 分钟就能完成。大部分时间都用来下载约 5 GB 的文件。
+
+| 程序 | 用途 | 你要做的 |
+|:---|:---|:---|
+| Unity | 构建你的游戏。 | 创建 Unity 账号，登录并接受条款。 |
+| Blender（仅在需要时） | 用来制作新的形状。 | 同意安装。其余的由助手完成。 |
 
 > [!NOTE]
-> 你需要一台 Mac 或 PC、约 20 GB 可用空间来安装 Unity，以及一个 Unity 账号。符合条件的人可以免费使用 Unity Personal 许可证。
+> 你需要一台 Mac 或 PC，以及约 20 GB 可用空间。符合条件的人可以免费使用 Unity Personal 许可证。Blender 是免费的。
 
 ## 创建你的场景
 
@@ -42,7 +65,7 @@
 
 | 1. 方案 | 2. 试玩版 | 3. 完善 |
 |:---|:---|:---|
-| 动工之前，你先看到地点和路线。 | 你在 Unity 中试玩场景。 | 你把光线和材质与参考图对比。 |
+| 动工之前，你先看到地点和路线。 | 助手打开游戏，由你试玩场景。 | 你把光线和材质与参考图对比。 |
 
 Claude 和 Astra 使用同一份工作日志，所以你可以用其中一个开始，再用另一个继续。想提出更详细的要求，请粘贴 [start.txt](start.txt) 中的文字。
 
@@ -61,9 +84,14 @@ Claude 和 Astra 使用同一份工作日志，所以你可以用其中一个开
 
 ## 游玩
 
-1. 安装 **Unity 6000.7.1f1** 并激活许可证。在 Unity Hub 中添加 **Jeu/Projet** 文件夹，等待导入完成。
-2. 打开 **Assets/Depart/Quai.unity**，点击 Play。在标题下方选择语言，然后按回车键。游戏默认以英语开始，并会记住你的选择。
+1. 下载 [Mac](https://github.com/Anashel-RPG/le-port-des-guildes/releases/latest/download/Harbor-of-the-Guilds-Mac.zip) 版或 [Windows](https://github.com/Anashel-RPG/le-port-des-guildes/releases/latest/download/Harbor-of-the-Guilds-Windows.zip) 版游戏，然后解压文件。不需要安装其他东西。
+2. 打开 **The Harbor of the Guilds**。在标题下方选择语言，然后按回车键。游戏默认以英语开始，并会记住你的选择。
 3. 点击大船附近即可跑过去。在绞盘旁按 <kbd>E</kbd> 展开船帆，目标会从 2/3 变成 3/3。
+
+> [!NOTE]
+> 游戏没有付费证书，所以第一次打开时电脑可能会拦截。在 Mac 上，打开 **系统设置 → 隐私与安全性**，然后点击 **仍要打开**。在 Windows 上，点击 **更多信息**，再点击 **仍要运行**。
+
+游戏以全屏打开。退出时，在 Mac 上按 <kbd>Cmd</kbd> <kbd>Q</kbd>，在 Windows 上按 <kbd>Alt</kbd> <kbd>F4</kbd>。
 
 底部的工具栏可以点击，也可以用 <kbd>1</kbd> 到 <kbd>8</kbd> 键操作。
 
@@ -94,12 +122,6 @@ Claude 和 Astra 使用同一份工作日志，所以你可以用其中一个开
 | <kbd>T</kbd> | 返回标题并更换语言 |
 | <kbd>Échap</kbd> | 回到行走 |
 
-**Assets/MonJeu/Atelier.unity** 是供你修改的变体场景。菜单 **Atelier → New quay variant** 可以创建更多。
-
-## 书
-
-一本 39 页的书，讲述港口从第一张图到游戏的制作过程。书是法语的。请从[最新版本](https://github.com/Anashel-RPG/le-port-des-guildes/releases/latest)下载。
-
 ## 文件夹内容
 
 | 文件夹 | 里面有什么 |
@@ -118,7 +140,7 @@ Claude 和 Astra 使用同一份工作日志，所以你可以用其中一个开
 
 生命条和 12 级来自插画，在游戏过程中不会变化。
 
-项目在 Mac 上用 Unity 6000.7.1f1 构建成功。这个可修改版本的 Windows 构建还有待检查。
+两个版本都是在 Mac 上用 Unity 6000.7.1f1 构建的。Mac 版已经试玩过。Windows 版还没有在 PC 上试过。
 
 翻译由 AI 完成，以英文版为准。游戏文字可以在 [Langues.txt](../../Jeu/Projet/Assets/Resources/Langues.txt) 中修改。代码注释和文件夹名称是法语。
 

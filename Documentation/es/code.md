@@ -59,4 +59,4 @@ La [ficha de Blender](../../Outils/BLENDER.md) explica cómo recalcular las somb
 
 ## Crear una aplicación
 
-En Unity, abre **File → Build Profiles**. Elige tu plataforma, pon tu escena al principio de la lista, haz clic en Build y selecciona una carpeta vacía. También puedes pedírselo a tu asistente.
+Ejecuta `python3 Outils/atelier.py construire --scene Assets/MonJeu/Atelier.unity --lancer`. Unity trabaja en segundo plano y luego se abre el juego. Añade `--pour windows` o `--pour mac` para elegir la plataforma. La copia jugable queda en Jeu/Sorties.

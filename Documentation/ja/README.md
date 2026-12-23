@@ -4,11 +4,17 @@
 
 <p><img src="../Images/banniere-ja.jpg" alt="ギルドの港、歩いて楽しむ中世の港であり、自分のゲームの出発点" width="100%"></p>
 
-**[はじめる](#はじめる)** · **[自分のシーンを作る](#自分のシーンを作る)** · **[遊ぶ](#遊ぶ)** · **[本](#本)** · **[コードを理解する](code.md)**
+**[遊ぶ](#遊ぶ)** · **[はじめる](#はじめる)** · **[自分のシーンを作る](#自分のシーンを作る)** · **[本](#本)** · **[コードを理解する](code.md)**
 
 </div>
 
 「ギルドの港」は、AIのAstraで作った小さなUnityゲームです。ゲーム画面の表示はClaudeが加えました。港を散歩したあと、ClaudeやAstraと一緒に、自分で遊べるシーンを作れます。プログラミングの知識は要りません。
+
+<div align="center">
+
+**[Macで遊ぶ](https://github.com/Anashel-RPG/le-port-des-guildes/releases/latest/download/Harbor-of-the-Guilds-Mac.zip)** · **[Windowsで遊ぶ](https://github.com/Anashel-RPG/le-port-des-guildes/releases/latest/download/Harbor-of-the-Guilds-Windows.zip)** · **[本を読む](https://github.com/Anashel-RPG/le-port-des-guildes/releases/latest/download/The-Harbor-of-the-Guilds.pdf)**
+
+</div>
 
 ## 原画からゲームへ
 
@@ -23,6 +29,14 @@
 
 右の画像はUnityの画面をそのまま撮ったものです。加えたのはラベルだけです。カメラはイラストの構図に合わせて置きました。画面の表示も、原画と同じ位置と大きさにしています。BramとLiseは肖像だけで、まだ埠頭にはいません。人混みもまだありません。どちらの画像も文字はフランス語です。
 
+## 本
+
+最初の一枚からゲームになるまでの港づくりを語る、39ページの絵入りの本です。試したこと、見つかった欠点とその直し方がわかります。使ったトークン数と費用も載っています。
+
+<p><a href="https://github.com/Anashel-RPG/le-port-des-guildes/releases/latest/download/The-Harbor-of-the-Guilds.pdf"><img src="../Images/livre-en.jpg" alt="本の表紙と中の4ページ" width="100%"></a></p>
+
+**[本をダウンロード](https://github.com/Anashel-RPG/le-port-des-guildes/releases/latest/download/The-Harbor-of-the-Guilds.pdf)**（PDF、38MB）。無料で、英語で書かれています。[フランス語版](https://github.com/Anashel-RPG/le-port-des-guildes/releases/latest/download/Le-port-des-guildes.pdf)もあります。
+
 ## はじめる
 
 1. **Code → Download ZIP** でプロジェクトをダウンロードし、好きなフォルダーに展開します。
@@ -31,10 +45,19 @@
 
 <p><img src="../Images/allo-ja.jpg" alt="最初のやり取りの例。こんにちはと入力すると、アシスタントが散歩、自分のアイデアから作るシーン、渡し守の家のどれかを提案します。" width="100%"></p>
 
-ふだん使う言語で入力できます。アシスタントがパソコンを確認し、Unityがなければインストールを手伝います。実際の返事はこの例と少し違うことがあります。
+ふだん使う言語で入力できます。実際の返事はこの例と少し違うことがあります。
+
+### インストールされるもの
+
+アシスタントがUnityをインストールし、裏側で動かします。**自分でUnityを開くことはありません。** 50Mb/s以上の回線なら30分以内に終わります。そのほとんどは、約5GBのダウンロードにかかる時間です。
+
+| プログラム | 使いみち | あなたがすること |
+|:---|:---|:---|
+| Unity | ゲームを組み立てます。 | Unityアカウントを作ってサインインし、規約に同意します。 |
+| Blender（必要なときだけ） | 新しい形を作るときに使います。 | インストールに同意します。あとはアシスタントが行います。 |
 
 > [!NOTE]
-> MacまたはPC、Unityのインストールに約20GBの空き容量、Unityアカウントが必要です。Unity Personalライセンスは、条件を満たす人は無料です。
+> MacまたはPCと、約20GBの空き容量が必要です。Unity Personalライセンスは、条件を満たす人は無料です。Blenderは無料です。
 
 ## 自分のシーンを作る
 
@@ -42,7 +65,7 @@
 
 | 1. 計画 | 2. 試作 | 3. 仕上げ |
 |:---|:---|:---|
-| 作り始める前に、場所と道筋を確かめます。 | Unityでシーンを試します。 | 光と素材を参考画像と見比べます。 |
+| 作り始める前に、場所と道筋を確かめます。 | アシスタントがゲームを開くので、シーンを試します。 | 光と素材を参考画像と見比べます。 |
 
 ClaudeとAstraは同じ作業記録を使うので、片方で始めて、もう片方で続けられます。もっと詳しく頼むときは、[start.txt](start.txt) の文章を貼り付けてください。
 
@@ -61,9 +84,14 @@ ClaudeとAstraは同じ作業記録を使うので、片方で始めて、もう
 
 ## 遊ぶ
 
-1. **Unity 6000.7.1f1** をインストールし、ライセンスを有効にします。Unity Hubに **Jeu/Projet** フォルダーを追加し、読み込みが終わるまで待ちます。
-2. **Assets/Depart/Quai.unity** を開き、Playを押します。タイトルの下で言語を選び、Enterキーを押してください。ゲームは英語で始まり、選んだ言語を覚えます。
+1. [Mac](https://github.com/Anashel-RPG/le-port-des-guildes/releases/latest/download/Harbor-of-the-Guilds-Mac.zip)版または[Windows](https://github.com/Anashel-RPG/le-port-des-guildes/releases/latest/download/Harbor-of-the-Guilds-Windows.zip)版のゲームをダウンロードし、ファイルを展開します。ほかにインストールするものはありません。
+2. **The Harbor of the Guilds** を開きます。タイトルの下で言語を選び、Enterキーを押してください。ゲームは英語で始まり、選んだ言語を覚えます。
 3. 船の近くをクリックすると走ります。ウインチの前で <kbd>E</kbd> を押すと帆が広がり、目標が2/3から3/3に変わります。
+
+> [!NOTE]
+> 有料の証明書がないため、初回はパソコンがゲームをブロックすることがあります。Macでは **システム設定 → プライバシーとセキュリティ** を開き、**このまま開く** を押します。Windowsでは **詳細情報** を押し、続けて **実行** を押します。
+
+ゲームは全画面で開きます。終了するには、Macでは <kbd>Cmd</kbd> <kbd>Q</kbd>、Windowsでは <kbd>Alt</kbd> <kbd>F4</kbd> を押します。
 
 下のバーは、クリックか <kbd>1</kbd> から <kbd>8</kbd> のキーで使います。
 
@@ -94,12 +122,6 @@ ClaudeとAstraは同じ作業記録を使うので、片方で始めて、もう
 | <kbd>T</kbd> | タイトルに戻って言語を変える |
 | <kbd>Échap</kbd> | 歩行に戻る |
 
-**Assets/MonJeu/Atelier.unity** は自由に変更できる派生シーンです。メニューの **Atelier → New quay variant** でほかにも作れます。
-
-## 本
-
-最初の一枚からゲームになるまでの港づくりを語る、39ページの本です。フランス語で書かれています。[最新版](https://github.com/Anashel-RPG/le-port-des-guildes/releases/latest)からダウンロードできます。
-
 ## フォルダーの中身
 
 | フォルダー | 入っているもの |
@@ -118,7 +140,7 @@ ClaudeとAstraは同じ作業記録を使うので、片方で始めて、もう
 
 体力バーとレベル12はイラストから取ったものです。ゲーム中は変わりません。
 
-プロジェクトはMacのUnity 6000.7.1f1でビルドしました。編集できるこの版のWindowsビルドは、まだ確認していません。
+どちらの版もMacのUnity 6000.7.1f1でビルドしました。Mac版は動作を試しました。Windows版は、まだPCで試していません。
 
 翻訳はAIによるもので、英語版が基準です。ゲーム内の文章は [Langues.txt](../../Jeu/Projet/Assets/Resources/Langues.txt) で直せます。コードのコメントとフォルダー名はフランス語です。
 

@@ -59,4 +59,4 @@ Unity 场景里只有少量物体。启动时，C# 脚本会搭建港口的大�
 
 ## 制作应用程序
 
-在 Unity 中打开 **File → Build Profiles**。选择平台，把你的场景放到列表最上面，点击 Build，再选择一个空文件夹。你也可以让助手来做。
+运行 `python3 Outils/atelier.py construire --scene Assets/MonJeu/Atelier.unity --lancer`。Unity 在后台工作，完成后游戏会自动打开。加上 `--pour windows` 或 `--pour mac` 可以选择平台。可以玩的副本在 Jeu/Sorties 中。
