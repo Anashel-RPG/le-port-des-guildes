@@ -163,10 +163,7 @@ namespace Port {
         f.Rod(centre+P(-.017f,-.103f,0),centre+P(.017f,-.103f,0),.025f,.025f,0xfec05b,Or,16);
         f.Bar(P(0,3.057f,.237f),P(0,3.057f,1.326f),.134f,noyerMarche);
         f.Bar(P(0,2.62f,.073f),P(0,3.063f,.783f),.108f,Acajou);
-        Lanterne(f,P(0,2.337f,1.221f),1.14f);
-        f.Band(P(0,2.972f,1.221f),.023f,.063f,ferMarche,Or,10);
-        f.Band(P(0,2.985f,1.221f),.048f,.023f,ferMarche,Or,12);
-        f.Band(P(0,2.956f,1.221f),.034f,.016f,Miel,Or,12);
+        Fanal(f,P(0,2.971f,1.221f),.938f,-24f);
     }
 
     const int Ceramique=17,Piment=18,Ail=19,ChenePorte=20,Calcaire=21,Imposte=22;
@@ -479,12 +476,10 @@ namespace Port {
                 JardiniereFormee(f,i,s);
             }
         }
-        if(pignon)Couverture(f,P(0,h+2.106f,-1.278f),true,2.244f,.9f,4.926f,11,15,brique,i);
-        else Couverture(f,P(0,h+1.742f,-1.13f),false,2.52f,.686f,4.338f,12,14,brique,i);
+        if(i==2)FanalEtage(f,-1.892f,h-.261f);
+        ToitDesHalles(f,h,pignon,brique,chaux,mur,i);
         if(pignon){
-            f.Tri(P(-2.17f,h,.512f),P(2.17f,h,.512f),P(0,h+1.95f,.512f),chaux,mur,V.forward);
-            f.Tri(P(-2.17f,h,-3.41f),P(2.17f,h,-3.41f),P(0,h+1.95f,-3.41f),chaux,mur,V.back);
-            B(0,h+.849f,.568f,.143f,1.964f,.193f,bois);
+            B(0,h+1.064f,.568f,.143f,2.394f,.193f,bois);
             B(0,h+.106f,.588f,3.984f,.131f,.171f,Acajou);
             B(0,h+.598f,.681f,.912f,.84f,.104f,bois);
             B(0,h+.611f,.739f,.709f,.638f,.061f,0xffb051,Verre);
@@ -492,14 +487,7 @@ namespace Port {
             B(0,h+.562f,.799f,.788f,.047f,.049f,bois);
             for(int s=-1;s<=1;s+=2){
                 f.Bar(P(s*.559f,h+.065f,.574f),P(s*1.284f,h+.796f,.574f),.119f,bois);
-                f.Bar(P(0,h+1.95f,.931f),P(s*2.249f,h-.075f,.931f),.247f,bois);
-                f.Bar(P(0,h+1.966f,1.067f),P(s*2.24f,h-.053f,1.067f),.114f,Chene);
-                for(int j=0;j<11;j++){
-                    float x=s*(j+.5f)*.204f,y=h+2.106f-.9f*Abs(x);
-                    if(j%2==0)B(x,y-.368f,.715f,.134f,.176f,.426f,bois);
-                }
             }
-
         }else{
             for(int s=-1;s<=1;s+=2){
                 f.Tri(P(s*2.159f,h,1.39f),P(s*2.159f,h,-3.65f),P(s*2.159f,h+1.728f,-1.13f),chaux,mur,V.right*s);
@@ -510,114 +498,6 @@ namespace Port {
         }
         B(1.328f,h+1.31f,-2.11f,.526f,1.986f,.593f,0xe6bc93,14);
         B(1.328f,h+2.29f,-2.11f,.689f,.181f,.721f,brique,34);
-    }
-
-    // Tous les rangs prennent leur cote sur le même plan de volige.
-    // La portée est mesurée en projection horizontale, du faîtage à l'égout.
-    void Couverture(Forme f,V sommet,bool pignon,float portee,float pente,float largeur,
-                    int rangs,int colonnes,int terre,int cle){
-        const int terreCuite=34;
-        V axe=pignon?V.forward:V.right;
-        V sens=pignon?V.right:V.forward;
-        float pas=portee/rangs,angle=Atan(pente)*Rad2Deg;
-        float rampant=portee*Sqrt(1+pente*pente);
-        float module=largeur/colonnes;
-        float demi=largeur*.5f;
-        for(int s=-1;s<=1;s+=2){
-            V chute=sens*s-V.up*pente;
-            V travers=axe*(pignon?s:-s);
-            // La volige ferme les joints. Elle s'arrête avant le nez des tuiles.
-            float longueur=largeur-(pignon?.137f:.027f);
-            V centre=sommet+chute*(portee*.5f)-V.up*.029f;
-            f.Box(centre,pignon?P(rampant,.102f,longueur):P(longueur,.102f,rampant),
-                 0x6d3826,Bois,pignon?R(0,0,-s*angle):R(s*angle));
-            for(int j=0;j<rangs;j++){
-                float debut=j*pas;
-                int decalage=j%2;
-                float gauche=-demi;
-                for(int k=0;k<colonnes+decalage;k++){
-                    float droite=Min(demi,(k+1-decalage*.5f)*module-demi);
-                    bool rive=k==0||k==colonnes+decalage-1;
-                    float phase=17.173f*k+23.71f*j+cle*4.77f+s*3.93f;
-                    float grain=Sin(phase)+.44f*Cos(phase*2.17f);
-                    float saillie=.035f+.008f*Sin(phase*3.07f);
-                    float longueurTuile=pas+saillie;
-                    float usure=.008f+.003f*Sin(phase*2.7f);
-                    float sommetNez=.11f+.006f*grain;
-                    float fleche=.011f+.004f*Sin(phase);
-                    int ton=T(terre,1.022f+.107f*grain+.073f*Sin(j*2.1f+cle));
-                    if(Cos(phase*.57f)>.86f)ton=T(0xff8738,.93f+.078f*grain);
-                    if(Sin(phase*1.44f)<-.826f)ton=T(0xc04b29,.94f+.086f*grain);
-                    // Deux pans pour le bombé. Le chant en retrait ombre la tuile du dessous.
-                    V Point(float u,float x,float h,float retrait=0){
-                        float t=Lerp(gauche+.003f+retrait,droite-.003f-retrait,u);
-                        return sommet+travers*t+chute*(debut+x)+V.up*h;
-                    }
-                    V Tete(float u)=>Point(u,0,.028f);
-                    V Bord(float u)=>Point(u,longueurTuile-.011f,sommetNez+(u==.5f?fleche:0),usure*.33f);
-                    V Nez(float u)=>Point(u,longueurTuile,sommetNez-.009f+(u==.5f?fleche:0),usure);
-                    V Pied(float u)=>Point(u,longueurTuile,sommetNez-.085f,usure);
-                    for(int m=0;m<2;m++){
-                        float u=m*.5f,v=u+.5f;
-                        int c=T(ton,m==0?.977f:1.014f);
-                        f.Face(Tete(u),Tete(v),Bord(v),Bord(u),c,terreCuite,default,.624f);
-                        f.Face(Bord(u),Bord(v),Nez(v),Nez(u),T(c,1.146f),terreCuite);
-                        f.Face(Nez(u),Nez(v),Pied(v),Pied(u),T(c,.718f),terreCuite);
-                    }
-                    // Les retours latéraux descendent jusqu'à la volige.
-                    int tranche=T(ton,.648f);
-                    f.Face(Tete(0),Bord(0),Pied(0),Point(0,0,-.012f),tranche,terreCuite);
-                    f.Face(Bord(1),Tete(1),Point(1,0,-.012f),Pied(1),tranche,terreCuite);
-                    if(rive||j==rangs-1){
-                        f.Tri(Bord(0),Nez(0),Pied(0),tranche,terreCuite);
-                        f.Tri(Pied(1),Nez(1),Bord(1),tranche,terreCuite);
-                        f.Face(Point(0,0,-.012f),Pied(0),Pied(1),Point(1,0,-.012f),T(ton,.49f),terreCuite);
-                    }
-                    gauche=droite;
-                }
-            }
-        }
-
-        // Faîtières demi-rondes emboîtées. La dernière montre l'épaisseur de la terre.
-        int nombre=Max(3,RoundToInt(largeur/.381f));
-        float pasFaitage=largeur/nombre;
-        V flanc=pignon?V.right:V.back;
-        for(int j=0;j<nombre;j++){
-            int teinte=T(terre,1.035f+.111f*Sin(j*11.27f+cle));
-            float depart=-demi+j*pasFaitage;
-            V Arc(int n,float avance,float rayon){
-                float a=PI*n/8;
-                return sommet+axe*(depart+avance)+flanc*(Cos(a)*rayon)+V.up*(.026f+rayon*Sin(a));
-            }
-            // Les jupes rabattues sur chaque versant ferment le jour sous la faîtière.
-            for(int c=0;c<=8;c+=8){
-                V a=Arc(c,0,.147f),b=Arc(c,pasFaitage-.019f,.176f);
-                V u=a-V.up*(.142f*pente),v=b-V.up*(.171f*pente);
-                V normale=c==0?flanc:-flanc;
-                f.Face(a,b,v,u,T(teinte,.865f),terreCuite,normale);
-                V d=Arc(c,pasFaitage-.012f,.185f),e=Arc(c,pasFaitage+.006f,.185f);
-                V w=d-V.up*(.18f*pente),x=e-V.up*(.18f*pente);
-                f.Face(b,d,w,v,teinte,terreCuite,normale);
-                f.Face(d,e,x,w,T(teinte,.97f),terreCuite,normale);
-                f.Face(e,Arc(c,pasFaitage+.006f,.139f),x-normale*.046f,x,T(teinte,.72f),terreCuite,axe);
-            }
-            for(int k=0;k<8;k++){
-                V a=Arc(k,0,.147f),b=Arc(k+1,0,.147f);
-                V c=Arc(k+1,pasFaitage-.019f,.176f),d=Arc(k,pasFaitage-.019f,.176f);
-                V e=Arc(k+1,pasFaitage-.012f,.185f),g=Arc(k,pasFaitage-.012f,.185f);
-                V l=Arc(k+1,pasFaitage+.006f,.185f),m=Arc(k,pasFaitage+.006f,.185f);
-                V p=Arc(k+1,pasFaitage+.006f,.139f),q=Arc(k,pasFaitage+.006f,.139f);
-                f.Face(a,b,c,d,teinte,terreCuite,default,.72f);
-                f.Face(d,c,e,g,T(teinte,.82f),terreCuite);
-                f.Face(g,e,l,m,T(teinte,1.107f),terreCuite);
-                f.Face(m,l,p,q,T(teinte,.846f),terreCuite);
-                if(j==nombre-1||j==0){
-                    V u=Arc(k,0,.114f),v=Arc(k+1,0,.114f);
-                    f.Face(u,q,p,v,T(teinte,.49f),terreCuite);
-                    if(j==0)f.Face(a,u,v,b,T(teinte,.81f),terreCuite);
-                }
-            }
-        }
     }
  }
 }

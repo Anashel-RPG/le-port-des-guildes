@@ -9,14 +9,14 @@ namespace Port {
         bool mer=k==1;
         const int noyer=0x643229, creux=0x442637, verre=0xffae45;
         int chaux=mer?0x56b3b1:0xffdb9c, tuiles=mer?0xd55028:0xdb6527;
-        float plancher=.5f*h, pic=h+1.72f;
+        float plancher=.5f*h;
         void Piece(float x,float y,float z,float w,float a,float d,int couleur,int mat=Bois){
             f.Box(P(x,y,z),P(w,a,d),couleur,mat);
         }
         // La galerie et le pignon débordent sur deux rangées de corbeaux.
         Piece(0,plancher*.5f,.13f,3.49f,plancher,.34f,0xe2b581,Pierre);
         Piece(0,.75f*h,.28f,3.50f,plancher,.60f,chaux,Pierre);
-        f.Tri(P(-1.75f,h,.58f),P(1.75f,h,.58f),P(0,pic,.58f),T(chaux,.94f),Pierre);
+
         Piece(0,plancher-.14f,.34f,3.54f,.23f,.16f,creux);
         Piece(0,plancher,.53f,3.61f,.19f,.51f,noyer);
         Piece(0,plancher+.09f,.59f,3.63f,.045f,.46f,Chene);
@@ -30,17 +30,10 @@ namespace Port {
             f.Bar(P(s*.41f,h,.637f),P(s*1.03f,h+.68f,.637f),.128f,noyer);
             f.Bar(P(s*1.49f,plancher-.52f,.31f),P(s*1.49f,plancher-.07f,.85f),.136f,Acajou);
             Piece(s*1.49f,plancher-.11f,.57f,.18f,.16f,.68f,noyer);
-            // Rives en saillie et rangs de tuiles à recouvrement.
-            f.Bar(P(0,pic,.90f),P(s*1.94f,h-.18f,.90f),.21f,noyer);
-            f.Bar(P(0,pic+.05f,1.01f),P(s*1.97f,h-.16f,1.01f),.085f,Chene);
-            for(int i=0;i<3;i++){
-                float x=.59f+i*.49f;
-                Piece(s*x,pic-.98f*x-.164f,.707f,.109f,.15f,.36f,Acajou);
-            }
         }
-        Couverture(f,P(0,pic+.115f,.47f),true,1.95f,.98f,1.31f,10,4,tuiles,7+k);
+        ToitDesHalles(f,h,true,tuiles,T(chaux,.94f),Pierre,7+k,true);
         Piece(0,.75f*h,.63f,.13f,plancher,.18f,noyer);
-        Piece(0,h+.8f,.616f,.111f,1.52f,.12f,noyer);
+        Piece(0,h+.926f,.616f,.111f,1.929f,.12f,noyer);
 
         // Lucarne ronde de la maison ocre et baie cintrée du côté de la mer.
         void Oeil(float x,float y,float z,float r,int teinte,int mat){

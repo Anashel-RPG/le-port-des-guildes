@@ -358,6 +358,9 @@ namespace Port {
                 }
                 f.Box(P(-8.64f,2.69f,0),P(3.04f,5.39f,4.33f),0xe5b379,Pierre);
                 f.Box(P(-9.24f,6.39f,0),P(2.54f,.194f,4.33f),0xb34922,Pierre,R(0,0,29));
+                // L'import du modèle ne crée ce point que si la lanterne d'origine a été retirée.
+                var crochet=halle.transform.Find("Crochet du fanal");
+                if(crochet)Fanal(f,port.InverseTransformPoint(crochet.position),.855f,65f);
                 f.Finish("Arrière de la halle",port,pigment);
                 continue;
             }

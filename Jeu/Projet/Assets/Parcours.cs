@@ -957,6 +957,9 @@ namespace Port {
                 $"Dallage, {rade.poches} groupes de plantain, {rade.fissuresFleuries} joints fleuris, {rade.corollesQuai} fleurs avec le parapet");
             Prouver(rade.hauteurPassage>0&&rade.hauteurPassage<.075f,
                 $"Plantain de l’allée, sommets sous {rade.hauteurPassage*100:F1} cm");
+            var crochet=GameObject.Find("La rade/Maison des primeurs/Crochet du fanal");
+            Prouver(crochet&&V.Distance(crochet.transform.position,new V(-5.736f,2.558f,1.964f))<.001f,
+                "Primeurs, point de suspension de la lanterne dans le jeu compilé");
             Prouver(rade.tours==7&&rade.assises>=72&&rade.courtines==6&&rade.maisonsHautes==5,
                 $"Citadelle, {rade.tours} tours, {rade.assises} rangs de couverture et {rade.courtines} courtines. {rade.maisonsHautes} maisons sur les coteaux");
         }
