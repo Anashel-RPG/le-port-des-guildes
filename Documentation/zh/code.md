@@ -21,6 +21,7 @@ Unity 场景里只有少量物体。启动时，C# 脚本会搭建港口的大�
 | 点击移动和绕行 | Trajet.cs |
 | 整个港口、海面、光线和雨 | Rade.cs |
 | 集市和番茄旁的门 | Marche.cs |
+| 集市的屋顶和提灯 | [ToitsEtLanternes.cs](../../Jeu/Projet/Assets/ToitsEtLanternes.cs), [Editor/FanalPrimeurs.cs](../../Jeu/Projet/Assets/Editor/FanalPrimeurs.cs) |
 | 码头一侧的建筑正面和对面的街道 | Logis.cs, ContreQuai.cs |
 | 城堡和悬崖 | Citadelle.cs, Corniche.cs |
 | Maëlle 的身体、步态和面部 | Maelle.cs, Visage.cs |

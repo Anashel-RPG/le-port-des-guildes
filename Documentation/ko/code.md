@@ -21,6 +21,7 @@ Unity 장면에는 물체가 거의 없습니다. 항구의 형태는 대부분 
 | 클릭 이동과 우회 | Trajet.cs |
 | 항구 전체, 바다, 빛, 비 | Rade.cs |
 | 시장과 토마토 옆의 문 | Marche.cs |
+| 시장 지붕과 등불 | [ToitsEtLanternes.cs](../../Jeu/Projet/Assets/ToitsEtLanternes.cs), [Editor/FanalPrimeurs.cs](../../Jeu/Projet/Assets/Editor/FanalPrimeurs.cs) |
 | 부두 쪽 건물 앞면과 맞은편 거리 | Logis.cs, ContreQuai.cs |
 | 성채와 절벽 | Citadelle.cs, Corniche.cs |
 | Maëlle의 몸, 걸음, 얼굴 | Maelle.cs, Visage.cs |

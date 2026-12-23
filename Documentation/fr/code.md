@@ -21,6 +21,7 @@ Les scripts sont dans **Jeu/Projet/Assets**. Leurs mesures sont en mètres, sauf
 | Les déplacements au clic et les détours | Trajet.cs |
 | L’ensemble du port, la mer, la lumière et la pluie | Rade.cs |
 | Le marché et la porte aux tomates | Marche.cs |
+| Les toits et les lanternes du marché | [ToitsEtLanternes.cs](../../Jeu/Projet/Assets/ToitsEtLanternes.cs), [Editor/FanalPrimeurs.cs](../../Jeu/Projet/Assets/Editor/FanalPrimeurs.cs) |
 | Les façades du quai et la rue d’en face | Logis.cs, ContreQuai.cs |
 | La citadelle et sa falaise | Citadelle.cs, Corniche.cs |
 | Le corps, la marche et le visage de Maëlle | Maelle.cs, Visage.cs |

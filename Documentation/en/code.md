@@ -21,6 +21,7 @@ The scripts are in **Jeu/Projet/Assets**. Their measurements are in meters, exce
 | Click movement and detours | Trajet.cs |
 | The whole harbor, the sea, the light and the rain | Rade.cs |
 | The market and the door with the tomatoes | Marche.cs |
+| The market roofs and lanterns | [ToitsEtLanternes.cs](../../Jeu/Projet/Assets/ToitsEtLanternes.cs), [Editor/FanalPrimeurs.cs](../../Jeu/Projet/Assets/Editor/FanalPrimeurs.cs) |
 | The quay’s storefronts and the street across from it | Logis.cs, ContreQuai.cs |
 | The citadel and its cliff | Citadelle.cs, Corniche.cs |
 | Maëlle’s body, walk and face | Maelle.cs, Visage.cs |

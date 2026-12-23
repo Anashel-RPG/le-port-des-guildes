@@ -2,23 +2,13 @@
 
 [English](../../README.md) · [Français](../fr/README.md) · [Español](../es/README.md) · [Português](../pt/README.md) · **Deutsch** · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [简体中文](../zh/README.md)
 
-<p><img src="../Images/banniere-de.jpg" alt="Der Hafen der Gilden, ein mittelalterlicher Hafen zum Erkunden und der Anfang deines eigenen Spiels" width="100%"></p>
-
-**[Spielen](#spielen)** · **[Loslegen](#loslegen)** · **[Deine Szene erstellen](#deine-szene-erstellen)** · **[Das Buch](#das-buch)** · **[Den Code verstehen](code.md)**
-
 </div>
 
-Der Hafen der Gilden ist ein kleines Unity-Spiel, das mit der KI Astra entstanden ist. Claude hat die Spieloberfläche ergänzt. Du kannst darin spazieren gehen und danach mit Claude oder Astra deine eigene spielbare Szene daraus machen. Du musst nicht programmieren können.
+# Der Hafen der Gilden
 
-<div align="center">
+Aus einem Bild haben wir einen Hafen gebaut, den du erkunden kannst. Mit demselben Unity-Projekt kannst du **aus deinem eigenen Bild oder deiner Idee eine spielbare Szene machen**. Beschreibe in deinen Worten, was passieren soll. Ein Programmierassistent setzt die Idee mit dir um.
 
-**[Auf dem Mac spielen](https://github.com/Anashel-RPG/le-port-des-guildes/releases/latest/download/Harbor-of-the-Guilds-Mac.zip)** · **[Unter Windows spielen](https://github.com/Anashel-RPG/le-port-des-guildes/releases/latest/download/Harbor-of-the-Guilds-Windows.zip)** · **[Das Buch lesen](https://github.com/Anashel-RPG/le-port-des-guildes/releases/latest/download/The-Harbor-of-the-Guilds.pdf)**
-
-</div>
-
-## Von der Vorlage zum Spiel
-
-Das Projekt begann mit der Illustration links. Rechts siehst du denselben Blickwinkel im Spiel.
+**[Auf dem Mac spielen](https://github.com/Anashel-RPG/le-port-des-guildes/releases/latest/download/Harbor-of-the-Guilds-Mac.zip)** · **[Unter Windows spielen](https://github.com/Anashel-RPG/le-port-des-guildes/releases/latest/download/Harbor-of-the-Guilds-Windows.zip)** · **[Szene erstellen](#deine-szene-erstellen)**
 
 <table>
 <tr>
@@ -27,73 +17,20 @@ Das Projekt begann mit der Illustration links. Rechts siehst du denselben Blickw
 </tr>
 </table>
 
-Das rechte Bild ist ein Screenshot aus Unity. Wir haben nur das Schild hinzugefügt. Die Kamera wurde so platziert, dass sie dem Bildausschnitt der Illustration entspricht. Die Oberfläche folgt der Vorlage, an derselben Stelle und in derselben Größe. Bram und Lise haben dort ihr Porträt, stehen aber noch nicht auf dem Kai. Auch die Menschenmenge fehlt. In beiden Bildern sind die Texte auf Französisch.
+*Das Originalbild und derselbe Blickwinkel in Unity.* In der [Demo 1.1](https://github.com/Anashel-RPG/le-port-des-guildes/releases/tag/v1.1) siehst du die geschwungenen Dächer, die neuen Laternen und die Burg auf den Klippen wie auf dem Bild.
 
-## Das Buch
+## Die Demo spielen
 
-Ein illustriertes Buch mit 39 Seiten erzählt, wie der Hafen entstanden ist, vom ersten Bild bis zum Spiel. Du siehst die Versuche, die Fehler und ihre Korrekturen und erfährst, wie viele Token das Projekt verbraucht und was es gekostet hat.
+Entpacke das Spiel und öffne **The Harbor of the Guilds**. Wähle deine Sprache und drücke die **Eingabetaste**. Zum Spielen brauchst du weder Unity noch einen KI-Assistenten.
 
-<p><a href="https://github.com/Anashel-RPG/le-port-des-guildes/releases/latest/download/The-Harbor-of-the-Guilds.pdf"><img src="../Images/livre-en.jpg" alt="Das Buch: der Umschlag und vier Innenseiten" width="100%"></a></p>
+Klicke in die Nähe des Schiffs, um zu laufen. Drücke an der Winde <kbd>E</kbd>, um das Segel zu setzen. Das Ziel springt dann von 2/3 auf 3/3.
 
-**[Buch herunterladen](https://github.com/Anashel-RPG/le-port-des-guildes/releases/latest/download/The-Harbor-of-the-Guilds.pdf)** (PDF, 38 MB). Es ist kostenlos und auf Englisch. Es gibt es auch [auf Französisch](https://github.com/Anashel-RPG/le-port-des-guildes/releases/latest/download/Le-port-des-guildes.pdf).
+<details>
+<summary>Steuerung, erster Start und Grenzen der Demo</summary>
 
-## Loslegen
+Das Spiel startet im Vollbildmodus. Mit **Cmd + Q** auf dem Mac oder **Alt + F4** unter Windows beendest du es. Beim ersten Start kann ein Hinweis zum Herausgeber erscheinen. Wir haben die Mac-Version getestet. Der Test auf einem Windows-PC steht noch aus.
 
-1. Lade das Projekt mit **Code → Download ZIP** herunter und entpacke es in einen eigenen Ordner.
-2. Öffne diesen Ordner in Claude Code oder in Astra.
-3. Schreibe „Hallo“.
-
-<p><img src="../Images/allo-de.jpg" alt="Beispiel für ein erstes Gespräch. Du schreibst Hallo und dein Assistent schlägt einen Spaziergang, eine Szene aus deiner Idee oder das Haus des Fährmanns vor." width="100%"></p>
-
-Du kannst in deiner Sprache schreiben. Die Antwort kann etwas von diesem Beispiel abweichen.
-
-### Was installiert wird
-
-Dein Assistent installiert Unity und nutzt es im Hintergrund. **Du öffnest Unity nie.** Rechne mit weniger als 30 Minuten bei einer Verbindung ab 50 Mbit/s. Fast die ganze Zeit entfällt auf den Download von etwa 5 GB.
-
-| Programm | Wofür es da ist | Was du tust |
-|:---|:---|:---|
-| Unity | Es baut dein Spiel. | Du erstellst ein Unity-Konto, meldest dich an und stimmst den Bedingungen zu. |
-| Blender, nur bei Bedarf | Damit entstehen neue Formen. | Du gibst deine Zustimmung. Dein Assistent erledigt den Rest. |
-
-> [!NOTE]
-> Du brauchst einen Mac oder PC und etwa 20 GB freien Speicher. Die Lizenz Unity Personal ist für berechtigte Personen kostenlos. Blender ist kostenlos.
-
-## Deine Szene erstellen
-
-Du beschreibst deine Idee einmal und kannst ein Bild anhängen. Dein Assistent hält dreimal an, um deine Zustimmung einzuholen. Am Ende übergibt er dir eine spielbare Kopie.
-
-| 1. Der Plan | 2. Das Modell | 3. Der Feinschliff |
-|:---|:---|:---|
-| Du siehst den Ort und den Weg, bevor gebaut wird. | Dein Assistent öffnet das Spiel und du probierst die Szene aus. | Du vergleichst Licht und Materialien mit deiner Vorlage. |
-
-Claude und Astra führen dasselbe Tagebuch. Du kannst also mit dem einen beginnen und mit dem anderen weitermachen. Für eine ausführlichere Anfrage fügst du den Text aus [start.txt](start.txt) ein.
-
-## Im Hafen
-
-<table>
-<tr>
-<td width="50%"><img src="../Images/port.jpg" alt="Kai, Markt, Zitadelle und Schiff vom Meer aus gesehen"><br>Der Kai führt am Markt entlang bis zum Schiff und seinem Kran.</td>
-<td width="50%"><img src="../Images/maelle.jpg" alt="Porträt von Maëlle in Rüstung vor dem Markt"><br>Maëlle wechselt Kleidung, Frisur und Schmuck.</td>
-</tr>
-<tr>
-<td><img src="../Images/couchant.jpg" alt="Maëlle läuft bei Sonnenuntergang zum Schiff"><br>Mit einer Taste wechselst du vom Tag zum Sonnenuntergang.</td>
-<td><img src="../Images/porte.jpg" alt="Eine Holztür zwischen einem Obststand und einem Töpferstand"><br>Das Haus des Fährmanns hinter dieser Tür muss noch gebaut werden.</td>
-</tr>
-</table>
-
-## Spielen
-
-1. Lade das Spiel für [Mac](https://github.com/Anashel-RPG/le-port-des-guildes/releases/latest/download/Harbor-of-the-Guilds-Mac.zip) oder für [Windows](https://github.com/Anashel-RPG/le-port-des-guildes/releases/latest/download/Harbor-of-the-Guilds-Windows.zip) herunter und entpacke die Datei. Mehr musst du nicht installieren.
-2. Öffne **The Harbor of the Guilds**. Wähle unter dem Titel deine Sprache und drücke die Eingabetaste. Das Spiel startet auf Englisch und merkt sich deine Wahl.
-3. Klicke in die Nähe des Schiffs, um zu laufen. Drücke an der Winde <kbd>E</kbd>, um das Segel zu setzen. Das Ziel springt dann von 2/3 auf 3/3.
-
-> [!NOTE]
-> Beim ersten Start kann dein Computer das Spiel blockieren, weil es kein kostenpflichtiges Zertifikat hat. Öffne auf dem Mac **Systemeinstellungen → Datenschutz & Sicherheit** und klicke auf **Dennoch öffnen**. Klicke unter Windows auf **Weitere Informationen** und dann auf **Trotzdem ausführen**.
-
-Das Spiel öffnet sich im Vollbild. Zum Beenden drückst du <kbd>Cmd</kbd> <kbd>Q</kbd> auf dem Mac oder <kbd>Alt</kbd> <kbd>F4</kbd> unter Windows.
-
-Die untere Leiste reagiert auf Klicks und auf die Tasten <kbd>1</kbd> bis <kbd>8</kbd>.
+Die Porträts von Bram und Lise, die Lebensbalken und Stufe 12 stammen aus dem Bild. Die Werte bleiben gleich. Maëlle erkundet den Kai allein.
 
 | Feld | Aktion |
 |:---|:---|
@@ -106,7 +43,7 @@ Die untere Leiste reagiert auf Klicks und auf die Tasten <kbd>1</kbd> bis <kbd>8
 | <kbd>7</kbd> Apfel | Markt ansehen |
 | <kbd>8</kbd> Pferd | Bucht ansehen |
 
-Alles Weitere steuerst du mit Maus und Tastatur.
+**Maus und Tastatur**
 
 | Taste | Aktion |
 |:---|:---|
@@ -114,36 +51,65 @@ Alles Weitere steuerst du mit Maus und Tastatur.
 | Rechtsklick und Mausrad | Kamera drehen und Abstand ändern |
 | <kbd>E</kbd> | Winde benutzen |
 | <kbd>G</kbd> | Garderobe öffnen |
-| <kbd>B</kbd> | Eine Kiste abstellen |
+| <kbd>B</kbd> | Baumodus öffnen und mit einem Klick eine Kiste platzieren |
 | <kbd>V</kbd> | Mit Maëlles Augen sehen |
 | <kbd>L</kbd> und <kbd>P</kbd> | Zum Sonnenuntergang wechseln, Regen einschalten |
 | <kbd>F2</kbd> und <kbd>F6</kbd> | Ansichten und Details des Hafens durchgehen |
-| <kbd>M</kbd> | Ton ausschalten |
-| <kbd>T</kbd> | Zum Titel zurückkehren und die Sprache ändern |
-| <kbd>Échap</kbd> | Zurück zum Gehen |
+| <kbd>M</kbd> | Ton ein- oder ausschalten |
+| <kbd>T</kbd> | Beim Erkunden zum Titel zurückkehren. In der Garderobe das Outfit wechseln. |
+| <kbd>Esc</kbd> | Zurück zum Gehen |
 
-## Inhalt des Ordners
+</details>
 
-| Ordner | Was du dort findest |
-|:---|:---|
-| [Jeu/Projet](../../Jeu/Projet) | Das Unity-Projekt mit zwei Szenen, den Skripten und den Ressourcen |
-| [Atelier](../../Atelier) | Die Referenzbilder, die Illustrationen und ein Rezept für eine Laterne |
-| [Documentation](..) | Der Leitfaden zum Code, die übersetzten Seiten und die Bilder dieser Seite |
-| [Outils](../../Outils) | Die Prüfung des Computers, die Installation von Unity, die Kontrollen und das Tagebuch |
-| [AGENTS.md](../../AGENTS.md) und [.agents](../../.agents) | Die Anweisungen und die Arbeitsweise des Assistenten |
-| [CLAUDE.md](../../CLAUDE.md) und [.claude](../../.claude) | Claudes Zugang zu denselben Anweisungen |
+## Deine Szene erstellen
 
-> [!IMPORTANT]
-> Dein Tagebuch und deine Versuche bleiben in Atelier/Essais, das Git ignoriert. Deine Szenen liegen in Jeu/Projet/Assets/MonJeu. Git verfolgt sie, und sie werden sichtbar, wenn du deine Kopie des Repositorys veröffentlichst.
+Die Tür neben den Tomaten bleibt in der Demo geschlossen. Was soll dahinter liegen?
 
-## Bekannte Grenzen
+<img src="../Images/porte.jpg" width="480" alt="Eine Holztür zwischen einem Obststand und einem Töpferstand">
 
-Die Lebensbalken und Stufe 12 stammen aus der Illustration. Sie ändern sich während des Spiels nicht.
+1. [Lade das bearbeitbare Unity-Projekt herunter](https://github.com/Anashel-RPG/le-port-des-guildes/archive/refs/heads/main.zip) und entpacke es. Es enthält die Quelldateien und die Anweisungen für deinen Assistenten.
+2. Öffne den Ordner **le-port-des-guildes-main** in **Codex** oder **Claude Code**. Schreibe **Hallo** in deiner Sprache. Dein Assistent prüft den Rechner und hilft dir, Unity einzurichten. Programmierkenntnisse brauchst du dafür keine.
+3. Füge ein Bild hinzu, beschreibe deine Idee oder probiere diese Anfrage aus.
 
-Beide Versionen des Spiels wurden auf einem Mac mit Unity 6000.7.1f1 erstellt. Die Mac-Version wurde ausprobiert. Die Windows-Version wurde noch nicht auf einem PC ausprobiert.
+> Baue hinter der Tür neben den Tomaten das Haus des Fährmanns. Ich möchte hineingehen, eine Laterne anzünden und wieder hinausgehen. Vom Kai aus möchte ich das Licht im Fenster sehen.
 
-Die Übersetzungen stammen von einer KI. Maßgeblich ist die englische Fassung. Den Spieltext kannst du in [Langues.txt](../../Jeu/Projet/Assets/Resources/Langues.txt) korrigieren. Die Kommentare im Code und die Ordnernamen sind auf Französisch.
+Du bestätigst den **Plan**, probierst den **spielbaren Entwurf** aus und vergleichst die **fertige Szene** mit deiner Vorlage. Nach deiner letzten Freigabe prüft der Assistent den ursprünglichen Hafen und gibt dir eine spielbare Kopie. [Vollständige Anfrage ansehen](start.txt).
 
-## Lizenz
+<details>
+<summary>Was du zum Bauen brauchst</summary>
 
-Der Code steht unter der [MIT-Lizenz](../../LICENSE). Bilder, Modelle, Texturen und Klänge stehen unter der Lizenz [Creative Commons Attribution 4.0](../../LICENCE-ART.md). Du kannst sie für dein eigenes Spiel verwenden, auch für ein kommerzielles.
+Du brauchst einen Mac oder Windows-PC. Plane für eine neue Unity-Installation etwa 20 GB freien Platz ein. Dein Assistent nutzt Unity im Hintergrund. Du meldest dich selbst bei Unity an und akzeptierst die Bedingungen. Für manche Modellierarbeiten ist auch Blender nötig.
+
+Dein Assistent arbeitet in einer eigenen Szene. Git ignoriert das lokale Protokoll in `Atelier/Essais`. Die Szenen in `Jeu/Projet/Assets/MonJeu` erfasst Git. Prüfe sie, bevor du deine Kopie veröffentlichst.
+
+</details>
+
+## Wie wir den Hafen gebaut haben
+
+Wir haben den Hafen mit Astra in Codex gebaut. Claude hat die Spieloberfläche gestaltet. Das illustrierte Buch zeigt den Weg vom ersten Bild zum spielbaren Kai und beschreibt die Versuche, Fehler und Kosten.
+
+**[Buch auf Englisch](https://github.com/Anashel-RPG/le-port-des-guildes/releases/latest/download/The-Harbor-of-the-Guilds.pdf)** · **[Buch auf Französisch](https://github.com/Anashel-RPG/le-port-des-guildes/releases/latest/download/Le-port-des-guildes.pdf)** · PDF mit je 39 Seiten
+
+<details>
+<summary>Weitere Ansichten des Hafens</summary>
+
+<table>
+<tr>
+<td width="50%"><img src="../Images/port.jpg" alt="Kai, Markt, Zitadelle und Schiff vom Meer aus gesehen"><br>Der Kai führt am Markt entlang bis zum Schiff und seinem Kran.</td>
+<td width="50%"><img src="../Images/maelle.jpg" alt="Porträt von Maëlle in Rüstung vor dem Markt"><br>Maëlle wechselt Kleidung, Frisur und Schmuck.</td>
+</tr>
+<tr>
+<td><img src="../Images/couchant.jpg" alt="Maëlle läuft bei Sonnenuntergang zum Schiff"><br>Mit einer Taste wechselst du vom Tag zum Sonnenuntergang.</td>
+<td><img src="../Images/porte.jpg" alt="Eine Holztür zwischen einem Obststand und einem Töpferstand"><br>Das Haus des Fährmanns hinter dieser Tür muss noch gebaut werden.</td>
+</tr>
+</table>
+
+</details>
+
+## Das Projekt erkunden
+
+[Codeleitfaden](code.md) · [Unity-Projekt](../../Jeu/Projet) · [Bildvorlagen](../../Atelier) · [Build-Werkzeuge](../../Outils) · [Anweisungen für den Assistenten](../../AGENTS.md)
+
+Das Spiel startet auf Englisch und bietet acht Sprachen. Die Ordnernamen und die Kommentare im Code sind auf Französisch. Übersetzungen kannst du in [Langues.txt](../../Jeu/Projet/Assets/Resources/Langues.txt) korrigieren.
+
+Der [Code steht unter der MIT-Lizenz](../../LICENSE). Für [Bilder, Modelle, Texturen und Klänge gilt CC BY 4.0](../../LICENCE-ART.md).

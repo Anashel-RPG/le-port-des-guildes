@@ -10,3 +10,6 @@
 *.fbx binary
 *.bytes binary
 *.pdf binary
+
+# Les études historiques restent dans Git et sont exclues des archives de travail.
+/Atelier/Archives export-ignore

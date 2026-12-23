@@ -21,6 +21,7 @@ Unityのシーンに入っているオブジェクトは少しだけです。港
 | クリックでの移動と回り道 | Trajet.cs |
 | 港全体、海、光、雨 | Rade.cs |
 | 市場とトマトのそばの扉 | Marche.cs |
+| 市場の屋根とランタン | [ToitsEtLanternes.cs](../../Jeu/Projet/Assets/ToitsEtLanternes.cs), [Editor/FanalPrimeurs.cs](../../Jeu/Projet/Assets/Editor/FanalPrimeurs.cs) |
 | 埠頭側の建物の正面と向かいの通り | Logis.cs, ContreQuai.cs |
 | 城塞と崖 | Citadelle.cs, Corniche.cs |
 | Maëlleの体、歩き方、顔 | Maelle.cs, Visage.cs |

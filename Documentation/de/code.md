@@ -21,6 +21,7 @@ Die Skripte liegen in **Jeu/Projet/Assets**. Ihre Maße sind in Metern, außer b
 | Bewegung per Klick und Umwege | Trajet.cs |
 | Der ganze Hafen, das Meer, das Licht und der Regen | Rade.cs |
 | Der Markt und die Tür mit den Tomaten | Marche.cs |
+| Marktdächer und Laternen | [ToitsEtLanternes.cs](../../Jeu/Projet/Assets/ToitsEtLanternes.cs), [Editor/FanalPrimeurs.cs](../../Jeu/Projet/Assets/Editor/FanalPrimeurs.cs) |
 | Die Fassaden am Kai und die Straße gegenüber | Logis.cs, ContreQuai.cs |
 | Die Zitadelle und ihre Klippe | Citadelle.cs, Corniche.cs |
 | Maëlles Körper, Gang und Gesicht | Maelle.cs, Visage.cs |

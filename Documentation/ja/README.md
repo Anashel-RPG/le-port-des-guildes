@@ -1,24 +1,14 @@
 <div align="center">
 
-[English](../../README.md) · [Français](../fr/README.md) · [Español](../es/README.md) · [Português](../pt/README.md) · [Deutsch](../de/README.md) · [한국어](../ko/README.md) · **日本語** · [简体中文](../zh/README.md)
-
-<p><img src="../Images/banniere-ja.jpg" alt="ギルドの港、歩いて楽しむ中世の港であり、自分のゲームの出発点" width="100%"></p>
-
-**[遊ぶ](#遊ぶ)** · **[はじめる](#はじめる)** · **[自分のシーンを作る](#自分のシーンを作る)** · **[本](#本)** · **[コードを理解する](code.md)**
+[English](../../README.md) · [Français](../fr/README.md) · [Español](../es/README.md) · [Português](../pt/README.md) · [Deutsch](../de/README.md) · [한국어](../ko/README.md) · <strong>日本語</strong> · [简体中文](../zh/README.md)
 
 </div>
 
-「ギルドの港」は、AIのAstraで作った小さなUnityゲームです。ゲーム画面の表示はClaudeが加えました。港を散歩したあと、ClaudeやAstraと一緒に、自分で遊べるシーンを作れます。プログラミングの知識は要りません。
+# ギルドの港
 
-<div align="center">
+一枚の絵から、歩いて探索できる港を作りました。同じ Unity プロジェクトを使えば、<strong>自分の絵やアイデアを実際に遊べるシーンにできます</strong>。作りたいものを言葉で伝え、コーディングアシスタントと一緒に形にしましょう。
 
-**[Macで遊ぶ](https://github.com/Anashel-RPG/le-port-des-guildes/releases/latest/download/Harbor-of-the-Guilds-Mac.zip)** · **[Windowsで遊ぶ](https://github.com/Anashel-RPG/le-port-des-guildes/releases/latest/download/Harbor-of-the-Guilds-Windows.zip)** · **[本を読む](https://github.com/Anashel-RPG/le-port-des-guildes/releases/latest/download/The-Harbor-of-the-Guilds.pdf)**
-
-</div>
-
-## 原画からゲームへ
-
-このプロジェクトは左のイラストから始まりました。右は、同じ角度から見たゲームの画面です。
+**[Mac で遊ぶ](https://github.com/Anashel-RPG/le-port-des-guildes/releases/latest/download/Harbor-of-the-Guilds-Mac.zip)<strong> · </strong>[Windows で遊ぶ](https://github.com/Anashel-RPG/le-port-des-guildes/releases/latest/download/Harbor-of-the-Guilds-Windows.zip)<strong> · </strong>[シーンを作る](#自分のシーンを作る)**
 
 <table>
 <tr>
@@ -27,73 +17,20 @@
 </tr>
 </table>
 
-右の画像はUnityの画面をそのまま撮ったものです。加えたのはラベルだけです。カメラはイラストの構図に合わせて置きました。画面の表示も、原画と同じ位置と大きさにしています。BramとLiseは肖像だけで、まだ埠頭にはいません。人混みもまだありません。どちらの画像も文字はフランス語です。
+<em>最初の絵と、同じ角度から見た Unity の画面です。</em> [体験版 1.1](https://github.com/Anashel-RPG/le-port-des-guildes/releases/tag/v1.1) では、画面に写っている新しい屋根やランタン、崖の上の城を見られます。
 
-## 本
+## 体験版で遊ぶ
 
-最初の一枚からゲームになるまでの港づくりを語る、39ページの絵入りの本です。試したこと、見つかった欠点とその直し方がわかります。使ったトークン数と費用も載っています。
+ファイルを解凍し、<strong>The Harbor of the Guilds</strong> を開きます。言語を選んで <strong>Enter</strong> キーを押してください。Unity をインストールしたり、AI アシスタントを使ったりせずに遊べます。
 
-<p><a href="https://github.com/Anashel-RPG/le-port-des-guildes/releases/latest/download/The-Harbor-of-the-Guilds.pdf"><img src="../Images/livre-en.jpg" alt="本の表紙と中の4ページ" width="100%"></a></p>
+船の近くをクリックすると走ります。ウインチの前で <kbd>E</kbd> を押すと帆が広がり、目標が2/3から3/3に変わります。
 
-**[本をダウンロード](https://github.com/Anashel-RPG/le-port-des-guildes/releases/latest/download/The-Harbor-of-the-Guilds.pdf)**（PDF、38MB）。無料で、英語で書かれています。[フランス語版](https://github.com/Anashel-RPG/le-port-des-guildes/releases/latest/download/Le-port-des-guildes.pdf)もあります。
+<details>
+<summary>操作方法、初回起動と体験版の範囲</summary>
 
-## はじめる
+ゲームは全画面で起動します。終了するには Mac では <strong>Cmd + Q</strong>、Windows では <strong>Alt + F4</strong> を押します。初回起動時に発行元についての警告が出る場合があります。Mac 版は動作を確認しました。Windows 版はまだ Windows PC で確認していません。
 
-1. **Code → Download ZIP** でプロジェクトをダウンロードし、好きなフォルダーに展開します。
-2. そのフォルダーをClaude CodeまたはAstraで開きます。
-3. 「こんにちは」と入力します。
-
-<p><img src="../Images/allo-ja.jpg" alt="最初のやり取りの例。こんにちはと入力すると、アシスタントが散歩、自分のアイデアから作るシーン、渡し守の家のどれかを提案します。" width="100%"></p>
-
-ふだん使う言語で入力できます。実際の返事はこの例と少し違うことがあります。
-
-### インストールされるもの
-
-アシスタントがUnityをインストールし、裏側で動かします。**自分でUnityを開くことはありません。** 50Mb/s以上の回線なら30分以内に終わります。そのほとんどは、約5GBのダウンロードにかかる時間です。
-
-| プログラム | 使いみち | あなたがすること |
-|:---|:---|:---|
-| Unity | ゲームを組み立てます。 | Unityアカウントを作ってサインインし、規約に同意します。 |
-| Blender（必要なときだけ） | 新しい形を作るときに使います。 | インストールに同意します。あとはアシスタントが行います。 |
-
-> [!NOTE]
-> MacまたはPCと、約20GBの空き容量が必要です。Unity Personalライセンスは、条件を満たす人は無料です。Blenderは無料です。
-
-## 自分のシーンを作る
-
-アイデアの説明は一度だけで済みます。画像を添えてもかまいません。アシスタントは三回止まって確認を求めます。最後に、遊べるコピーを受け取れます。
-
-| 1. 計画 | 2. 試作 | 3. 仕上げ |
-|:---|:---|:---|
-| 作り始める前に、場所と道筋を確かめます。 | アシスタントがゲームを開くので、シーンを試します。 | 光と素材を参考画像と見比べます。 |
-
-ClaudeとAstraは同じ作業記録を使うので、片方で始めて、もう片方で続けられます。もっと詳しく頼むときは、[start.txt](start.txt) の文章を貼り付けてください。
-
-## 港の風景
-
-<table>
-<tr>
-<td width="50%"><img src="../Images/port.jpg" alt="海から見た埠頭、市場、城塞、船"><br>埠頭は市場に沿って、船とクレーンまで続きます。</td>
-<td width="50%"><img src="../Images/maelle.jpg" alt="市場の前に立つ鎧姿のMaëlle"><br>Maëlleは服、髪型、装身具を替えられます。</td>
-</tr>
-<tr>
-<td><img src="../Images/couchant.jpg" alt="夕暮れの中を船へ走るMaëlle"><br>キー一つで昼から夕暮れに変わります。</td>
-<td><img src="../Images/porte.jpg" alt="果物の屋台と陶器の屋台の間にある木の扉"><br>この扉の奥に、これから渡し守の家を建てます。</td>
-</tr>
-</table>
-
-## 遊ぶ
-
-1. [Mac](https://github.com/Anashel-RPG/le-port-des-guildes/releases/latest/download/Harbor-of-the-Guilds-Mac.zip)版または[Windows](https://github.com/Anashel-RPG/le-port-des-guildes/releases/latest/download/Harbor-of-the-Guilds-Windows.zip)版のゲームをダウンロードし、ファイルを展開します。ほかにインストールするものはありません。
-2. **The Harbor of the Guilds** を開きます。タイトルの下で言語を選び、Enterキーを押してください。ゲームは英語で始まり、選んだ言語を覚えます。
-3. 船の近くをクリックすると走ります。ウインチの前で <kbd>E</kbd> を押すと帆が広がり、目標が2/3から3/3に変わります。
-
-> [!NOTE]
-> 有料の証明書がないため、初回はパソコンがゲームをブロックすることがあります。Macでは **システム設定 → プライバシーとセキュリティ** を開き、**このまま開く** を押します。Windowsでは **詳細情報** を押し、続けて **実行** を押します。
-
-ゲームは全画面で開きます。終了するには、Macでは <kbd>Cmd</kbd> <kbd>Q</kbd>、Windowsでは <kbd>Alt</kbd> <kbd>F4</kbd> を押します。
-
-下のバーは、クリックか <kbd>1</kbd> から <kbd>8</kbd> のキーで使います。
+Bram と Liseの肖像、体力ゲージ、レベル 12 は元の絵に描かれていたものです。数値は変わりません。Maëlle は一人で波止場を歩きます。
 
 | 枠 | 動作 |
 |:---|:---|
@@ -106,7 +43,7 @@ ClaudeとAstraは同じ作業記録を使うので、片方で始めて、もう
 | <kbd>7</kbd> りんご | 市場を見る |
 | <kbd>8</kbd> 馬 | 入り江を見る |
 
-そのほかの操作にはマウスとキーボードを使います。
+<strong>マウスとキーボード</strong>
 
 | キー | 動作 |
 |:---|:---|
@@ -114,36 +51,65 @@ ClaudeとAstraは同じ作業記録を使うので、片方で始めて、もう
 | 右クリックとホイール | カメラを回し、距離を変える |
 | <kbd>E</kbd> | ウインチを使う |
 | <kbd>G</kbd> | 衣装を開く |
-| <kbd>B</kbd> | 木箱を置く |
+| <kbd>B</kbd> | 建築モードに切り替え、クリックして木箱を置く |
 | <kbd>V</kbd> | Maëlleの目で見る |
 | <kbd>L</kbd> と <kbd>P</kbd> | 夕暮れにする、雨を降らせる |
 | <kbd>F2</kbd> と <kbd>F6</kbd> | 港の眺めと細部を順に見る |
-| <kbd>M</kbd> | 音を消す |
-| <kbd>T</kbd> | タイトルに戻って言語を変える |
-| <kbd>Échap</kbd> | 歩行に戻る |
+| <kbd>M</kbd> | 音のオンとオフを切り替える |
+| <kbd>T</kbd> | 散策中はタイトルに戻る。衣装画面では服を着替える |
+| <kbd>Esc</kbd> | 歩行に戻る |
 
-## フォルダーの中身
+</details>
 
-| フォルダー | 入っているもの |
-|:---|:---|
-| [Jeu/Projet](../../Jeu/Projet) | 二つのシーン、スクリプト、リソースを含むUnityプロジェクト |
-| [Atelier](../../Atelier) | 参考画像、イラスト、ランタンの作例 |
-| [Documentation](..) | コードの案内、翻訳ページ、このページの画像 |
-| [Outils](../../Outils) | パソコンの確認、Unityのインストール、プロジェクトの点検、作業記録 |
-| [AGENTS.md](../../AGENTS.md) と [.agents](../../.agents) | アシスタントへの指示と作業の進め方 |
-| [CLAUDE.md](../../CLAUDE.md) と [.claude](../../.claude) | Claudeが同じ指示を読むための入口 |
+## 自分のシーンを作る
 
-> [!IMPORTANT]
-> 作業記録と試作は、Gitが無視するAtelier/Essaisに残ります。自分のシーンはJeu/Projet/Assets/MonJeuにあります。こちらはGitの管理対象なので、リポジトリのコピーを公開すると見えるようになります。
+体験版ではトマトの隣の扉は閉まっています。その向こうにどんな場所を作りますか？
 
-## わかっている制限
+<img src="../Images/porte.jpg" width="480" alt="果物の屋台と陶器の屋台の間にある木の扉">
 
-体力バーとレベル12はイラストから取ったものです。ゲーム中は変わりません。
+1. [編集用の Unity プロジェクトをダウンロード](https://github.com/Anashel-RPG/le-port-des-guildes/archive/refs/heads/main.zip)して解凍します。ソースファイルとアシスタント用の手順が入っています。
+2. <strong>Codex</strong> または <strong>Claude Code</strong> で <strong>le-port-des-guildes-main</strong> フォルダーを開き、<strong>こんにちは</strong> と入力します。アシスタントがコンピューターの状態を確認し、Unity の設定を手伝います。自分でコードを書く必要はありません。
+3. 画像を添付するか、アイデアを説明します。次の依頼から始めても構いません。
 
-どちらの版もMacのUnity 6000.7.1f1でビルドしました。Mac版は動作を試しました。Windows版は、まだPCで試していません。
+> トマトの隣の扉の奥に渡し守の家を作ってください。中に入ってランタンを灯し、外に戻れるようにしてください。波止場に戻ったとき、窓に明かりが見えるようにしたいです。
 
-翻訳はAIによるもので、英語版が基準です。ゲーム内の文章は [Langues.txt](../../Jeu/Projet/Assets/Resources/Langues.txt) で直せます。コードのコメントとフォルダー名はフランス語です。
+<strong>設計案</strong>を確認し、<strong>試作版</strong>で遊んでから、<strong>完成したシーン</strong>を参考画像と比べます。最後に承認すると、アシスタントが元の港を確認して、遊べるゲームを渡します。[依頼文の全文を読む](start.txt)
 
-## ライセンス
+<details>
+<summary>シーンの制作に必要なもの</summary>
 
-コードは [MITライセンス](../../LICENSE)です。画像、モデル、テクスチャ、音は [Creative Commons Attribution 4.0](../../LICENCE-ART.md) ライセンスです。商用も含めて、自分のゲーム作りに使えます。
+Mac または Windows PC を使います。Unity の新規インストールには約 20 GB の空き容量が必要です。アシスタントがバックグラウンドで Unity を実行します。Unity へのログインと規約への同意は自分で行います。モデリングの内容によっては Blender も必要です。
+
+アシスタントは別のシーンで作業します。Git は `Atelier/Essais` の作業記録を無視し、`Jeu/Projet/Assets/MonJeu` のシーンを追跡します。公開前にシーンの内容を確認してください。
+
+</details>
+
+## 港ができるまで
+
+Codex で Astra と港を作り、Claude でゲームのインターフェースを追加しました。最初の一枚から遊べる波止場になるまでの試行錯誤と費用を、図版を交えて本にまとめました。
+
+**[英語版を読む](https://github.com/Anashel-RPG/le-port-des-guildes/releases/latest/download/The-Harbor-of-the-Guilds.pdf)<strong> · </strong>[フランス語版を読む](https://github.com/Anashel-RPG/le-port-des-guildes/releases/latest/download/Le-port-des-guildes.pdf)** · 各 39 ページの PDF
+
+<details>
+<summary>港のほかの風景</summary>
+
+<table>
+<tr>
+<td width="50%"><img src="../Images/port.jpg" alt="海から見た埠頭、市場、城塞、船"><br>埠頭は市場に沿って、船とクレーンまで続きます。</td>
+<td width="50%"><img src="../Images/maelle.jpg" alt="市場の前に立つ鎧姿のMaëlle"><br>Maëlleは服、髪型、装身具を替えられます。</td>
+</tr>
+<tr>
+<td><img src="../Images/couchant.jpg" alt="夕暮れの中を船へ走るMaëlle"><br>キー一つで昼から夕暮れに変わります。</td>
+<td><img src="../Images/porte.jpg" alt="果物の屋台と陶器の屋台の間にある木の扉"><br>この扉の奥に、これから渡し守の家を建てます。</td>
+</tr>
+</table>
+
+</details>
+
+## プロジェクトを見る
+
+[コードガイド](code.md) · [Unity プロジェクト](../../Jeu/Projet) · [参考画像](../../Atelier) · [ビルドツール](../../Outils) · [アシスタントへの指示](../../AGENTS.md)
+
+ゲームは英語で起動し、8 言語に対応しています。フォルダー名とコードのコメントはフランス語です。翻訳は [Langues.txt](../../Jeu/Projet/Assets/Resources/Langues.txt) で修正できます。
+
+[コードは MIT ライセンス](../../LICENSE)、[画像、モデル、テクスチャ、音声は CC BY 4.0](../../LICENCE-ART.md) で公開しています。
