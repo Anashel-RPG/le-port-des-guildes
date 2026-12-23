@@ -5,10 +5,9 @@ namespace Port {
     internal sealed partial class Panneau {
         internal Vector3 joueuse,repere;
         internal float direction;
-        float debutAide=-1;
         // Les pièces viennent de l'image du briefing. Elles gardent leur place et leur taille.
         const float U=1360f/1672;
-        readonly Texture2D barre=Resources.Load<Texture2D>("HudBarre"),carte=Resources.Load<Texture2D>("HudCarte"),
+        readonly Texture2D barre=Resources.Load<Texture2D>("HudBarre"),plan=Resources.Load<Texture2D>("HudPlan"),anneau=Resources.Load<Texture2D>("HudAnneau"),
             gauche=Resources.Load<Texture2D>("HudGauche"),quete=Resources.Load<Texture2D>("HudQuete"),queteFinie=Resources.Load<Texture2D>("HudQueteFinie"),
             fleche=Resources.Load<Texture2D>("HudFleche"),marteau=Resources.Load<Texture2D>("HudMarteau");
         // Bords des huit cases dans la gravure, large de 1664 pixels.
@@ -29,16 +28,18 @@ namespace Port {
             var r=B(W*.5f-135,20,270,42);
             Cadre(r);Label(r,lieu,21,ivoire,true,true);
         }
-        // La rue peinte tourne entre les maisons. La flèche en suit le milieu.
-        static readonly Vector3[] rue={new Vector3(1569,139,-5.53f),new Vector3(1565,125,-4.23f),new Vector3(1537,94,0),new Vector3(1541,60,5.53f)};
+        // La rue peinte tourne entre les maisons. Maëlle en suit le milieu.
+        static readonly Vector3[] rue={new Vector3(1567,130,-5.53f),new Vector3(1565,125,-4.23f),new Vector3(1551,112,0),new Vector3(1539,97,5.53f)};
+        readonly Material cadran=new Material(Resources.Load<Shader>("HudCadran"));
+        // Le plan tourne avec Maëlle. La flèche pointe toujours vers le haut.
         void PetiteCarte(){
-            Image(Droite(1436,0,236,234),carte);
+            if(Event.current.type!=EventType.Repaint)return;
             int i=joueuse.z<rue[1].z?0:joueuse.z<rue[2].z?1:2;
             var p=Vector3.Lerp(rue[i],rue[i+1],InverseLerp(rue[i].z,rue[i+1].z,joueuse.z));
-            var avant=GUI.matrix;
-            GUI.matrix=avant*Matrix4x4.TRS(new Vector3(W-(1672-p.x-joueuse.x*1.6f)*U,p.y*U,0),Quaternion.Euler(0,0,direction),Vector3.one);
-            Image(B(-25*U,-25*U,50*U,50*U),fleche);
-            GUI.matrix=avant;
+            cadran.SetVector("_Lieu",new Vector4(p.x+joueuse.x*1.6f-1557,p.y-117,Sin(direction*Deg2Rad),Cos(direction*Deg2Rad)));
+            Graphics.DrawTexture(Droite(1461,21,192,192),plan,cadran);
+            Image(Droite(1436,0,236,234),anneau);
+            Image(Droite(1540,100,50,50),fleche);
         }
         // Deux des trois voiles sont déjà hautes. Le treuil lève la dernière.
         void Quete(bool lever,float voile)=>Image(Droite(1410,228,262,82),lever&&voile>=.99f?queteFinie:quete);
@@ -71,18 +72,15 @@ namespace Port {
                 }
                 if(GUI.Button(r,GUIContent.none,GUIStyle.none))action=actions[i];
             }
-            if(debutAide<0)debutAide=Time.unscaledTime;
             string aide=survol>=0?(survol+1)+"   "+NomCase(survol,mode,vuePort,lever,muet):
-                mode==Vue.Construction?"Clic gauche   Poser       Clic droit   Retirer       Échap   Revenir au quai":
-                Time.unscaledTime-debutAide<14&&!proche?"Clic   Marcher     Clic droit   Tourner     V   Vue subjective     P   Pluie     L   Couchant     F2   Vues du port     F1   Interface":null;
+                mode==Vue.Construction?"Clic gauche   Poser       Clic droit   Retirer       Échap   Revenir au quai":null;
             if(aide!=null){
-                float l=survol>=0?270:910;
+                float l=survol>=0?270:620;
                 var info=B(W*.5f-l*.5f,H-140,l,30);
                 Peindre(info,new Color(.028f,.047f,.092f,.85f),9);
                 Label(info,aide,16,ivoire,false,true);
             }else if(mode==Vue.Marche&&proche&&!lever&&
                 Bouton(B(W*.5f-108,H-151,216,43),"E","Hisser la voile",true))action=7;
-            // La flèche tourne la matrice. Elle passe après les boutons.
             PetiteCarte();
             return action;
         }

@@ -32,8 +32,9 @@ namespace Port {
         for(int i=0;i<8;i++)
             if(Input.GetKeyDown(KeyCode.Alpha1+i)||Input.GetKeyDown(KeyCode.Keypad1+i)){Action(Panneau.ActionDeCase(i));return;}
     }
+    float virage;
     void RenseignerTableau(){
-        hud.joueuse=corps.position;hud.direction=corps.eulerAngles.y;
+        hud.joueuse=corps.position;hud.direction=Mathf.SmoothDampAngle(hud.direction,corps.eulerAngles.y,ref virage,.12f);
         hud.repere=optique.WorldToScreenPoint(treuil);
     }
  }
