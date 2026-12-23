@@ -6,7 +6,7 @@
 
 </div>
 
-Le port des guildes est un petit jeu Unity fabriqué avec l’IA Astra. Tu peux t’y promener, puis t’en servir pour créer ta propre scène jouable avec Claude ou Astra. Tu n’as pas besoin de savoir programmer.
+Le port des guildes est un petit jeu Unity fabriqué avec l’IA Astra. Claude a ajouté l’interface de jeu. Tu peux t’y promener, puis t’en servir pour créer ta propre scène jouable avec Claude ou Astra. Tu n’as pas besoin de savoir programmer.
 
 ## Du briefing au jeu
 
@@ -15,11 +15,11 @@ Le projet est parti de l’illustration de gauche. À droite, tu vois le même a
 <table>
 <tr>
 <td width="50%"><img src="Documentation/Images/briefing.jpg" alt="Briefing : l’illustration de départ, avec Maëlle qui court vers le navire"></td>
-<td width="50%"><img src="Documentation/Images/meme-angle.jpg" alt="Astra dans Unity : Maëlle court sur le quai du jeu, sous le même angle"></td>
+<td width="50%"><img src="Documentation/Images/meme-angle.jpg" alt="Le jeu dans Unity : Maëlle court sur le quai, sous le même angle et avec la même interface"></td>
 </tr>
 </table>
 
-L’image de droite est une capture de Unity. Nous y avons seulement ajouté l’étiquette. La caméra a été placée pour reprendre le cadrage de l’illustration. Les deux compagnons, la foule et l’interface du briefing ne font pas partie du jeu.
+L’image de droite est une capture de Unity. Nous y avons seulement ajouté l’étiquette. La caméra a été placée pour reprendre le cadrage de l’illustration. L’interface reprend celle du briefing, à la même place et à la même taille. Bram et Lise y ont leur portrait, mais ils ne sont pas encore sur le quai. La foule n’y est pas non plus.
 
 ## Commencer
 
@@ -61,7 +61,22 @@ Claude et Astra tiennent le même journal. Tu peux donc commencer avec l’un et
 
 1. Installe **Unity 6000.7.1f1** et active ta licence. Ajoute le dossier **Jeu/Projet** dans Unity Hub. Attends la fin de l’import.
 2. Ouvre **Assets/Depart/Quai.unity**. Clique sur Play puis appuie sur Entrée au titre.
-3. Clique près du navire pour courir. Au treuil, appuie sur <kbd>E</kbd> pour déployer la voile.
+3. Clique près du navire pour courir. Au treuil, appuie sur <kbd>E</kbd> pour déployer la voile. L’objectif passe alors de 2/3 à 3/3.
+
+La barre du bas répond au clic et aux touches <kbd>1</kbd> à <kbd>8</kbd>.
+
+| Case | Action |
+|:---|:---|
+| <kbd>1</kbd> Marteau | Construire |
+| <kbd>2</kbd> Botte | Ouvrir la garde-robe |
+| <kbd>3</kbd> Corde | Aller au treuil |
+| <kbd>4</kbd> Planches | Visiter les détails du port |
+| <kbd>5</kbd> Voile | Aller au treuil et hisser la voile, ou l’affaler |
+| <kbd>6</kbd> Sifflet | Couper ou remettre le son |
+| <kbd>7</kbd> Pomme | Voir le marché |
+| <kbd>8</kbd> Cheval | Voir la rade |
+
+Les autres commandes passent par la souris et le clavier.
 
 | Touche | Action |
 |:---|:---|
@@ -97,6 +112,8 @@ Un livre de 39 pages raconte la fabrication du port, de la première image au je
 > Ton journal et tes épreuves restent dans Atelier/Essais, que Git ignore. Tes scènes sont dans Jeu/Projet/Assets/MonJeu. Git les suit, et elles seront visibles si tu publies ta copie du dépôt.
 
 ## Limites connues
+
+Les barres de vie et le niveau 12 viennent de l’illustration. Ils ne changent pas pendant la partie.
 
 Le projet a compilé sur Mac avec Unity 6000.7.1f1. La compilation Windows de cette version modifiable reste à vérifier.
 

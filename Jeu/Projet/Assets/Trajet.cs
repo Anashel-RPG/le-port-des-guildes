@@ -67,7 +67,7 @@ namespace Port {
     }
     void AnnulerMarche(){
         if(restant>0)mouvement=V.zero;
-        restant=0;enCourse=false;tempsClic=-9;
+        restant=0;enCourse=false;tempsClic=-9;hisserArrivee=false;
         if(balise)balise.gameObject.SetActive(false);
     }
     Transform CreerBalise(){
@@ -120,7 +120,7 @@ namespace Port {
         int n=Tracer(corps.position,but);
         if(n==0)return false;
         bool doubleClic=maintenant-tempsClic<=.34f&&(dernierClic-but).sqrMagnitude<.16f;
-        restant=n;enCourse=rapide||doubleClic||AssezLoin(corps.position,n);tempsClic=maintenant;dernierClic=but;
+        hisserArrivee=false;restant=n;enCourse=rapide||doubleClic||AssezLoin(corps.position,n);tempsClic=maintenant;dernierClic=but;
         if(!balise)balise=CreerBalise();
         balise.gameObject.SetActive(true);
         balise.position=but+.057f*V.up;

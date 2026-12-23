@@ -2,15 +2,14 @@ using UnityEngine;
 using static UnityEngine.Mathf;
 namespace Port {
     // Une seule couche de commandes pour la souris et le clavier.
-    internal sealed class Panneau {
+    internal sealed partial class Panneau {
         static readonly Color encre=new Color(.037f,.082f,.13f,.93f),medal=Forme.C(0xe7b769),clair=Forme.C(0xffe4a4),ivoire=Forme.C(0xfff4da),brun=Forme.C(0x583921),fade=Forme.C(0xb6c9d2),sel=Forme.C(0x137a7c);
-        readonly Texture2D photo,sceaux;
+        readonly Texture2D sceaux;
         GUIStyle texte,titre;
         float sc,W,H;
         Font face;
         public Panneau(){
             sceaux=Resources.Load<Texture2D>("Sceaux");
-            photo=Resources.Load<Texture2D>("MaellePortrait");
             face=Font.CreateDynamicFontFromOSFont(new[]{"Georgia","Palatino","Times New Roman","Arial"},32);
         }
         static Rect B(float x,float y,float w,float h)=>new Rect(x,y,w,h);
@@ -191,16 +190,7 @@ namespace Port {
             if(Bouton(B(x+163,y+541,138,40),"R",portrait?"En pied":"Visage",portrait))action=13;
             return action;
         }
-        public bool BloqueMarche(Vector3 mouse,bool proche,bool stats){
-            float facteur=Min(Screen.width/1360f,Screen.height/765f);
-            float w=Screen.width/facteur,h=Screen.height/facteur;
-            float x=mouse.x/facteur,y=(Screen.height-mouse.y)/facteur;
-            bool bas=y>=h-68&&Abs(x-w*.5f)<455;
-            bool message=proche?y>=h-137&&y<h-84&&Abs(x-w*.5f)<114:
-                                 y>=h-104&&y<h-67&&Abs(x-w*.5f)<347;
-            return bas||message||x<=255&&y<=(stats?143:102)||x>=w-320&&y<=102;
-        }
-        public bool Bloque(Vector3 mouse)=>mouse.y<sc*82||mouse.y>Screen.height-sc*110;
+        public bool Bloque(Vector3 mouse)=>BloqueMarche(mouse,false,false);
         public int Dessiner(Vue mode,bool garde,Parure parure,bool salon,int coupe,int nuance,int teinte,bool portrait,bool yeux,int vuePort,int couches,bool proche,bool lever,float voile,float signal,float z,bool pluie,bool soir,bool muet,int fps){
             if(texte==null){
                 texte=new GUIStyle(GUI.skin.label){fontStyle=FontStyle.Normal,padding=new RectOffset(0,0,0,0)};
@@ -211,15 +201,12 @@ namespace Port {
             sc=Min(largeur/1360f,hauteur/765f);W=largeur/sc;H=hauteur/sc;
             Matrix4x4 old=GUI.matrix;
             GUI.matrix=Matrix4x4.Scale(new Vector3(sc,sc,1));
-            Cadre(B(44,25,203,62),12);
-            var med=B(19,17,78,78);Cadre(med,39);Peindre(Int(med,5),Color.white,34,photo);
-            Label(B(108,29,145,27),"Maëlle",22,ivoire,true);
-            string metier=mode==Vue.Marche?(yeux?"Vue subjective":"Le port des guildes"):mode==Vue.Tenue?"Garde-robe":"Construction";
+            string metier=mode==Vue.Marche?null:mode==Vue.Tenue?"Garde-robe":"Construction";
             if(vuePort!=0)metier=vuePort==4?"Les primeurs":vuePort==1?"Vue du dessus":vuePort==2?"Les devantures":"Trois-quarts";
             if(vuePort==PortTest.VueRade)metier="La rade";
             if(vuePort>=5)metier=PortTest.detailsPort[vuePort-5].nom;
-            Label(B(108,56,145,21),metier,14,clair);
-            if(fps>=0){Cadre(B(24,103,112,32));Label(B(25,103,110,32),fps+" images/s",14,ivoire,false,true);}
+            Identite(metier);
+            if(fps>=0){Cadre(B(24,262,112,32));Label(B(25,262,110,32),fps+" images/s",14,ivoire,false,true);}
             if(vuePort>=5){
                 int n=vuePort-4,total=PortTest.detailsPort.Length;
                 if(Bouton(B(W-259,22,234,48),"F6",n==total?"Fin de visite":$"Vue suivante   {n} / {total}",true))action=16;
@@ -257,40 +244,17 @@ namespace Port {
                 }
                 Label(B(x+20,y+229,226,28),"Flèches pour choisir la teinte",14,fade);
                 if(Bouton(B(x,y+278,258,43),"R",portrait?"Voir la silhouette":"Voir le visage",portrait))action=13;
-            } else {
-                float x=W-314;
-                Cadre(B(x,23,290,73),11);
-                Label(B(x+17,31,259,27),mode==Vue.Construction?"Aménager le quai":lever?(voile>=.99f?"Grand-voile hissée":"La voile se lève"):"La voile de la guilde",19,ivoire,true);
-                string phrase=mode==Vue.Construction?"Clic gauche pour poser la caisse":proche?"E   "+(lever?"Affaler":"Hisser")+" la voile":"Rejoindre le treuil du navire";
-                Label(B(x+17,58,260,23),phrase,15,clair);
-                Peindre(B(x+17,83,255,4),brun,2);
-                Peindre(B(x+17,83,255*(lever||mode==Vue.Construction?1:Clamp01((z+5)/9.2f)),4),lever?sel:medal,2);
+            }
+            if(mode!=Vue.Tenue){
+                action=Tableau(mode,yeux,vuePort,proche,lever,voile,muet);
+                GUI.matrix=old;return action;
             }
             float bottom=H-63;
-            if(mode==Vue.Marche&&proche){
-                if(Bouton(B(W*.5f-108,bottom-69,216,43),"E",lever?"Affaler la voile":"Hisser la voile",true))action=7;
-            }else{
-                string aide=mode==Vue.Marche?"Clic au sol   Marcher ou courir     Maj + clic   Courir     Clic droit   Tourner     F2   Port     F6   Détails":
-                    mode==Vue.Construction?"Clic droit   Retirer la caisse              Échap   Revenir au quai":"Clic droit   Pivoter       Molette   Zoomer       Échap   Retour";
-                var info=B(W*.5f-391,bottom-37,782,29);
-                Peindre(info,new Color(.028f,.047f,.092f,.77f),9);
-                Label(info,aide,15,ivoire,false,true);
-            }
-            if(mode==Vue.Tenue&&Bouton(B(22,fps>=0?147:109,222,43),"H",salon?"Retour à la tenue":"Coiffure et couleur",salon))action=50;
-            float left=W*.5f-385;
-            if(mode==Vue.Marche){
-                left-=62;
-                bool large=vuePort==PortTest.VueRade;
-                if(Bouton(B(left-2,bottom,118,43),"C",large?"Maëlle":"La rade",large))action=9;
-                left+=124;
-            }
-            if(Bouton(B(left,bottom,156,43),"V",yeux&&mode==Vue.Marche?"Vue arrière":"Vue subjective",yeux&&mode==Vue.Marche))action=4;
-            if(Bouton(B(left+162,bottom,141,43),"B","Construction",mode==Vue.Construction))action=2;
-            if(Bouton(B(left+309,bottom,136,43),"G","Garde-robe",mode==Vue.Tenue))action=3;
-            if(Bouton(B(left+451,bottom,95,43),"P","Pluie",pluie))action=5;
-            if(Bouton(B(left+552,bottom,119,43),"L","Couchant",soir))action=6;
-            if(Bouton(B(left+677,bottom,93,43),"M",muet?"Muet":"Son"))action=8;
-            if(mode!=Vue.Marche&&GUI.Button(B(18,17,230,76),GUIContent.none,GUIStyle.none))action=1;
+            var info=B(W*.5f-300,bottom-40,600,30);
+            Peindre(info,new Color(.028f,.047f,.092f,.8f),9);
+            Label(info,"Clic droit   Pivoter       Molette   Zoomer       Échap   Retour",16,ivoire,false,true);
+            if(Bouton(B(22,fps>=0?304:266,222,43),"H",salon?"Retour à la tenue":"Coiffure et couleur",salon))action=50;
+            if(Bouton(B(W*.5f-105,bottom,210,43),"G","Revenir au quai",true))action=3;
             GUI.matrix=old;return action;
         }
     }

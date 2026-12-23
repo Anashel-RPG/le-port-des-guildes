@@ -128,6 +128,7 @@ namespace Port {
             if(bouton==7)Hisse();
             if(bouton==8)muet=!muet;
             if(bouton==9)BasculerRade();
+            if(bouton==70||bouton==71)AllerAuTreuil(bouton==71);
             if(bouton==13)BasculerPortrait();
             if(bouton>=50&&bouton<65)Coiffure(bouton);
             if(bouton==17)Equiper(!maelle.garde);
@@ -177,6 +178,7 @@ namespace Port {
                 if(etat.Mode==Vue.Marche)yeux=false;
                 Changer(Vue.Marche);
             }
+            TouchesDeBarre();
             if(Input.GetKeyDown(KeyCode.V))Action(4);
             if(Input.GetKeyDown(KeyCode.P))Action(5);
             if(Input.GetKeyDown(KeyCode.L))Action(6);
@@ -266,6 +268,7 @@ namespace Port {
                 else if(Libre(new V(p.x,0,old.z)))p.z=old.z;else p=old;
             }
             corps.position=p;
+            SuivreDemande();
             Shader.SetGlobalVector("_Joueuse",p);
             if(dir.sqrMagnitude>.01f)corps.rotation=Quaternion.RotateTowards(corps.rotation,Quaternion.LookRotation(dir),610*dt);
             float vitesse=V.Distance(old,p)/Max(.0001f,dt);
@@ -368,6 +371,7 @@ namespace Port {
         }
         void OnGUI(){
             if(phase!=Phase.Jeu||!montrer||hud==null)return;
+            RenseignerTableau();
             Action(hud.Dessiner(etat.Mode,maelle.garde,parure,salon,coupe,nuance,etat.Teinte,cibleTenue>.5f,yeux,vuePort,couches,AuTreuil,lever,voile,signal,corps.position.z,averse,soir,muet,stats?RoundToInt(frequence):-1));
         }
         IEnumerator Photo(){

@@ -26,7 +26,9 @@ Les scripts sont dans **Jeu/Projet/Assets**. Leurs mesures sont en mètres, sauf
 | Le corps, la marche et le visage de Maëlle | Maelle.cs, Visage.cs |
 | Les coiffures | Coiffure.cs, Coiffe.cs |
 | L’armure et la cape | Harnais.cs, PlastronGarde.cs, CapeGarde.cs |
-| Les boutons et les panneaux à l’écran | Panneau.cs |
+| L’interface de jeu, avec la carte, l’objectif et la barre du bas | Tableau.cs |
+| Les actions de la barre et le trajet vers le treuil | Conduite.cs |
+| La garde-robe et les autres panneaux | Panneau.cs |
 | Les sons | Sons.cs |
 
 ## Travailler sans abîmer l’original
