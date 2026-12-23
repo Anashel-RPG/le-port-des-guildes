@@ -1,71 +1,100 @@
-# Le port des guildes
+<div align="center">
 
-![Maëlle sur le quai du port](Atelier/Images/fin.jpg)
+<p><img src="Documentation/Images/banniere.jpg" alt="Le port des guildes, un port médiéval à explorer et le début de ton propre jeu" width="100%"></p>
 
-Un petit port médiéval à explorer, et un point de départ pour créer ta propre scène jouable avec Claude ou Astra. Tu n’as pas besoin de savoir programmer.
+**[Commencer](#commencer)** · **[Créer ta scène](#créer-ta-scène)** · **[Jouer](#jouer)** · **[Le livre](#le-livre)** · **[Comprendre le code](Documentation/Comprendre-le-code.md)**
+
+</div>
+
+Le port des guildes est un petit jeu Unity fabriqué avec l’IA Astra. Tu peux t’y promener, puis t’en servir pour créer ta propre scène jouable avec Claude ou Astra. Tu n’as pas besoin de savoir programmer.
+
+## Du briefing au jeu
+
+Le projet est parti de l’illustration de gauche. À droite, tu vois le même angle dans le jeu.
+
+<table>
+<tr>
+<td width="50%"><img src="Documentation/Images/briefing.jpg" alt="Briefing : l’illustration de départ, avec Maëlle qui court vers le navire"></td>
+<td width="50%"><img src="Documentation/Images/meme-angle.jpg" alt="Astra dans Unity : Maëlle court sur le quai du jeu, sous le même angle"></td>
+</tr>
+</table>
+
+L’image de droite est une capture de Unity. Nous y avons seulement ajouté l’étiquette. La caméra a été placée pour reprendre le cadrage de l’illustration. Les deux compagnons, la foule et l’interface du briefing ne font pas partie du jeu.
 
 ## Commencer
 
-1. Télécharge le projet et décompresse-le dans un dossier à toi.
+1. Télécharge le projet avec **Code → Download ZIP** et décompresse-le dans un dossier à toi.
 2. Ouvre ce dossier dans Claude Code ou dans Astra.
 3. Écris « Allô ».
 
-Ton assistant vérifie ton ordinateur et t’aide à installer Unity s’il manque. Il te propose ensuite de te promener dans le port, d’ouvrir la maison du passeur ou de partir de ton image.
+<p><img src="Documentation/Images/allo.jpg" alt="Exemple de premier échange. Tu écris Allô et ton assistant te propose une promenade, une scène à partir de ton idée ou la maison du passeur." width="100%"></p>
 
-Il te faut un Mac ou un PC, environ 20 Go libres pour installer Unity, et un compte Unity. La licence Unity Personal est gratuite pour les personnes admissibles.
+Ton assistant vérifie ton ordinateur et t’aide à installer Unity s’il manque. Sa réponse peut varier un peu de cet exemple.
+
+> [!NOTE]
+> Il te faut un Mac ou un PC, environ 20 Go libres pour installer Unity, et un compte Unity. La licence Unity Personal est gratuite pour les personnes admissibles.
 
 ## Créer ta scène
 
-Tu décris ton idée une fois et tu peux joindre une image. Ton assistant s’arrête trois fois pour avoir ton accord :
+Tu décris ton idée une fois et tu peux joindre une image. Ton assistant s’arrête trois fois pour avoir ton accord. À la fin, il te remet une copie jouable.
 
-1. **Le plan.** Tu vois le lieu et le trajet avant la construction.
-2. **La maquette.** Tu essaies la scène dans Unity.
-3. **La finition.** Tu compares la lumière et les matières à ta référence.
+| 1. Le plan | 2. La maquette | 3. La finition |
+|:---|:---|:---|
+| Tu vois le lieu et le trajet avant la construction. | Tu essaies la scène dans Unity. | Tu compares la lumière et les matières à ta référence. |
 
-Il te remet ensuite une copie jouable. Claude et Astra tiennent le même journal. Tu peux donc commencer avec l’un et continuer avec l’autre.
+Claude et Astra tiennent le même journal. Tu peux donc commencer avec l’un et continuer avec l’autre. Pour une demande plus détaillée, colle le texte de [COMMENCER.txt](COMMENCER.txt).
 
-Pour une demande plus détaillée, colle le texte de [COMMENCER.txt](COMMENCER.txt).
+## Dans le port
+
+<table>
+<tr>
+<td width="50%"><img src="Documentation/Images/port.jpg" alt="Le quai, le marché, la citadelle et le navire vus de la mer"><br>Le quai longe le marché jusqu’au navire et à sa grue.</td>
+<td width="50%"><img src="Documentation/Images/maelle.jpg" alt="Portrait de Maëlle en armure devant le marché"><br>Maëlle change de tenue, de coiffure et de bijoux.</td>
+</tr>
+<tr>
+<td><img src="Documentation/Images/couchant.jpg" alt="Maëlle court vers le navire au coucher du soleil"><br>Tu passes du jour au couchant avec une touche.</td>
+<td><img src="Documentation/Images/porte.jpg" alt="Une porte de bois entre deux étals de fruits et de poteries"><br>La maison du passeur reste à construire derrière cette porte.</td>
+</tr>
+</table>
+
+## Jouer
+
+1. Installe **Unity 6000.7.1f1** et active ta licence. Ajoute le dossier **Jeu/Projet** dans Unity Hub. Attends la fin de l’import.
+2. Ouvre **Assets/Depart/Quai.unity**. Clique sur Play puis appuie sur Entrée au titre.
+3. Clique près du navire pour courir. Au treuil, appuie sur <kbd>E</kbd> pour déployer la voile.
+
+| Touche | Action |
+|:---|:---|
+| Clic, flèches, <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> ou <kbd>Z</kbd> <kbd>Q</kbd> <kbd>S</kbd> <kbd>D</kbd> | Se déplacer. <kbd>Maj</kbd> fait courir. |
+| Clic droit et molette | Tourner la caméra et changer la distance |
+| <kbd>E</kbd> | Utiliser le treuil |
+| <kbd>G</kbd> | Ouvrir la garde-robe |
+| <kbd>B</kbd> | Poser une caisse |
+| <kbd>V</kbd> | Voir par les yeux de Maëlle |
+| <kbd>L</kbd> et <kbd>P</kbd> | Passer au couchant, faire pleuvoir |
+| <kbd>F2</kbd> et <kbd>F6</kbd> | Parcourir les vues du port et ses détails |
+| <kbd>M</kbd> | Couper le son |
+| <kbd>Échap</kbd> | Revenir à la marche |
+
+**Assets/MonJeu/Atelier.unity** est une variante à modifier. Le menu Atelier → Nouvelle variante du quai en crée d’autres.
 
 ## Le livre
 
 Un livre de 39 pages raconte la fabrication du port, de la première image au jeu. Télécharge-le avec [la dernière version](../../releases/latest).
 
-## Jouer sans assistant
-
-1. Installe **Unity 6000.7.1f1** et active ta licence. Ajoute le dossier **Jeu/Projet** dans Unity Hub. Attends la fin de l’import.
-2. Ouvre **Assets/Depart/Quai.unity**. Clique sur Play puis appuie sur Entrée au titre.
-3. Clique près du navire pour courir. Au treuil, appuie sur E pour déployer la voile. V change la vue. B permet de poser une caisse. G ouvre la garde-robe.
-
-**Assets/MonJeu/Atelier.unity** est une variante à modifier. Le menu Atelier → Nouvelle variante du quai en crée d’autres.
-
 ## Contenu du dossier
 
 | Dossier | Ce que tu y trouveras |
-|---|---|
-| Jeu/Projet | Le projet Unity, avec deux scènes, les scripts et les ressources |
-| Atelier | Les images de référence, les illustrations et une recette de lanterne |
-| Outils | La vérification du poste, l’installation de Unity, les contrôles et le journal |
-| AGENTS.md et .agents | Les consignes et la méthode de travail de l’assistant |
-| CLAUDE.md et .claude | L’accès de Claude aux mêmes consignes |
+|:---|:---|
+| [Jeu/Projet](Jeu/Projet) | Le projet Unity, avec deux scènes, les scripts et les ressources |
+| [Atelier](Atelier) | Les images de référence, les illustrations et une recette de lanterne |
+| [Documentation](Documentation) | Le guide du code et les images de cette page |
+| [Outils](Outils) | La vérification du poste, l’installation de Unity, les contrôles et le journal |
+| [AGENTS.md](AGENTS.md) et [.agents](.agents) | Les consignes et la méthode de travail de l’assistant |
+| [CLAUDE.md](CLAUDE.md) et [.claude](.claude) | L’accès de Claude aux mêmes consignes |
 
-Ton journal et tes épreuves restent dans Atelier/Essais, que Git ignore. Tes scènes sont dans Jeu/Projet/Assets/MonJeu. Git les suit, et elles seront visibles si tu publies ta copie du dépôt.
-
-## Vérifier le projet
-
-Ferme le projet dans Unity. Sous Windows, remplace python3 par py -3.
-
-~~~sh
-python3 Outils/preparer.py
-python3 Outils/atelier.py sources
-python3 Outils/atelier.py verifier
-python3 Outils/atelier.py broche
-~~~
-
-La première commande lit l’état de l’ordinateur. Les suivantes contrôlent les fichiers, les deux scènes et le rendu de la gemme. La [fiche Blender](Outils/BLENDER.md) explique comment recalculer les ombres après une modification des volumes.
-
-## Fabriquer une application
-
-Dans Unity, ouvre File → Build Profiles. Choisis ta plateforme, place ta scène en tête de la liste, puis clique sur Build et sélectionne un dossier vide. Tu peux aussi demander à ton assistant de s’en charger.
+> [!IMPORTANT]
+> Ton journal et tes épreuves restent dans Atelier/Essais, que Git ignore. Tes scènes sont dans Jeu/Projet/Assets/MonJeu. Git les suit, et elles seront visibles si tu publies ta copie du dépôt.
 
 ## Limites connues
 

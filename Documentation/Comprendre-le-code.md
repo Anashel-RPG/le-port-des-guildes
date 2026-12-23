@@ -1,0 +1,55 @@
+# Comprendre le code
+
+<p><img src="Images/port.jpg" alt="Le port des guildes vu de la mer" width="100%"></p>
+
+Ce guide s’adresse aux personnes qui veulent modifier le port elles-mêmes. Avec un assistant, tu peux t’en passer et décrire simplement le changement que tu veux.
+
+[Retour à l’accueil](../README.md)
+
+## Une scène construite au lancement
+
+La scène Unity contient peu d’objets. Au lancement, les scripts C# construisent la plupart des volumes du port. Pour changer une façade ou le navire, tu modifies donc un script. Les textures et les shaders se trouvent dans **Assets/Resources**.
+
+Les scripts sont dans **Jeu/Projet/Assets**. Leurs mesures sont en mètres, sauf pour le visage et quelques pièces d’armure, qui sont en millimètres.
+
+## Où faire un changement
+
+| Tu veux changer | Ouvre |
+|:---|:---|
+| Les touches, les caméras et les actions du joueur | PortTest.cs |
+| L’écran titre et l’arrivée dans le port | Ouverture.cs, Enseigne.cs |
+| Les déplacements au clic et les détours | Trajet.cs |
+| L’ensemble du port, la mer, la lumière et la pluie | Rade.cs |
+| Le marché et la porte aux tomates | Marche.cs |
+| Les façades du quai et la rue d’en face | Logis.cs, ContreQuai.cs |
+| La citadelle et sa falaise | Citadelle.cs, Corniche.cs |
+| Le corps, la marche et le visage de Maëlle | Maelle.cs, Visage.cs |
+| Les coiffures | Coiffure.cs, Coiffe.cs |
+| L’armure et la cape | Harnais.cs, PlastronGarde.cs, CapeGarde.cs |
+| Les boutons et les panneaux à l’écran | Panneau.cs |
+| Les sons | Sons.cs |
+
+## Travailler sans abîmer l’original
+
+**Assets/Depart/Quai.unity** est la scène témoin. Garde-la intacte pour pouvoir comparer. Crée la tienne avec le menu **Atelier → Nouvelle variante du quai**. Elle sera rangée dans **Assets/MonJeu**.
+
+Les deux scènes partagent les mêmes scripts. Après avoir modifié un script commun, essaie aussi la scène témoin. Garde chaque fichier .meta à côté de son fichier, parce que Unity s’en sert pour retrouver les ressources.
+
+La recette [FeuDuQuai.cs](../Atelier/Recettes/FeuDuQuai.cs) montre une petite règle complète, avec une lanterne qui dépend de la voile.
+
+## Vérifier le projet
+
+Ferme le projet dans Unity et lance ces commandes depuis la racine du dossier. Sous Windows, remplace python3 par py -3.
+
+| Commande | Ce qu’elle vérifie |
+|:---|:---|
+| `python3 Outils/preparer.py` | L’état de l’ordinateur, sans rien modifier |
+| `python3 Outils/atelier.py sources` | La présence des fichiers du projet |
+| `python3 Outils/atelier.py verifier` | Les deux scènes dans Unity |
+| `python3 Outils/atelier.py broche` | Le rendu de la gemme |
+
+La [fiche Blender](../Outils/BLENDER.md) explique comment recalculer les ombres après une modification des volumes.
+
+## Fabriquer une application
+
+Dans Unity, ouvre **File → Build Profiles**. Choisis ta plateforme, place ta scène en tête de la liste, puis clique sur Build et sélectionne un dossier vide. Tu peux aussi demander à ton assistant de s’en charger.
