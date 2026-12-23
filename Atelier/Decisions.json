@@ -1,0 +1,32 @@
+[
+  {
+    "titre": "Une corde flotte",
+    "test": "Regarde sous le point d’attache, puis déplace la caméra du côté opposé.",
+    "correction": "Fais coïncider les extrémités avec le moyeu. Ajoute ensuite une ombre courte si elle manque.",
+    "arret": "Les deux extrémités restent jointes pendant la rotation et le passage du joueur."
+  },
+  {
+    "titre": "La pierre semble plate",
+    "test": "Observe le seuil en lumière rasante. Vérifie sa silhouette de profil.",
+    "correction": "Si le bord reste droit, reprends le biseau. Si son volume tient, varie les traces d’usure dans la matière.",
+    "arret": "Le relief se lit à hauteur du joueur sans scintiller en mouvement."
+  },
+  {
+    "titre": "Toute la tenue change de teinte",
+    "test": "Compare la broche, les épaules et les runes dans les deux rendus fixes.",
+    "correction": "Suis la couleur du profil jusqu’au matériau. Pour une pierre isolée, sépare uniquement le paramètre qui la pilote.",
+    "arret": "La pièce demandée a changé et les couleurs protégées restent intactes."
+  },
+  {
+    "titre": "Le visage perd son expression",
+    "test": "Aligne les yeux et le menton. Tourne la tête de trois quarts et regarde la nuque.",
+    "correction": "Règle la masse du visage et le rapport tête-cou avant les mèches fines.",
+    "arret": "Le sourire et la ligne de la joue se lisent sous les trois angles."
+  },
+  {
+    "titre": "Le pied glisse en courant",
+    "test": "Suis la semelle sur une dalle précise pendant l’appui. Revois ensuite un virage.",
+    "correction": "Synchronise le contact, la distance parcourue et la rotation du bassin avant d’ajuster la cape.",
+    "arret": "La botte reste sur sa dalle pendant l’appui et la cape dégage les jambes."
+  }
+]

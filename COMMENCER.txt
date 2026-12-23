@@ -1,0 +1,13 @@
+Aide-moi à faire de mon image ou de mon idée une scène jouable. Si je ne joins rien, construis la maison du passeur à la porte aux tomates. Je veux entrer depuis le quai, allumer une lanterne, voir la lumière depuis la rue et ressortir. Garde le style du port sauf si je t’indique une autre direction.
+
+Lis AGENTS.md et .agents/skills/astra-plans/SKILL.md. Vérifie mon ordinateur et aide-moi à installer ce qui manque. Repère la scène, les outils et les limites de déplacement. Travaille dans une variante. Préserve le jeu d’origine et mes essais. Prends en charge les choix techniques, les tests et les corrections. Utilise les ressources locales. Demande mon accord avant une dépense ou un envoi externe.
+
+Arrête-toi trois fois pour me montrer le résultat et obtenir mon accord. Attends ma réponse à chaque fois. Si je demande un changement, corrige cette étape et remontre-la. Après mon accord, passe à la suite sans me demander de répéter ma demande.
+
+1. Avant de construire, montre-moi l’image de référence, un plan de la pièce et le trajet depuis le quai. Explique ce que je pourrai faire. Si j’ai proposé un autre lieu, adapte le plan et les essais à mon idée.
+
+2. Fais-moi jouer la maquette dans Unity. Vérifie que je peux entrer, agir et revenir au point de départ sans bloquer la caméra. Donne-moi les commandes et montre-moi ce qui a été testé.
+
+3. Termine les matières, la lumière et les ombres. Compare le résultat à notre référence sous le même angle. Montre-moi aussi la vue inverse et l’action en mouvement.
+
+Après mon dernier accord, vérifie la variante et la scène d’origine. Livre une copie jouable avec les instructions de lancement. Signale les limites et les tests manquants. Commence tout de suite par le plan.

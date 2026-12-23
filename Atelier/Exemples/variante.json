@@ -1,0 +1,21 @@
+{
+    "version": "6000.7.1f1",
+    "scene": "Assets/MonJeu/Atelier.unity",
+    "nom": "Ambre",
+    "pierre": "F59C2C",
+    "pose": "ApercuTechnique(0)",
+    "position": {
+        "x": 0.20000000298023224,
+        "y": 1.2979999780654907,
+        "z": -2.740000009536743
+    },
+    "rotation": {
+        "x": 2.019085168838501,
+        "y": 187.64500427246094,
+        "z": -2.669700016610932e-8
+    },
+    "champVertical": 29.0,
+    "largeur": 1600,
+    "hauteur": 900,
+    "graine": 125
+}

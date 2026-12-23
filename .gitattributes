@@ -1,0 +1,12 @@
+* text=auto
+*.cs text eol=lf
+*.meta text eol=lf
+*.unity text eol=lf
+*.asset text eol=lf
+*.shader text eol=lf
+*.py text eol=lf
+*.jpg binary
+*.png binary
+*.fbx binary
+*.bytes binary
+*.pdf binary
