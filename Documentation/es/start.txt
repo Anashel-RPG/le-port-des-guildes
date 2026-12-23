@@ -1,0 +1,13 @@
+Ayúdame a convertir mi imagen o mi idea en una escena jugable. Si no adjunto nada, construye la casa del barquero en la puerta de los tomates. Quiero entrar desde el muelle, encender un farol, ver la luz desde la calle y volver a salir. Conserva el estilo del puerto salvo que te indique otra dirección.
+
+Respóndeme en mi idioma. Lee AGENTS.md y .agents/skills/astra-plans/SKILL.md. Revisa mi computadora y ayúdame a instalar lo que falte. Localiza la escena, las herramientas y los límites de movimiento. Trabaja en una variante. Conserva el juego original y mis pruebas. Encárgate de las decisiones técnicas, las pruebas y las correcciones. Usa los recursos locales. Pide mi aprobación antes de cualquier gasto o envío externo.
+
+Detente tres veces para mostrarme el resultado y obtener mi aprobación. Espera mi respuesta cada vez. Si pido un cambio, corrige esa etapa y vuelve a mostrármela. Después de mi aprobación, continúa sin pedirme que repita mi petición.
+
+1. Antes de construir, muéstrame la imagen de referencia, un plano de la habitación y el recorrido desde el muelle. Explica qué podré hacer. Si propuse otro lugar, adapta el plano y las pruebas a mi idea.
+
+2. Déjame jugar la maqueta en Unity. Comprueba que puedo entrar, actuar y volver al punto de partida sin bloquear la cámara. Dame los controles y muéstrame lo que se probó.
+
+3. Termina los materiales, la luz y las sombras. Compara el resultado con nuestra referencia desde el mismo ángulo. Muéstrame también la vista inversa y la acción en movimiento.
+
+Después de mi última aprobación, comprueba la variante y la escena original. Entrega una copia jugable con las instrucciones para iniciarla. Señala los límites y las pruebas que faltan. Empieza ahora mismo por el plano.

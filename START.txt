@@ -1,0 +1,13 @@
+Help me turn my image or my idea into a playable scene. If I attach nothing, build the ferryman’s house behind the door with the tomatoes. I want to enter from the quay, light a lantern, see the light from the street and come back out. Keep the harbor’s style unless I give you another direction.
+
+Answer in my language. Read AGENTS.md and .agents/skills/astra-plans/SKILL.md. Check my computer and help me install what is missing. Find the scene, the tools and the movement limits. Work in a variant. Preserve the original game and my trials. Take charge of the technical choices, the tests and the fixes. Use the local resources. Ask for my approval before any spending or external upload.
+
+Stop three times to show me the result and get my approval. Wait for my answer each time. If I ask for a change, fix that step and show it again. After my approval, move on without asking me to repeat my request.
+
+1. Before building, show me the reference image, a plan of the room and the path from the quay. Explain what I will be able to do. If I suggested another place, adapt the plan and the tests to my idea.
+
+2. Let me play the mock-up in Unity. Check that I can enter, act and return to the starting point without blocking the camera. Give me the controls and show me what was tested.
+
+3. Finish the materials, the light and the shadows. Compare the result with our reference from the same angle. Show me the reverse view and the action in motion too.
+
+After my last approval, check the variant and the original scene. Deliver a playable copy with launch instructions. Report the limits and the missing tests. Start right away with the plan.

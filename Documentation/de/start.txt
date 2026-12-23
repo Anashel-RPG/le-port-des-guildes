@@ -1,0 +1,13 @@
+Hilf mir, aus meinem Bild oder meiner Idee eine spielbare Szene zu machen. Wenn ich nichts anhänge, baue das Haus des Fährmanns hinter der Tür mit den Tomaten. Ich möchte vom Kai aus eintreten, eine Laterne anzünden, das Licht von der Straße aus sehen und wieder hinausgehen. Behalte den Stil des Hafens bei, solange ich dir keine andere Richtung nenne.
+
+Antworte in meiner Sprache. Lies AGENTS.md und .agents/skills/astra-plans/SKILL.md. Prüfe meinen Computer und hilf mir, Fehlendes zu installieren. Finde die Szene, die Werkzeuge und die Grenzen der Bewegung. Arbeite in einer Variante. Bewahre das Originalspiel und meine Versuche. Übernimm die technischen Entscheidungen, die Tests und die Korrekturen. Verwende die lokalen Ressourcen. Hole meine Zustimmung ein, bevor du etwas ausgibst oder nach außen sendest.
+
+Halte dreimal an, um mir das Ergebnis zu zeigen und meine Zustimmung einzuholen. Warte jedes Mal auf meine Antwort. Wenn ich eine Änderung möchte, korrigiere diesen Schritt und zeige ihn mir noch einmal. Mach nach meiner Zustimmung weiter, ohne dass ich meine Anfrage wiederholen muss.
+
+1. Zeige mir vor dem Bauen das Referenzbild, einen Plan des Raums und den Weg vom Kai aus. Erkläre, was ich tun kann. Wenn ich einen anderen Ort vorgeschlagen habe, passe Plan und Tests an meine Idee an.
+
+2. Lass mich das Modell in Unity spielen. Prüfe, dass ich eintreten, handeln und zum Ausgangspunkt zurückkehren kann, ohne dass die Kamera hängen bleibt. Gib mir die Steuerung und zeige mir, was getestet wurde.
+
+3. Stelle Materialien, Licht und Schatten fertig. Vergleiche das Ergebnis aus demselben Blickwinkel mit unserer Referenz. Zeige mir auch die Gegenansicht und die Aktion in Bewegung.
+
+Prüfe nach meiner letzten Zustimmung die Variante und die Originalszene. Liefere eine spielbare Kopie mit einer Startanleitung. Nenne die Grenzen und die fehlenden Tests. Beginne sofort mit dem Plan.

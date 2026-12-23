@@ -25,7 +25,54 @@ namespace Port {
         void Label(Rect r,string str,int taille,Color color,bool grand=false,bool centre=false){
             var st=grand?titre:texte;
             st.fontSize=taille;st.alignment=centre?TextAnchor.MiddleCenter:TextAnchor.MiddleLeft;
-            st.normal.textColor=color;GUI.Label(r,str,st);
+            st.normal.textColor=color;Ecrire(r,str,st);
+        }
+        // A translation longer than its place is written a little smaller.
+        static void Ecrire(Rect r,string str,GUIStyle st){
+            var mot=new GUIContent(Langue.T(str));
+            if(!Langue.Origine){
+                float large=st.CalcSize(mot).x;
+                if(large>r.width)st.fontSize=Max(9,FloorToInt(st.fontSize*r.width/large));
+            }
+            GUI.Label(r,mot,st);
+        }
+        int langueTracee=-1;
+        void PreparerTexte(){
+            if(texte==null){
+                texte=new GUIStyle(GUI.skin.label){fontStyle=FontStyle.Normal,padding=new RectOffset(0,0,0,0)};
+                titre=new GUIStyle(texte){font=face,fontStyle=FontStyle.Bold};
+            }
+            if(langueTracee==Langue.Choix)return;
+            langueTracee=Langue.Choix;
+            var police=Langue.Police(langueTracee);
+            texte.font=police?police:GUI.skin.label.font;
+            titre.font=police?police:face;
+            quete=Langue.Image("HudQuete");queteFinie=Langue.Image("HudQueteFinie");
+        }
+        // Language buttons under the title. The first row starts with English.
+        static Rect CaseLangue(int i,float centre,float h)=>B(centre-218+(i%4)*110,h-86+(i/4)*38,106,33);
+        internal static int LangueSous(Vector3 souris,float centre){
+            float f=Min(Screen.width/1360f,Screen.height/765f);
+            var p=new Vector2(souris.x/f,(Screen.height-souris.y)/f);
+            for(int i=0;i<Langue.Codes.Length;i++)if(CaseLangue(i,centre/f,Screen.height/f).Contains(p))return i;
+            return -1;
+        }
+        internal void ChoisirLangue(float centre,int survol){
+            PreparerTexte();
+            float f=Min(Screen.width/1360f,Screen.height/765f);
+            var avant=GUI.matrix;
+            GUI.matrix=Matrix4x4.Scale(new Vector3(f,f,1));
+            var police=texte.font;
+            for(int i=0;i<Langue.Codes.Length;i++){
+                var r=CaseLangue(i,centre/f,Screen.height/f);
+                Cadre(r,8,i==Langue.Choix);
+                if(i==survol)Peindre(Int(r,3),new Color(1,.85f,.48f,.18f),6);
+                var p=Langue.Police(i);
+                texte.font=p?p:GUI.skin.label.font;
+                Label(r,Langue.Noms[i],16,ivoire,false,true);
+            }
+            texte.font=police;
+            GUI.matrix=avant;
         }
         bool Bouton(Rect r,string k,string nom,bool etat=false){
             bool focus=r.Contains(Event.current.mousePosition);
@@ -168,7 +215,7 @@ namespace Port {
             for(int i=0;i<5;i++){
                 float t=y+108+i*85;
                 Peindre(B(x+17,t,284,1),new Color(.84f,.67f,.44f,.32f),0);
-                Label(B(x+18,t+5,132,26),(i+1)+"   "+Parure.Rubriques[i],16,clair,true);
+                Label(B(x+18,t+5,132,26),(i+1)+"   "+Langue.T(Parure.Rubriques[i]),16,clair,true);
                 var nom=B(x+150,t+5,150,26);
                 var st=texte;st.fontSize=16;st.alignment=TextAnchor.MiddleRight;
                 int montre=parure[i];
@@ -184,7 +231,7 @@ namespace Port {
                     if(GUI.Button(r,GUIContent.none,GUIStyle.none))action=30+i*4+j;
                 }
                 st.normal.textColor=montre==parure[i]?ivoire:clair;
-                GUI.Label(nom,Parure.Noms[i][montre],st);
+                Ecrire(nom,Parure.Noms[i][montre],st);
             }
             if(Bouton(B(x+17,y+541,138,40),"F","En pied"))action=21;
             if(Bouton(B(x+163,y+541,138,40),"R",portrait?"En pied":"Visage",portrait))action=13;
@@ -192,10 +239,7 @@ namespace Port {
         }
         public bool Bloque(Vector3 mouse)=>BloqueMarche(mouse,false,false);
         public int Dessiner(Vue mode,bool garde,Parure parure,bool salon,int coupe,int nuance,int teinte,bool portrait,bool yeux,int vuePort,int couches,bool proche,bool lever,float voile,float signal,float z,bool pluie,bool soir,bool muet,int fps){
-            if(texte==null){
-                texte=new GUIStyle(GUI.skin.label){fontStyle=FontStyle.Normal,padding=new RectOffset(0,0,0,0)};
-                titre=new GUIStyle(texte){font=face,fontStyle=FontStyle.Bold};
-            }
+            PreparerTexte();
             int action=0;
             float largeur=Screen.width,hauteur=Screen.height;
             sc=Min(largeur/1360f,hauteur/765f);W=largeur/sc;H=hauteur/sc;
@@ -206,10 +250,10 @@ namespace Port {
             if(vuePort==PortTest.VueRade)metier="La rade";
             if(vuePort>=5)metier=PortTest.detailsPort[vuePort-5].nom;
             Identite(metier);
-            if(fps>=0){Cadre(B(24,262,112,32));Label(B(25,262,110,32),fps+" images/s",14,ivoire,false,true);}
+            if(fps>=0){Cadre(B(24,262,112,32));Label(B(25,262,110,32),fps+" "+Langue.T("images/s"),14,ivoire,false,true);}
             if(vuePort>=5){
                 int n=vuePort-4,total=PortTest.detailsPort.Length;
-                if(Bouton(B(W-259,22,234,48),"F6",n==total?"Fin de visite":$"Vue suivante   {n} / {total}",true))action=16;
+                if(Bouton(B(W-259,22,234,48),"F6",n==total?"Fin de visite":$"{Langue.T("Vue suivante")}   {n} / {total}",true))action=16;
                 var notice=B(W*.5f-252,H-83,504,40);
                 Peindre(notice,new Color(.028f,.047f,.092f,.87f),9);
                 Label(notice,"Molette   Zoomer       P   Pluie       L   Couchant       F1   Interface",16,ivoire,false,true);

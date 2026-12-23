@@ -1,7 +1,7 @@
-# Le port des guildes
+# The Harbor of the Guilds
 
-Les consignes du projet sont communes à tous les assistants. Elles se trouvent dans AGENTS.md. Applique « Au premier message » dès le début de la conversation, même pour un simple bonjour.
+The project's instructions are the same for every assistant. They are in AGENTS.md. Apply "On the first message" from the very start of the conversation, even for a simple hello, and answer in the person's language.
 
 @AGENTS.md
 
-La méthode complète est dans .agents/skills/astra-plans. Elle s’applique telle quelle avec Claude.
+The full method is in .agents/skills/astra-plans. It applies as it stands with Claude.

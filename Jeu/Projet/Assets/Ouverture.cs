@@ -20,6 +20,17 @@ namespace Port {
         phase=Phase.Titre;
         PlacerCamera();
     }
+    float CentreTitre=>Enseigne.Centre((float)Screen.width/Screen.height)*Screen.height;
+    // The arrows or a click choose the language. A click there does not start the game.
+    bool ToucherLangues(bool clic){
+        if(phase!=Phase.Titre)return false;
+        int n=Langue.Codes.Length,sens=(Input.GetKeyDown(KeyCode.RightArrow)?1:0)-(Input.GetKeyDown(KeyCode.LeftArrow)?1:0);
+        int choisie=Panneau.LangueSous(Input.mousePosition,CentreTitre);
+        if(sens!=0)Traduire((Langue.Choix+sens+n)%n);
+        else if(clic&&choisie>=0)Traduire(choisie);
+        return clic&&choisie>=0;
+    }
+    void Traduire(int langue){Langue.Choix=langue;enseigne.Traduire();}
     void LancerApproche(){
         phase=Phase.Approche;
         approche=0;

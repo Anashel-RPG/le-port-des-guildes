@@ -1,32 +1,32 @@
 [
   {
-    "titre": "Une corde flotte",
-    "test": "Regarde sous le point d’attache, puis déplace la caméra du côté opposé.",
-    "correction": "Fais coïncider les extrémités avec le moyeu. Ajoute ensuite une ombre courte si elle manque.",
-    "arret": "Les deux extrémités restent jointes pendant la rotation et le passage du joueur."
+    "titre": "A rope is floating",
+    "test": "Look under the attachment point, then move the camera to the opposite side.",
+    "correction": "Make the ends meet the hub. Then add a short shadow if it is missing.",
+    "arret": "Both ends stay attached during the rotation and as the player passes."
   },
   {
-    "titre": "La pierre semble plate",
-    "test": "Observe le seuil en lumière rasante. Vérifie sa silhouette de profil.",
-    "correction": "Si le bord reste droit, reprends le biseau. Si son volume tient, varie les traces d’usure dans la matière.",
-    "arret": "Le relief se lit à hauteur du joueur sans scintiller en mouvement."
+    "titre": "The stone looks flat",
+    "test": "Look at the threshold in grazing light. Check its outline from the side.",
+    "correction": "If the edge stays straight, rework the bevel. If its volume holds, vary the wear in the material.",
+    "arret": "The relief can be read at player height without flickering in motion."
   },
   {
-    "titre": "Toute la tenue change de teinte",
-    "test": "Compare la broche, les épaules et les runes dans les deux rendus fixes.",
-    "correction": "Suis la couleur du profil jusqu’au matériau. Pour une pierre isolée, sépare uniquement le paramètre qui la pilote.",
-    "arret": "La pièce demandée a changé et les couleurs protégées restent intactes."
+    "titre": "The whole outfit changes color",
+    "test": "Compare the brooch, the shoulders and the runes in the two fixed renders.",
+    "correction": "Follow the profile color to the material. For a single stone, separate only the parameter that drives it.",
+    "arret": "The requested piece has changed and the protected colors are intact."
   },
   {
-    "titre": "Le visage perd son expression",
-    "test": "Aligne les yeux et le menton. Tourne la tête de trois quarts et regarde la nuque.",
-    "correction": "Règle la masse du visage et le rapport tête-cou avant les mèches fines.",
-    "arret": "Le sourire et la ligne de la joue se lisent sous les trois angles."
+    "titre": "The face loses its expression",
+    "test": "Align the eyes and the chin. Turn the head to three-quarters and look at the nape.",
+    "correction": "Adjust the mass of the face and the head-to-neck ratio before the fine strands.",
+    "arret": "The smile and the line of the cheek can be read from all three angles."
   },
   {
-    "titre": "Le pied glisse en courant",
-    "test": "Suis la semelle sur une dalle précise pendant l’appui. Revois ensuite un virage.",
-    "correction": "Synchronise le contact, la distance parcourue et la rotation du bassin avant d’ajuster la cape.",
-    "arret": "La botte reste sur sa dalle pendant l’appui et la cape dégage les jambes."
+    "titre": "The foot slides while running",
+    "test": "Follow the sole on one paving stone during the footfall. Then look at a turn again.",
+    "correction": "Synchronize the contact, the distance covered and the rotation of the pelvis before you adjust the cape.",
+    "arret": "The boot stays on its stone during the footfall and the cape clears the legs."
   }
 ]

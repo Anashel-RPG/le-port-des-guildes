@@ -1,11 +1,15 @@
-# Licence des images, des modèles et des sons
+# License for the images, models and sounds
 
-Les images, les modèles 3D, les textures, les illustrations et les sons de ce projet sont offerts sous la licence Creative Commons Attribution 4.0 International (CC BY 4.0).
+The images, 3D models, textures, illustrations and sounds of this project are offered under the Creative Commons Attribution 4.0 International license (CC BY 4.0).
 
-Nous les avons créés avec des outils d’intelligence artificielle, dont Astra, Sunburst et Meshy. Plusieurs images en gardent la mention dans leurs métadonnées.
+We made them with artificial intelligence tools, including Astra, Sunburst and Meshy. Several images keep a mention of it in their metadata.
 
-Tu peux les partager et les modifier, même pour un projet commercial. Mentionne « Le port des guildes », ajoute un lien vers la licence et indique tes changements.
+You can share and modify them, even for a commercial project. Credit "Le port des guildes", add a link to the license and say what you changed.
 
-Texte complet : https://creativecommons.org/licenses/by/4.0/legalcode.fr
+Full text: https://creativecommons.org/licenses/by/4.0/legalcode
 
-Le code suit la licence MIT, dans le fichier LICENSE.
+The code is under the MIT license, in the LICENSE file.
+
+## Français
+
+Les images, les modèles 3D, les textures, les illustrations et les sons de ce projet sont offerts sous la licence Creative Commons Attribution 4.0 International (CC BY 4.0). Tu peux les partager et les modifier, même pour un projet commercial. Mentionne « Le port des guildes », ajoute un lien vers la licence et indique tes changements. Texte complet : https://creativecommons.org/licenses/by/4.0/legalcode.fr

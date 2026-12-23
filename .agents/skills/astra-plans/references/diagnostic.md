@@ -1,14 +1,14 @@
-# Diagnostic avant une dépense d’image
+# Diagnosis before spending on an image
 
-| Défaut visible | Test qui départage | Correction probable | Motif d’arrêt |
+| Visible defect | Test that separates the causes | Likely fix | When to stop |
 |---|---|---|---|
-| Pot flottant, seuil sans profondeur | Profil du contact et lumière neutre | Ajuster l’appui, puis l’occlusion de proximité | Le pied du pot touche le bois sous deux angles sans auréole |
-| Fenêtre sombre et mur plat | Passer en lumière neutre, lire les normales et la découpe | Corriger encastrement et biseau, puis variation de matière | Cadre et vitrage se lisent à distance de jeu |
-| Gemme trop vive | Comparer broche, épaules et rune à exposition fixe | Inspecter la palette commune et le paramètre du matériau | Seules les pièces prévues changent |
-| Mâchoire trop longue ou chignon détaché | Comparer le profil et la nuque en silhouette, perspective identique | Reprendre les volumes, puis les mèches | L’expression et le contour tiennent en rotation |
-| Cape raide ou pied qui glisse | Vue de côté synchronisée sur deux appuis et un virage | Revoir phase, vitesse, points d’attache et retard de la cape | La semelle tient durant l’appui et la cape dégage les jambes |
-| Texture instable ou bijou illisible | Même scène à distance réelle, sans flou, caméra mobile | Revoir fréquence du motif, filtrage, intensité et mise au point | Lecture stable à la taille de jeu |
+| Floating pot, threshold without depth | Profile of the contact in neutral light | Adjust the support, then the proximity occlusion | The foot of the pot touches the wood from two angles, without a halo |
+| Dark window and flat wall | Switch to neutral light, read the normals and the cutout | Fix the recess and the bevel, then the material variation | Frame and glass can be read at playing distance |
+| Gem too bright | Compare brooch, shoulders and rune at fixed exposure | Inspect the shared palette and the material parameter | Only the intended pieces change |
+| Jaw too long or bun detached | Compare the profile and the nape as silhouettes, same perspective | Rework the volumes, then the strands | The expression and the outline hold in rotation |
+| Stiff cape or sliding foot | Side view synchronized on two footfalls and a turn | Review phase, speed, attachment points and the cape's delay | The sole holds during the footfall and the cape clears the legs |
+| Unstable texture or unreadable jewel | Same scene at real distance, without blur, moving camera | Review pattern frequency, filtering, intensity and focus | Stable reading at game size |
 
-Le port est en partie généré à l’exécution. Chercher le générateur responsable. Pour un problème de gemme, suivre le champ du profil dans PortTest, puis Parure.Gemmes et Joaillerie. Le plastron, les épaules et les runes partagent une teinte. Un changement censé être local exige un contrôle de ces trois zones.
+The harbor is partly generated at runtime. Look for the generator responsible. For a gem problem, follow the profile field in PortTest, then Parure.Gemmes and Joaillerie. The breastplate, the shoulders and the runes share a color. A change meant to be local requires a check of these three areas.
 
-Les ombres des personnages dépendent de la géométrie. En cas de géométrie modifiée, contrôler ordre des pièces, triangles, normales, unités et correspondance du calcul. Ne pas relancer Blender pour un simple changement de couleur. Comparer les images couleur et les ombres sous une lumière fixe.
+The characters' shadows depend on the geometry. If the geometry changes, check the order of the pieces, triangles, normals, units and the match with the calculation. Don't run Blender again for a simple color change. Compare the color images and the shadows under a fixed light.

@@ -26,9 +26,9 @@ namespace Port {
         static string Creer(string id,out int contacts){
             var scene=EditorSceneManager.NewScene(NewSceneSetup.EmptyScene,NewSceneMode.Single);
             var prefab=AssetDatabase.LoadAssetAtPath<GameObject>("Assets/Quai.fbx");
-            if(!prefab)throw new InvalidOperationException("Quai.fbx absent");
+            if(!prefab)throw new InvalidOperationException("Quai.fbx is missing");
             dossier="Assets/Essai_"+id;
-            if(Directory.Exists(dossier))throw new IOException("Ce dossier existe déjà.");
+            if(Directory.Exists(dossier))throw new IOException("This folder already exists.");
             AssetDatabase.CreateFolder("Assets","Essai_"+id);
             var quai=(GameObject)PrefabUtility.InstantiatePrefab(prefab);
             var bois=Mat("Bois","#ae7443");
@@ -36,14 +36,14 @@ namespace Port {
             var rendus=quai.GetComponentsInChildren<MeshRenderer>();
             var limites=rendus[0].bounds;
             foreach(var m in rendus)limites.Encapsulate(m.bounds);
-            if(Mathf.Abs(limites.size.x-4.02f)>.06f||Mathf.Abs(limites.size.z-12f)>.06f)throw new Exception("Vérifier les unités du modèle");
+            if(Mathf.Abs(limites.size.x-4.02f)>.06f||Mathf.Abs(limites.size.z-12f)>.06f)throw new Exception("Check the model units");
             foreach(var f in quai.GetComponentsInChildren<MeshFilter>())f.gameObject.AddComponent<MeshCollider>().sharedMesh=f.sharedMesh;
             Physics.SyncTransforms();contacts=0;
             for(int n=0;n<48;n++){
                 RaycastHit hit;
                 if(Physics.Raycast(new Vector3(.6f,3,-5.875f+.25f*n),Vector3.down,out hit,4.5f)&&Mathf.Abs(hit.point.y)<.01f)contacts++;
             }
-            if(contacts!=48)throw new Exception("Vérifier la collision du quai");
+            if(contacts!=48)throw new Exception("Check the quay collision");
             Objet(PrimitiveType.Cube,"Eau",new Vector3(0,-.91f,0),new Vector3(250,.12f,250),Mat("Eau","#138eac"));
             var joueur=new GameObject("Gabarit").transform;
             joueur.position=new Vector3(0,0,-3);
@@ -83,13 +83,13 @@ namespace Port {
             string sortie=Path.Combine(basePath,"Sorties",id);
             Directory.CreateDirectory(sortie);
             try{
-                if(Application.unityVersion!="6000.7.1f1")throw new Exception("Ouvrir avec Unity 6000.7.1f1");
+                if(Application.unityVersion!="6000.7.1f1")throw new Exception("Open with Unity 6000.7.1f1");
                 int contacts;
                 string scene=Creer(id,out contacts);
                 var resultat="Unity "+Application.unityVersion+"\nScène "+scene+"\nContacts "+contacts+" / 48\n";
                 if(produire){
                     if(!BuildPipeline.IsBuildTargetSupported(BuildTargetGroup.Standalone,cible)||EditorUserBuildSettings.activeBuildTarget!=cible)
-                        throw new Exception("Module ou cible à vérifier : "+cible);
+                        throw new Exception("Check the module or target: "+cible);
                     bool mac=cible==BuildTarget.StandaloneOSX;
                     PlayerSettings.companyName="AtelierLocal";
                     PlayerSettings.productName="AtelierDuPort";
@@ -106,7 +106,7 @@ namespace Port {
                     var opts=new BuildPlayerOptions{scenes=new[]{scene},locationPathName=livrable,target=cible,options=BuildOptions.None};
                     if(epreuve)opts.extraScriptingDefines=new[]{"PORT_ESSAI"};
                     var report=BuildPipeline.BuildPlayer(opts);
-                    if(report.summary.result!=BuildResult.Succeeded||!(mac?Directory.Exists(livrable):File.Exists(livrable)))throw new Exception("Compilation à revoir "+cible);
+                    if(report.summary.result!=BuildResult.Succeeded||!(mac?Directory.Exists(livrable):File.Exists(livrable)))throw new Exception("Build failed for "+cible);
                     resultat+="Exécutable "+dest+"\n";
                 }
                 File.WriteAllText(Path.Combine(sortie,"controle.txt"),resultat);
@@ -114,15 +114,15 @@ namespace Port {
                 if(Application.isBatchMode)EditorApplication.Exit(0);
             }catch(Exception e){Debug.LogException(e);if(Application.isBatchMode)EditorApplication.Exit(2);else throw;}
         }
-        [MenuItem("Port/Créer la scène de contrôle")]
+        [MenuItem("Port/Create the check scene")]
         public static void Verifier(){
             if(!Application.isBatchMode&&!EditorSceneManager.SaveCurrentModifiedScenesIfUserWantsTo())return;
             Executer(false);
         }
-        public static void Epreuve(){if(!Application.isBatchMode)throw new Exception("Essai par le lanceur");Executer(true,BuildTarget.StandaloneOSX,true);}
-        public static void EpreuveWindows(){if(!Application.isBatchMode)throw new Exception("Essai par le lanceur");Executer(true,BuildTarget.StandaloneWindows64,true);}
-        public static void CompilerMac(){if(!Application.isBatchMode)throw new Exception("Utiliser le lanceur");Executer(true,BuildTarget.StandaloneOSX);}
+        public static void Epreuve(){if(!Application.isBatchMode)throw new Exception("Run this through the launcher");Executer(true,BuildTarget.StandaloneOSX,true);}
+        public static void EpreuveWindows(){if(!Application.isBatchMode)throw new Exception("Run this through the launcher");Executer(true,BuildTarget.StandaloneWindows64,true);}
+        public static void CompilerMac(){if(!Application.isBatchMode)throw new Exception("Use the launcher");Executer(true,BuildTarget.StandaloneOSX);}
         public static void CompilerWindows(){Compiler();}
-        public static void Compiler(){if(!Application.isBatchMode)throw new Exception("Utiliser le lanceur");Executer(true);}
+        public static void Compiler(){if(!Application.isBatchMode)throw new Exception("Use the launcher");Executer(true);}
     }
 }

@@ -1,122 +1,127 @@
 <div align="center">
 
-<p><img src="Documentation/Images/banniere.jpg" alt="Le port des guildes, un port médiéval à explorer et le début de ton propre jeu" width="100%"></p>
+**English** · [Français](Documentation/fr/README.md) · [Español](Documentation/es/README.md) · [Português](Documentation/pt/README.md) · [Deutsch](Documentation/de/README.md) · [한국어](Documentation/ko/README.md) · [日本語](Documentation/ja/README.md) · [简体中文](Documentation/zh/README.md)
 
-**[Commencer](#commencer)** · **[Créer ta scène](#créer-ta-scène)** · **[Jouer](#jouer)** · **[Le livre](#le-livre)** · **[Comprendre le code](Documentation/Comprendre-le-code.md)**
+<p><img src="Documentation/Images/banniere-en.jpg" alt="The Harbor of the Guilds, a medieval harbor to explore and the start of your own game" width="100%"></p>
+
+**[Get started](#get-started)** · **[Create your scene](#create-your-scene)** · **[Play](#play)** · **[The book](#the-book)** · **[Understanding the code](Documentation/en/code.md)**
 
 </div>
 
-Le port des guildes est un petit jeu Unity fabriqué avec l’IA Astra. Claude a ajouté l’interface de jeu. Tu peux t’y promener, puis t’en servir pour créer ta propre scène jouable avec Claude ou Astra. Tu n’as pas besoin de savoir programmer.
+The Harbor of the Guilds is a small Unity game made with the AI Astra. Claude added the game interface. You can walk around in it, then use it to create your own playable scene with Claude or Astra. You don’t need to know how to code.
 
-## Du briefing au jeu
+## From briefing to game
 
-Le projet est parti de l’illustration de gauche. À droite, tu vois le même angle dans le jeu.
+The project started from the illustration on the left. On the right, you see the same angle in the game.
 
 <table>
 <tr>
-<td width="50%"><img src="Documentation/Images/briefing.jpg" alt="Briefing : l’illustration de départ, avec Maëlle qui court vers le navire"></td>
-<td width="50%"><img src="Documentation/Images/meme-angle.jpg" alt="Le jeu dans Unity : Maëlle court sur le quai, sous le même angle et avec la même interface"></td>
+<td width="50%"><img src="Documentation/Images/briefing.jpg" alt="Briefing: the original illustration, with Maëlle running toward the ship"></td>
+<td width="50%"><img src="Documentation/Images/meme-angle-en.jpg" alt="The game in Unity: Maëlle runs along the quay, from the same angle and with the same interface"></td>
 </tr>
 </table>
 
-L’image de droite est une capture de Unity. Nous y avons seulement ajouté l’étiquette. La caméra a été placée pour reprendre le cadrage de l’illustration. L’interface reprend celle du briefing, à la même place et à la même taille. Bram et Lise y ont leur portrait, mais ils ne sont pas encore sur le quai. La foule n’y est pas non plus.
+The image on the right is a Unity screenshot. We only added the label. The camera was placed to match the framing of the illustration. The interface follows the one in the briefing, in the same place and at the same size. Bram and Lise have their portraits there, but they are not on the quay yet. The crowd is missing too. Both images show the text in French.
 
-## Commencer
+## Get started
 
-1. Télécharge le projet avec **Code → Download ZIP** et décompresse-le dans un dossier à toi.
-2. Ouvre ce dossier dans Claude Code ou dans Astra.
-3. Écris « Allô ».
+1. Download the project with **Code → Download ZIP** and unzip it into a folder of your own.
+2. Open that folder in Claude Code or in Astra.
+3. Type “Hello”.
 
-<p><img src="Documentation/Images/allo.jpg" alt="Exemple de premier échange. Tu écris Allô et ton assistant te propose une promenade, une scène à partir de ton idée ou la maison du passeur." width="100%"></p>
+<p><img src="Documentation/Images/allo-en.jpg" alt="Example of a first exchange. You type Hello and your assistant offers a walk, a scene made from your idea, or the ferryman’s house." width="100%"></p>
 
-Ton assistant vérifie ton ordinateur et t’aide à installer Unity s’il manque. Sa réponse peut varier un peu de cet exemple.
+You can write in your own language. Your assistant checks your computer and helps you install Unity if it is missing. Its answer may differ a little from this example.
 
 > [!NOTE]
-> Il te faut un Mac ou un PC, environ 20 Go libres pour installer Unity, et un compte Unity. La licence Unity Personal est gratuite pour les personnes admissibles.
+> You need a Mac or a PC, about 20 GB of free space to install Unity, and a Unity account. The Unity Personal license is free for people who qualify.
 
-## Créer ta scène
+## Create your scene
 
-Tu décris ton idée une fois et tu peux joindre une image. Ton assistant s’arrête trois fois pour avoir ton accord. À la fin, il te remet une copie jouable.
+You describe your idea once, and you can attach an image. Your assistant stops three times to get your approval. At the end, it gives you a playable copy.
 
-| 1. Le plan | 2. La maquette | 3. La finition |
+| 1. The plan | 2. The mock-up | 3. The finish |
 |:---|:---|:---|
-| Tu vois le lieu et le trajet avant la construction. | Tu essaies la scène dans Unity. | Tu compares la lumière et les matières à ta référence. |
+| You see the place and the path before anything is built. | You try the scene in Unity. | You compare the light and the materials with your reference. |
 
-Claude et Astra tiennent le même journal. Tu peux donc commencer avec l’un et continuer avec l’autre. Pour une demande plus détaillée, colle le texte de [COMMENCER.txt](COMMENCER.txt).
+Claude and Astra keep the same journal, so you can start with one and continue with the other. For a more detailed request, paste the text from [START.txt](START.txt).
 
-## Dans le port
+## In the harbor
 
 <table>
 <tr>
-<td width="50%"><img src="Documentation/Images/port.jpg" alt="Le quai, le marché, la citadelle et le navire vus de la mer"><br>Le quai longe le marché jusqu’au navire et à sa grue.</td>
-<td width="50%"><img src="Documentation/Images/maelle.jpg" alt="Portrait de Maëlle en armure devant le marché"><br>Maëlle change de tenue, de coiffure et de bijoux.</td>
+<td width="50%"><img src="Documentation/Images/port.jpg" alt="The quay, the market, the citadel and the ship seen from the sea"><br>The quay runs along the market to the ship and its crane.</td>
+<td width="50%"><img src="Documentation/Images/maelle.jpg" alt="Portrait of Maëlle in armor in front of the market"><br>Maëlle can change her outfit, her hairstyle and her jewelry.</td>
 </tr>
 <tr>
-<td><img src="Documentation/Images/couchant.jpg" alt="Maëlle court vers le navire au coucher du soleil"><br>Tu passes du jour au couchant avec une touche.</td>
-<td><img src="Documentation/Images/porte.jpg" alt="Une porte de bois entre deux étals de fruits et de poteries"><br>La maison du passeur reste à construire derrière cette porte.</td>
+<td><img src="Documentation/Images/couchant.jpg" alt="Maëlle runs toward the ship at sunset"><br>One key takes you from daylight to sunset.</td>
+<td><img src="Documentation/Images/porte.jpg" alt="A wooden door between a fruit stall and a pottery stall"><br>The ferryman’s house is still to be built behind this door.</td>
 </tr>
 </table>
 
-## Jouer
+## Play
 
-1. Installe **Unity 6000.7.1f1** et active ta licence. Ajoute le dossier **Jeu/Projet** dans Unity Hub. Attends la fin de l’import.
-2. Ouvre **Assets/Depart/Quai.unity**. Clique sur Play puis appuie sur Entrée au titre.
-3. Clique près du navire pour courir. Au treuil, appuie sur <kbd>E</kbd> pour déployer la voile. L’objectif passe alors de 2/3 à 3/3.
+1. Install **Unity 6000.7.1f1** and activate your license. Add the **Jeu/Projet** folder in Unity Hub. Wait for the import to finish.
+2. Open **Assets/Depart/Quai.unity**. Click Play. Choose your language under the title, then press Enter. The game starts in English and remembers your choice.
+3. Click near the ship to run. At the winch, press <kbd>E</kbd> to unfurl the sail. The objective then goes from 2/3 to 3/3.
 
-La barre du bas répond au clic et aux touches <kbd>1</kbd> à <kbd>8</kbd>.
+The bottom bar responds to clicks and to keys <kbd>1</kbd> to <kbd>8</kbd>.
 
-| Case | Action |
+| Slot | Action |
 |:---|:---|
-| <kbd>1</kbd> Marteau | Construire |
-| <kbd>2</kbd> Botte | Ouvrir la garde-robe |
-| <kbd>3</kbd> Corde | Aller au treuil |
-| <kbd>4</kbd> Planches | Visiter les détails du port |
-| <kbd>5</kbd> Voile | Aller au treuil et hisser la voile, ou l’affaler |
-| <kbd>6</kbd> Sifflet | Couper ou remettre le son |
-| <kbd>7</kbd> Pomme | Voir le marché |
-| <kbd>8</kbd> Cheval | Voir la rade |
+| <kbd>1</kbd> Hammer | Build |
+| <kbd>2</kbd> Boot | Open the wardrobe |
+| <kbd>3</kbd> Rope | Go to the winch |
+| <kbd>4</kbd> Planks | Tour the harbor details |
+| <kbd>5</kbd> Sail | Go to the winch and raise the sail, or lower it |
+| <kbd>6</kbd> Whistle | Turn the sound off or on |
+| <kbd>7</kbd> Apple | See the market |
+| <kbd>8</kbd> Horse | See the bay |
 
-Les autres commandes passent par la souris et le clavier.
+The other controls use the mouse and the keyboard.
 
-| Touche | Action |
+| Key | Action |
 |:---|:---|
-| Clic, flèches, <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> ou <kbd>Z</kbd> <kbd>Q</kbd> <kbd>S</kbd> <kbd>D</kbd> | Se déplacer. <kbd>Maj</kbd> fait courir. |
-| Clic droit et molette | Tourner la caméra et changer la distance |
-| <kbd>E</kbd> | Utiliser le treuil |
-| <kbd>G</kbd> | Ouvrir la garde-robe |
-| <kbd>B</kbd> | Poser une caisse |
-| <kbd>V</kbd> | Voir par les yeux de Maëlle |
-| <kbd>L</kbd> et <kbd>P</kbd> | Passer au couchant, faire pleuvoir |
-| <kbd>F2</kbd> et <kbd>F6</kbd> | Parcourir les vues du port et ses détails |
-| <kbd>M</kbd> | Couper le son |
-| <kbd>Échap</kbd> | Revenir à la marche |
+| Click, arrows, <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> or <kbd>Z</kbd> <kbd>Q</kbd> <kbd>S</kbd> <kbd>D</kbd> | Move. <kbd>Shift</kbd> makes her run. |
+| Right click and wheel | Turn the camera and change the distance |
+| <kbd>E</kbd> | Use the winch |
+| <kbd>G</kbd> | Open the wardrobe |
+| <kbd>B</kbd> | Place a crate |
+| <kbd>V</kbd> | See through Maëlle’s eyes |
+| <kbd>L</kbd> and <kbd>P</kbd> | Switch to sunset, make it rain |
+| <kbd>F2</kbd> and <kbd>F6</kbd> | Browse the views of the harbor and its details |
+| <kbd>M</kbd> | Turn the sound off |
+| <kbd>T</kbd> | Return to the title and change the language |
+| <kbd>Échap</kbd> | Go back to walking |
 
-**Assets/MonJeu/Atelier.unity** est une variante à modifier. Le menu Atelier → Nouvelle variante du quai en crée d’autres.
+**Assets/MonJeu/Atelier.unity** is a variant for you to edit. The menu **Atelier → New quay variant** creates more.
 
-## Le livre
+## The book
 
-Un livre de 39 pages raconte la fabrication du port, de la première image au jeu. Télécharge-le avec [la dernière version](../../releases/latest).
+A 39-page book tells how the harbor was made, from the first image to the game. It is in French. Download it with [the latest release](https://github.com/Anashel-RPG/le-port-des-guildes/releases/latest).
 
-## Contenu du dossier
+## What’s in the folder
 
-| Dossier | Ce que tu y trouveras |
+| Folder | What you’ll find there |
 |:---|:---|
-| [Jeu/Projet](Jeu/Projet) | Le projet Unity, avec deux scènes, les scripts et les ressources |
-| [Atelier](Atelier) | Les images de référence, les illustrations et une recette de lanterne |
-| [Documentation](Documentation) | Le guide du code et les images de cette page |
-| [Outils](Outils) | La vérification du poste, l’installation de Unity, les contrôles et le journal |
-| [AGENTS.md](AGENTS.md) et [.agents](.agents) | Les consignes et la méthode de travail de l’assistant |
-| [CLAUDE.md](CLAUDE.md) et [.claude](.claude) | L’accès de Claude aux mêmes consignes |
+| [Jeu/Projet](Jeu/Projet) | The Unity project, with two scenes, the scripts and the resources |
+| [Atelier](Atelier) | The reference images, the illustrations and a lantern recipe |
+| [Documentation](Documentation) | The code guide, the translated pages and the images on this page |
+| [Outils](Outils) | The computer check, the Unity installation, the project checks and the journal |
+| [AGENTS.md](AGENTS.md) and [.agents](.agents) | The assistant’s instructions and working method |
+| [CLAUDE.md](CLAUDE.md) and [.claude](.claude) | Claude’s access to the same instructions |
 
 > [!IMPORTANT]
-> Ton journal et tes épreuves restent dans Atelier/Essais, que Git ignore. Tes scènes sont dans Jeu/Projet/Assets/MonJeu. Git les suit, et elles seront visibles si tu publies ta copie du dépôt.
+> Your journal and your trials stay in Atelier/Essais, which Git ignores. Your scenes are in Jeu/Projet/Assets/MonJeu. Git tracks them, and they will be visible if you publish your copy of the repository.
 
-## Limites connues
+## Known limits
 
-Les barres de vie et le niveau 12 viennent de l’illustration. Ils ne changent pas pendant la partie.
+The health bars and level 12 come from the illustration. They don’t change during the game.
 
-Le projet a compilé sur Mac avec Unity 6000.7.1f1. La compilation Windows de cette version modifiable reste à vérifier.
+The project was built on a Mac with Unity 6000.7.1f1. The Windows build of this editable version still has to be checked.
 
-## Licence
+The translations were made by an AI. The English version is the reference. You can correct the game text in [Langues.txt](Jeu/Projet/Assets/Resources/Langues.txt). The code comments and the folder names are in French.
 
-Le code suit la [licence MIT](LICENSE). Les images, les modèles, les textures et les sons suivent la licence [Creative Commons Attribution 4.0](LICENCE-ART.md). Tu peux t’en servir pour créer ton propre jeu, même commercial.
+## License
+
+The code is under the [MIT license](LICENSE). The images, models, textures and sounds are under the [Creative Commons Attribution 4.0](LICENCE-ART.md) license. You can use them to make your own game, even a commercial one.

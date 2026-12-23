@@ -1,28 +1,28 @@
-# Recalculer les petites ombres
+# Recalculating the small shadows
 
-Pour jouer ou changer une couleur, conserve les deux fichiers .bytes fournis. Pour changer la géométrie du personnage, travaille dans une copie. Le calcul mesure l’occlusion de proximité par pièce rigide. Les ombres portées au sol, le soleil et le mouvement de la cape restent gérés par Unity.
+To play or to change a color, keep the two .bytes files provided. To change the character's geometry, work in a copy. The calculation measures proximity occlusion for each rigid piece. The shadows cast on the ground, the sun and the movement of the cape are still handled by Unity.
 
-## Essai
+## Trial
 
-1. Ferme ce projet dans Unity. Ouvre un terminal dans le dossier qui contient README.md.
-2. Utilise Unity 6000.7.1f1, Blender 5.2 et Python 3.10 ou plus récent. La commande ci-dessous utilise le processeur. La vérification locale a utilisé Blender 5.2.2.
-3. Commence avec quatre échantillons pour vérifier le chemin complet.
+1. Close this project in Unity. Open a terminal in the folder that contains README.md.
+2. Use Unity 6000.7.1f1, Blender 5.2 and Python 3.10 or later. The command below uses the processor. The local check used Blender 5.2.2.
+3. Start with four samples to check the whole process.
 
 ~~~sh
 python3 Outils/atelier.py ombres --echantillons 4
 ~~~
 
-Sous Windows, utilise py -3 pour la commande Python. Les paramètres --unity et --blender acceptent le chemin complet de chaque exécutable entre guillemets. Les installations de Hub et de Blender aux emplacements usuels sont détectées sur Mac et Windows.
+The word ombres means shadows and echantillons means samples. On Windows, use py -3 for the Python command. The --unity and --blender options accept the full path of each executable in quotation marks. Hub and Blender installations in the usual places are detected on Mac and Windows.
 
-## Comment lire le résultat
+## Reading the result
 
-L’éditeur appelle Port.ReleverMaelle.ExporterGarde dans une session séparée. Le script transmet un dossier de sortie inédit. Blender ouvre un processus vide, sans exécution automatique des scripts de scène, pour chaque calcul. Les pièces et les triangles sont lus dans l’ordre de l’export.
+The editor calls Port.ReleverMaelle.ExporterGarde in a separate session. The script passes a new output folder. Blender opens an empty process for each calculation, without running scene scripts automatically. The pieces and the triangles are read in the order of the export.
 
-| Tenue | Géométrie | Occlusion | Contrôle |
+| Outfit | Geometry | Occlusion | Check |
 |---|---|---|---|
-| Garde | Garde.bin | ReplisGarde.bytes | Garde.controle.json |
-| Messagère | Maelle.bin | Replis.bytes | Maelle.controle.json |
+| Guard | Garde.bin | ReplisGarde.bytes | Garde.controle.json |
+| Messenger | Maelle.bin | Replis.bytes | Maelle.controle.json |
 
-Le lanceur vérifie le résultat par rapport au reçu du calcul. Chaque commande crée un dossier distinct dans Atelier/Essais. La sortie à quatre échantillons sert à détecter une erreur d’export. Pour examiner les ombres en détail, recommence avec plus d’échantillons. La valeur par défaut de l’outil est 96.
+The launcher checks the result against the receipt of the calculation. Each command creates a separate folder in Atelier/Essais. The four-sample output is for detecting an export error. To examine the shadows in detail, start again with more samples. The tool's default value is 96.
 
-Les fichiers du jeu restent intacts. Dans une copie de travail, conserve la version de référence et installe uniquement les nouvelles données compatibles dans Jeu/Projet/Assets/Resources en gardant les .meta. Relance et contrôle les deux tenues, le contour du visage, les dessous d’armure et le profil à éclairage fixe. Si l’ordre ou le nombre des sommets change, refais l’export et le calcul pour la géométrie courante.
+The game files stay intact. In a working copy, keep the reference version and install only the new compatible data in Jeu/Projet/Assets/Resources, keeping the .meta files. Launch it again and check both outfits, the outline of the face, the underside of the armor and the profile in fixed lighting. If the order or the number of vertices changes, redo the export and the calculation for the current geometry.

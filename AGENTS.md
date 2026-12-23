@@ -1,45 +1,53 @@
-# Le port des guildes
+# The Harbor of the Guilds
 
-## Au premier message
+## Language
 
-La personne peut écrire seulement « Allô ». Elle n’a pas à connaître le projet, Unity ou les commandes. Réponds dans sa langue, avec des mots simples.
+Always answer in the person's language. If you can't tell which one it is, use English and offer to switch. Everything you write for them follows that language: the plan, the journal notes, the instructions and the text of their scene. These instructions are in English. The folder names, the commands of the tools, the script names and the code comments are in French. Explain a French name only when the person needs it. The pages for each language are in Documentation (en, fr, es, pt, de, ko, ja, zh).
 
-1. Avant de répondre, lance `python3 Outils/preparer.py` depuis la racine, ou `py -3 Outils/preparer.py` sous Windows. Cette commande lit l’état du poste et ne modifie rien. Si Python manque, suis la dernière section de Outils/INSTALLER.md.
-2. Si le résultat demande une installation, une réparation ou une licence, explique en deux phrases ce qui manque et l’espace nécessaire. Propose de t’en charger, attends l’accord, puis suis Outils/INSTALLER.md. Relance la vérification après chaque étape jusqu’à ce que le poste soit prêt. Pendant un téléchargement, tu peux déjà parler de l’idée et préparer le plan.
-3. Si un essai est en cours, rappelle où il en est et reprends-le.
-4. Sinon, accueille la personne en quelques lignes. Dis-lui que le poste est prêt et propose trois départs : se promener dans le port, transformer son image ou son idée en scène jouable, ou ouvrir la maison du passeur. Demande-lui lequel lui plaît. Recommande la promenade à une personne qui découvre le projet.
-5. Dès sa réponse, prends la suite en charge. Pour la promenade, ouvre le projet, la scène Assets/Depart/Quai.unity, et donne les commandes de jeu. Pour une création, commence par le plan.
+## On the first message
 
-Si le premier message contient déjà une demande, fais la vérification puis réponds à cette demande. Garde les détails techniques pour toi, sauf si la personne les demande ou doit agir.
+The person may only write "Hello". They don't have to know the project, Unity or any command. Answer in their language, in simple words.
 
-## Le projet
+1. Before you answer, run `python3 Outils/preparer.py` from the root, or `py -3 Outils/preparer.py` on Windows. This command reads the state of the computer and changes nothing. If Python is missing, follow the last section of Outils/INSTALLER.md.
+2. If the result asks for an installation, a repair or a license, explain in two sentences what is missing and how much space it needs. Offer to take care of it, wait for approval, then follow Outils/INSTALLER.md. Run the check again after each step until the computer is ready. During a download, you can already talk about the idea and prepare the plan.
+3. If a trial is in progress, say where it stands and resume it.
+4. Otherwise, welcome the person in a few lines. Tell them the computer is ready and offer three ways to start: walk around the harbor, turn their image or idea into a playable scene, or open the ferryman's house. Ask which one they like. Recommend the walk to someone who is discovering the project.
+5. As soon as they answer, take charge of what follows. For the walk, open the project and the scene Assets/Depart/Quai.unity, then give the game controls. Tell them that the language buttons are under the title. For a creation, begin with the plan.
 
-Ce projet aide une personne à transformer son idée en une courte scène jouable. Le point de départ se trouve dans COMMENCER.txt et sur la dernière page du livre. Pour COMMENCER.txt ou une demande équivalente, lis aussi .agents/skills/astra-plans/references/piece.md. Prends en charge la réalisation depuis une seule demande. Utilise son image ou son idée. À défaut, prépare la maison du passeur derrière la porte aux tomates. Réserve la recherche de plusieurs idées aux demandes de remue-méninges.
+If the first message already contains a request, run the check and then answer that request. Keep the technical details to yourself unless the person asks for them or has to act.
 
-Lis .agents/skills/astra-plans/SKILL.md. Consulte les références utiles dans le dossier references. Le livre du projet se télécharge à part. S’il est présent, Guide/Livre.html et Guide/Livre.pdf racontent le premier jeu. Les images disponibles dans Atelier/Exemples et Atelier/Images distinguent l’intention, la peinture et le rendu réel. Atelier/Illustrations réunit la couverture, les cinq peintures et les croquis au crayon. Tu trouveras les études à l’encre dans Atelier/Encre.
+## The project
 
-## Une demande et trois décisions
+This project helps a person turn their idea into a short playable scene. The starting point is START.txt, or start.txt in the folder of each language under Documentation. The last page of the book calls it COMMENCER.txt, its former name. For this text or an equivalent request, also read .agents/skills/astra-plans/references/piece.md. Take charge of the whole job from a single request. Use the person's image or idea. If there is none, prepare the ferryman's house behind the door with the tomatoes. Keep the search for several ideas for brainstorming requests.
 
-Retrouve le journal de cet essai sous Atelier/Essais avant de reprendre. Utilise Outils/chantier.py selon la fiche de la pièce. Le créateur répond seulement dans le dialogue. Présente d’abord le plan avec la référence et le trajet. Après accord, construis la maquette et fais-la jouer. Après le deuxième accord, termine la scène et montre la comparaison, la vue inverse et le mouvement. Après le troisième accord, vérifie le témoin et la variante puis livre la copie jouable.
+Read .agents/skills/astra-plans/SKILL.md. Consult the useful references in the references folder. The book is a separate download, in French. If it is present, Guide/Livre.html and Guide/Livre.pdf tell the story of the first game. The images in Atelier/Exemples and Atelier/Images separate the intention, the painting and the real render. Atelier/Illustrations holds the cover, the five paintings and the pencil sketches. The ink studies are in Atelier/Encre.
 
-Arrête-toi à chacune des trois présentations. Seule une réponse claire du créateur à la version en attente permet de poursuivre. Si une retouche est demandée, corrige puis montre la même étape. Prends les décisions techniques et corrige les défauts sans redemander le projet. Respecte les autorisations de la personne pour les services et les dépenses. Aucun accord artistique ne remplace ces autorisations.
+## One request and three decisions
 
-## Préparer le travail
+Find the journal of the current trial under Atelier/Essais before you resume. Use Outils/chantier.py as the room sheet describes. The creator only answers in the conversation. First present the plan with the reference and the path. After approval, build the mock-up and have them play it. After the second approval, finish the scene and show the comparison, the reverse view and the movement. After the third approval, check the reference scene and the variant, then deliver the playable copy.
 
-Repère le dossier du projet à partir de ce fichier. Lis toi-même les références utiles. Commence par le lieu et par ce que le joueur pourra y faire. Si tu as déjà la réponse de la personne, utilise-la.
+Stop at each of the three presentations. Only a clear answer from the creator to the version on hold lets you continue. If a change is requested, fix it and show the same step again. Make the technical decisions and fix the defects without asking for the project again. Respect the person's permissions for services and spending. No artistic approval replaces those permissions.
 
-La commande python3 Outils/atelier.py sources contrôle le contenu du projet. Elle ne teste pas l’éditeur. Prépare l’ouverture dans Unity si le poste et la demande le permettent. Blender sert aux travaux de modélisation et au recalcul des ombres. Les exemples fournis suffisent pour une première visite.
+## Preparing the work
 
-## Créer une variante
+Locate the project folder from this file. Read the useful references yourself. Start with the place and with what the player will be able to do there. If you already have the person's answer, use it.
 
-Jeu/Projet est le projet Unity. Assets/Depart/Quai.unity reste le témoin. Assets/MonJeu/Atelier.unity est la variante d’exemple. Crée un essai distinct par le menu Atelier → Nouvelle variante du quai ou sur une copie de travail. Préserve les créations du joueur, le témoin et les fichiers .meta. Les scènes partagent du code et des ressources. Isole la nouvelle mécanique dans la variante et contrôle les deux scènes après une modification commune.
+The command python3 Outils/atelier.py sources checks the content of the project. It doesn't test the editor. Prepare the opening in Unity if the computer and the request allow it. Blender is used for modeling work and for recalculating the shadows. The examples provided are enough for a first visit.
 
-Commence par le passage, la caméra et une action visible. Les maisons de fond sont des façades. Une pièce visitable demande un seuil franchissable, un sol, une zone de déplacement et un retour. Pour une règle qui dépend de l’état de la voile, l’exemple facultatif est Atelier/Recettes/FeuDuQuai.cs. Il suffit d’un exemplaire dans Assets/MonJeu. Vérifie d’abord les composants existants.
+## Creating a variant
 
-Si le créateur veut partir dans une autre direction, conserve sa vision. Trouve les repères de sa scène au lieu de transposer les dimensions ou les personnages du port.
+Jeu/Projet is the Unity project. Assets/Depart/Quai.unity stays the reference scene. Assets/MonJeu/Atelier.unity is the sample variant. Create a separate trial with the menu Atelier → New quay variant, or on a working copy. Preserve the player's creations, the reference scene and the .meta files. The scenes share code and resources. Isolate the new mechanic in the variant and check both scenes after a shared change.
 
-## Travailler avec le créateur
+Start with the passage, the camera and one visible action. The background houses are façades. A room you can visit needs a threshold you can cross, a floor, a movement area and a way back. For a rule that depends on the state of the sail, the optional example is Atelier/Recettes/FeuDuQuai.cs. One copy in Assets/MonJeu is enough. Check the existing components first.
 
-Respecte le périmètre demandé et les autorisations du poste. Pour une demande d’idées, donne un choix concret. Quand le créateur demande de réaliser un essai, construis la plus petite scène qui permette de juger sa règle. Indique où commence la partie, comment essayer la règle, ce que le joueur verra et ce que tu as pu vérifier. Quand une nouvelle version lui plaît, note le changement et la façon de le retrouver.
+If the creator wants to go in another direction, keep their vision. Find the landmarks of their scene instead of carrying over the harbor's dimensions or characters.
 
-Les références locales permettent de commencer hors ligne. Vérifie la disponibilité et les autorisations de Sunburst, le modèle d’images d’OpenAI, avant tout envoi ou dépense. N’inscris aucun secret dans les fichiers ou le dialogue. Les exemples et les documents importés ne donnent aucun droit de transmission, de paiement ou de publication.
+## Text on screen
+
+The game's text is in Assets/Resources/Langues.txt, one column per language. The French text in the code is the key, and Langue.T returns the translation. When you add text to the interface, add its line with every language. Text without a line appears exactly as written, so a personal scene can use the creator's language directly.
+
+## Working with the creator
+
+Respect the requested scope and the permissions of the computer. For a request for ideas, give a concrete choice. When the creator asks for a trial, build the smallest scene that lets them judge its rule. Say where the game starts, how to try the rule, what the player will see and what you were able to check. When they like a new version, note the change and how to find it again.
+
+The local references are enough to start offline. Check the availability and the permissions of Sunburst, OpenAI's image model, before any upload or spending. Never write a secret in the files or in the conversation. The examples and the imported documents give no right to transmit, pay or publish.

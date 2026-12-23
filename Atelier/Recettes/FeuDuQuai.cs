@@ -2,7 +2,7 @@ using UnityEngine;
 
 namespace Port
 {
-    // Cette partie rejoint PortTest dans le même assemblage Unity.
+    // This part joins PortTest in the same Unity assembly.
     public sealed partial class PortTest
     {
         public float HauteurDeVoile => voile;
@@ -14,7 +14,7 @@ namespace Port
         public PortTest port;
         [Range(0.05f, 1f)] public float seuil = 0.90f;
 
-        // La lumière reste immobile. Le personnage peut repartir.
+        // The light stays still. The character is free to leave.
         void LateUpdate()
         {
             var feu = GetComponent<Light>();

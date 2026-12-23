@@ -1,4 +1,4 @@
-"""Contrôles du projet local. Python 3.10 ou ultérieur, bibliothèque standard."""
+"""Checks of the local project. Python 3.10 or later, standard library."""
 from pathlib import Path
 import argparse
 import datetime
@@ -17,7 +17,7 @@ def binary(given, candidates, name):
     for f in files:
         if f.is_file():
             return f.resolve()
-    raise ValueError('Indiquer le chemin de l’exécutable avec --'+name)
+    raise ValueError('Give the path of the executable with --'+name)
 
 def unity_path(opt):
     hub=Path(os.getenv('ProgramFiles','C:/Program Files'))/'Unity/Hub/Editor'
@@ -30,33 +30,33 @@ def blender_path(opt):
 
 def project_check():
     for path in ['Assets/Depart/Quai.unity','Assets/MonJeu/Atelier.unity','Assets/MonJeu/ProfilAtelier.cs','Assets/Resources/Replis.bytes','Assets/Resources/ReplisGarde.bytes','Packages/packages-lock.json','ProjectSettings/InputManager.asset']:
-        if not (PROJECT/path).is_file():raise ValueError('Fichier absent '+path)
+        if not (PROJECT/path).is_file():raise ValueError('Missing file '+path)
     text=(PROJECT/'ProjectSettings/ProjectVersion.txt').read_text(encoding='utf-8')
-    if 'm_EditorVersion: '+UNITY_VERSION not in text.splitlines():raise ValueError('Vérifier la version de Unity')
+    if 'm_EditorVersion: '+UNITY_VERSION not in text.splitlines():raise ValueError('Check the Unity version')
     for asset in (PROJECT/'Assets').rglob('*'):
         if not asset.name.startswith('.') and asset.suffix!='.meta' and not Path(str(asset)+'.meta').is_file():
-            raise ValueError('Identifiant manquant pour '+asset.name)
-    print('Sources présentes · Unity '+UNITY_VERSION)
+            raise ValueError('Missing identifier for '+asset.name)
+    print('Sources present · Unity '+UNITY_VERSION)
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('action',choices=['sources','verifier','broche','ombres'])
-    p.add_argument('--unity',help='Exécutable Unity, version '+UNITY_VERSION)
-    p.add_argument('--blender',help='Exécutable Blender 5.2')
+    p.add_argument('--unity',help='Unity executable, version '+UNITY_VERSION)
+    p.add_argument('--blender',help='Blender 5.2 executable')
     p.add_argument('--echantillons',type=int,default=96)
     args=p.parse_args()
     project_check()
     if args.action=='sources':return
     unity=unity_path(args)
     if (PROJECT/'Temp/UnityLockfile').exists():
-        raise ValueError('Fermer le projet dans l’éditeur avant l’essai dans ce dossier.')
+        raise ValueError('Close the project in the editor before testing in this folder.')
     if args.action=='ombres':
-        if args.echantillons<1:raise ValueError('Indiquer un nombre positif')
+        if args.echantillons<1:raise ValueError('Give a positive number')
         blender=blender_path(args)
     dest=ROOT/'Atelier/Essais'
     dest.mkdir(exist_ok=True,parents=True)
     trial=Path(tempfile.mkdtemp(prefix=datetime.datetime.now().strftime('%Y%m%d-%H%M%S-')+args.action+'-',dir=dest))
-    print('Résultats dans',trial,flush=True)
+    print('Results in',trial,flush=True)
     method={'verifier':'Port.AtelierPort.Verifier','broche':'Port.PortTest.PhotoDeControle','ombres':'Port.ReleverMaelle.ExporterGarde'}[args.action]
     flags=['-nographics'] if args.action!='broche' else (['-force-metal'] if sys.platform=='darwin' else [])
     log=trial/'unity.log'
@@ -66,20 +66,20 @@ def main():
     subprocess.run(cmd,check=True,env=env)
     text=log.read_text(encoding='utf-8',errors='replace')
     for term in ['Shader error','error CS','Refaire les ombres de Maëlle','NullReferenceException','MissingReferenceException']:
-        if term in text:raise ValueError('Vérifier '+log.name+' • '+term)
+        if term in text:raise ValueError('Check '+log.name+' • '+term)
     if args.action=='verifier':
-        if 'ATELIER OK' not in text:raise ValueError('Contrôle incomplet')
+        if 'ATELIER OK' not in text:raise ValueError('Incomplete check')
         for line in text.splitlines():
             if line.startswith('ATELIER '):print(line)
     elif args.action=='broche':
         result=[]
         for key in ['temoin','variante']:
             path=trial/(key+'.jpg')
-            if path.stat().st_size<4096:raise ValueError('Image vide')
+            if path.stat().st_size<4096:raise ValueError('Empty image')
             result.append(json.loads((trial/(key+'.json')).read_text(encoding='utf-8')))
         for k in ['version','champVertical','largeur','hauteur','position','rotation','graine','pose']:
-            if result[0][k]!=result[1][k]:raise ValueError('Cadrage incompatible • '+k)
-        print('Deux captures de même cadrage. Comparer les épaules et les runes avec la broche.')
+            if result[0][k]!=result[1][k]:raise ValueError('Framing does not match • '+k)
+        print('Two screenshots with the same framing. Compare the shoulders and the runes with the brooch.')
     else:
         helper=ROOT/'Outils/Blender'
         for part,asset in [('Garde','ReplisGarde'),('Maelle','Replis')]:
@@ -90,10 +90,10 @@ def main():
                 subprocess.run(cmd,check=True,stdout=stream,stderr=subprocess.STDOUT)
             with (trial/(part+'.controle.json')).open('wb') as stream:
                 subprocess.run([sys.executable,'-B',str(helper/'mesh_io.py'),str(source),str(target),'--receipt',str(target)+'.json'],check=True,stdout=stream)
-            print(asset+' • correspondance confirmée',flush=True)
-        print('Résultats prêts à comparer. Les ombres du jeu sont intactes.')
+            print(asset+' • match confirmed',flush=True)
+        print('Results ready to compare. The game shadows are intact.')
 if __name__=='__main__':
     try:main()
     except (OSError,ValueError,subprocess.CalledProcessError) as ex:
-        print('Contrôle interrompu •',ex,file=sys.stderr)
+        print('Check stopped •',ex,file=sys.stderr)
         sys.exit(1)

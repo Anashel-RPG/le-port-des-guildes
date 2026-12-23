@@ -114,7 +114,7 @@ def relief():
         for cle,base,n in table:
             f.write(struct.pack('<ii',cle,n))
             f.write(bytes(round(v*255) for v in valeurs[base:base+n]))
-    print('ATELIER Occlusion terminée',round(time.monotonic()-debut,2),'s, lumière moyenne',round(moyenne,4),'taille',args.sortie.stat().st_size,flush=True)
+    print('ATELIER Occlusion finished',round(time.monotonic()-debut,2),'s, average light',round(moyenne,4),'size',args.sortie.stat().st_size,flush=True)
     result=verify(args.volume,args.sortie)
     require(result['geometry_sha256']==fingerprint,'Geometry changed during validation')
     result.update(blender=bpy.app.version_string,device=args.calcul,samples=ombre.samples,radius=args.radius)

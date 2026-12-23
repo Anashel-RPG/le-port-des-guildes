@@ -1,4 +1,4 @@
-"""État du poste avant une séance. Lecture seule. Python 3.10 ou ultérieur, bibliothèque standard."""
+"""State of the computer before a session. Read only. Python 3.10 or later, standard library."""
 import json
 import os
 import shutil
@@ -15,7 +15,7 @@ ESPACE_PROJET = 3
 
 
 def lancer(commande, delai=30):
-    """Sortie standard de la commande, ou None si elle échoue."""
+    """Standard output of the command, or None if it fails."""
     try:
         r = subprocess.run([str(c) for c in commande], capture_output=True, text=True,
                            encoding="utf-8", errors="replace", timeout=delai, stdin=subprocess.DEVNULL)
@@ -52,7 +52,7 @@ def executable(lieu):
 
 
 def editeur(cli):
-    """Exécutable de la version attendue et son état : pret, abime ou absent."""
+    """Executable of the expected version and its state: pret (ready), abime (incomplete) or absent (missing)."""
     lieux = []
     for e in (reponse(cli, "editors", "--installed") or {}).get("items", []):
         if e.get("version") == VERSION and e.get("location"):
@@ -75,10 +75,10 @@ def editeur(cli):
 def licence(cli):
     donnees = reponse(cli, "license", "status")
     if donnees is None:
-        return "inconnue"
+        return "unknown"
     if donnees.get("active"):
         return "active"
-    return "a activer" if donnees.get("signedIn") else "connexion requise"
+    return "to activate" if donnees.get("signedIn") else "sign-in required"
 
 
 def sources():
@@ -97,14 +97,14 @@ def essais():
                 e = json.loads(fichiers[-1].read_text(encoding="utf-8"))
                 ouverts.append((fichiers[-1].stat().st_mtime, e["nom"], e["etape"], e["statut"]))
             except (ValueError, KeyError, TypeError):
-                ouverts.append((0, dossier.parent.name, "journal illisible", "à relire"))
+                ouverts.append((0, dossier.parent.name, "unreadable journal", "read it again"))
         else:
-            ouverts.append((0, dossier.parent.name, "journal vide", "à rouvrir"))
+            ouverts.append((0, dossier.parent.name, "empty journal", "reopen it"))
     return [e[1:] for e in sorted(ouverts, reverse=True)]
 
 
 def court(chemin):
-    """Chemin affiché sans le nom du compte."""
+    """Path shown without the account name."""
     return str(chemin).replace(str(Path.home()), "~", 1)
 
 
@@ -121,31 +121,31 @@ def main():
     ouvert = (PROJET / "Temp/UnityLockfile").exists()
     liste = essais()
 
-    print("Projet          ", "fichiers essentiels présents" if propre else detail)
-    print("Unity " + VERSION, {"pret": "prêt", "abime": "installation incomplète", "absent": "absent"}[etat],
+    print("Project         ", "essential files present" if propre else detail)
+    print("Unity " + VERSION, {"pret": "ready", "abime": "incomplete installation", "absent": "missing"}[etat],
           f"({court(chemin)})" if chemin else "")
-    print("Outil unity     ", court(cli) if cli else "absent")
-    print("Licence Unity   ", droit)
-    print("Espace libre    ", f"{libre} Go, {besoin} Go conseillés")
-    print("Premier import  ", "déjà fait" if importe else "à faire, quelques minutes à la première ouverture")
-    print("Projet ouvert   ", "verrou présent, vérifier si l’éditeur est ouvert" if ouvert else "non")
-    print("Essais          ", ", ".join(f"{n} ({e}, {s})" for n, e, s in liste) or "aucun")
+    print("unity tool      ", court(cli) if cli else "missing")
+    print("Unity license   ", droit)
+    print("Free space      ", f"{libre} GB, {besoin} GB recommended")
+    print("First import    ", "already done" if importe else "to do, a few minutes on first opening")
+    print("Project open    ", "lock present, check whether the editor is open" if ouvert else "no")
+    print("Trials          ", ", ".join(f"{n} ({e}, {s})" for n, e, s in liste) or "none")
 
     suite = []
     if not propre:
-        suite.append("Remettre les fichiers manquants à partir d’une copie neuve du projet.")
+        suite.append("Restore the missing files from a fresh copy of the project.")
     if etat != "pret":
         if libre < besoin:
-            suite.append("Libérer de l’espace avant l’installation.")
-        suite.append(("Réparer" if etat == "abime" else "Installer") + f" Unity {VERSION}. Voir Outils/INSTALLER.md.")
-    if droit in ("a activer", "connexion requise"):
-        suite.append("Activer la licence Unity avec la personne. Voir Outils/INSTALLER.md.")
-    elif droit == "inconnue" and etat == "pret":
-        suite.append("Confirmer la licence à la première ouverture de Unity.")
+            suite.append("Free some space before the installation.")
+        suite.append(("Repair" if etat == "abime" else "Install") + f" Unity {VERSION}. See Outils/INSTALLER.md.")
+    if droit in ("to activate", "sign-in required"):
+        suite.append("Activate the Unity license with the person. See Outils/INSTALLER.md.")
+    elif droit == "unknown" and etat == "pret":
+        suite.append("Confirm the license when Unity first opens.")
     if not suite:
-        suite.append("Reprendre l’essai le plus récent." if liste and liste[0][2] != "livre"
-                     else "Le poste est prêt. Accueillir la personne et commencer.")
-    print("\nSuite")
+        suite.append("Resume the most recent trial." if liste and liste[0][2] != "livre"
+                     else "The computer is ready. Welcome the person in their language and begin.")
+    print("\nNext")
     for i, s in enumerate(suite, 1):
         print(f"{i}. {s}")
 

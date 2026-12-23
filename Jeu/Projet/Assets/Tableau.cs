@@ -8,8 +8,9 @@ namespace Port {
         // Les pièces viennent de l'image du briefing. Elles gardent leur place et leur taille.
         const float U=1360f/1672;
         readonly Texture2D barre=Resources.Load<Texture2D>("HudBarre"),plan=Resources.Load<Texture2D>("HudPlan"),anneau=Resources.Load<Texture2D>("HudAnneau"),
-            gauche=Resources.Load<Texture2D>("HudGauche"),quete=Resources.Load<Texture2D>("HudQuete"),queteFinie=Resources.Load<Texture2D>("HudQueteFinie"),
+            gauche=Resources.Load<Texture2D>("HudGauche"),
             fleche=Resources.Load<Texture2D>("HudFleche"),marteau=Resources.Load<Texture2D>("HudMarteau");
+        Texture2D quete,queteFinie;
         // Bords des huit cases dans la gravure, large de 1664 pixels.
         static readonly int[] cases={66,262,274,452,466,643,656,833,846,1024,1036,1214,1226,1404,1416,1594};
         static readonly int[] actions={2,3,70,16,71,8,14,9};
@@ -72,7 +73,7 @@ namespace Port {
                 }
                 if(GUI.Button(r,GUIContent.none,GUIStyle.none))action=actions[i];
             }
-            string aide=survol>=0?(survol+1)+"   "+NomCase(survol,mode,vuePort,lever,muet):
+            string aide=survol>=0?(survol+1)+"   "+Langue.T(NomCase(survol,mode,vuePort,lever,muet)):
                 mode==Vue.Construction?"Clic gauche   Poser       Clic droit   Retirer       Échap   Revenir au quai":null;
             if(aide!=null){
                 float l=survol>=0?270:620;

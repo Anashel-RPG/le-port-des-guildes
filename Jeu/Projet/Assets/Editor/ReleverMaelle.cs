@@ -12,7 +12,7 @@ namespace Port {
             string cible=Path.Combine(sortie,garde?"Garde.bin":"Maelle.bin");
             if(File.Exists(cible))throw new IOException("Choisir un nouveau dossier de sortie");
             PortTest.Geometrie(cible,garde);
-            Debug.Log("Export des pièces de Maëlle terminé");
+            Debug.Log("Maëlle's pieces exported");
         }
     }
 }

@@ -150,7 +150,9 @@ namespace Port {
             if(Input.GetKeyDown(KeyCode.F10))StartCoroutine(Photo());
             if(Input.GetKeyDown(KeyCode.M))Action(8);
             if(phase!=Phase.Jeu){
-                bool jouer=Input.GetMouseButtonDown(0)||Input.GetKeyDown(KeyCode.Return)||
+                bool clicTitre=Input.GetMouseButtonDown(0);
+                if(ToucherLangues(clicTitre))clicTitre=false;
+                bool jouer=clicTitre||Input.GetKeyDown(KeyCode.Return)||
                            Input.GetKeyDown(KeyCode.KeypadEnter)||Input.GetKeyDown(KeyCode.Space);
                 Ouverture(dt,jouer,Input.GetKeyDown(KeyCode.Escape));
                 return;
@@ -370,6 +372,7 @@ namespace Port {
             if(tenue)rade.patine.FoyerTenue=V.Distance(pos,centre)-.09f;
         }
         void OnGUI(){
+            if(phase==Phase.Titre&&hud!=null)hud.ChoisirLangue(CentreTitre,Panneau.LangueSous(Input.mousePosition,CentreTitre));
             if(phase!=Phase.Jeu||!montrer||hud==null)return;
             RenseignerTableau();
             Action(hud.Dessiner(etat.Mode,maelle.garde,parure,salon,coupe,nuance,etat.Teinte,cibleTenue>.5f,yeux,vuePort,couches,AuTreuil,lever,voile,signal,corps.position.z,averse,soir,muet,stats?RoundToInt(frequence):-1));

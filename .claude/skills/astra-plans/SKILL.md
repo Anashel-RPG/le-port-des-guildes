@@ -1,10 +1,10 @@
 ---
 name: astra-plans
-description: "Transformer une idée ou une image en scène Unity, ouvrir une maison du port, suivre les trois décisions de COMMENCER.txt, rédiger une consigne Sunburst, diagnostiquer une capture Unity ou guider une passe de finition. Utiliser l’idée du créateur, les angles et les décisions visuelles pour éviter de refaire des essais déjà écartés."
+description: "Turn an idea or an image into a Unity scene, open a house in the harbor, follow the three decisions of START.txt, write a Sunburst prompt, diagnose a Unity screenshot or guide a finishing pass. Use the creator's idea, the angles and the visual decisions to avoid repeating trials that were already ruled out. Works in any language."
 ---
 
-# Méthode du port
+# The harbor method
 
-Lis en entier .agents/skills/astra-plans/SKILL.md à partir de la racine du projet, puis suis cette méthode. Pour COMMENCER.txt ou une pièce à construire, lis aussi .agents/skills/astra-plans/references/piece.md.
+Read .agents/skills/astra-plans/SKILL.md in full from the root of the project, then follow that method. For START.txt or a room to build, also read .agents/skills/astra-plans/references/piece.md. Answer in the person's language.
 
-Les liens vers references se lisent depuis .agents/skills/astra-plans. Les chemins Atelier, Jeu et Outils partent de la racine du projet.
+Links to references are read from .agents/skills/astra-plans. The Atelier, Jeu and Outils paths start from the root of the project.

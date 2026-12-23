@@ -1,4 +1,4 @@
-"""Journal local d’un essai. L’assistant consigne les décisions reçues dans le dialogue."""
+"""Local journal of a trial. The assistant records the decisions received in the conversation."""
 import argparse
 import hashlib
 import json
@@ -31,13 +31,13 @@ def evidence(directory, stage, pairs):
     result = {}
     for pair in pairs:
         key, sep, rel = pair.partition("=")
-        require(sep and key in NEEDED[stage] and key not in result, "Pièce inconnue ou répétée.")
+        require(sep and key in NEEDED[stage] and key not in result, "Unknown or repeated piece.")
         path = (directory / rel).resolve()
         require(not Path(rel).is_absolute() and path.is_relative_to(directory)
                 and not path.is_relative_to(directory / "journal")
-                and path.is_file() and path.stat().st_size, "Pièce absente ou hors de l’essai.")
+                and path.is_file() and path.stat().st_size, "Piece missing or outside the trial.")
         result[key] = dict(fichier=path.relative_to(directory).as_posix(), sha256=fingerprint(path))
-    require(set(result) == set(NEEDED[stage]), "Pièces attendues " + ", ".join(NEEDED[stage]))
+    require(set(result) == set(NEEDED[stage]), "Expected pieces " + ", ".join(NEEDED[stage]))
     return result
 
 def main():
@@ -47,52 +47,52 @@ def main():
         p = cmds.add_parser(action)
         p.add_argument("nom")
         if action != "etat":
-            p.add_argument("--note", required=True, help="Idée, observations ou réponse reçue")
+            p.add_argument("--note", required=True, help="Idea, observations or answer received")
         if action not in ("ouvrir", "etat"):
             p.add_argument("--revision", required=True, type=int)
         if action == "repondre":
             p.add_argument("--decision", required=True, choices=("valider", "corriger"))
         if action in ("montrer", "livrer"):
-            p.add_argument("--piece", action="append", required=True, metavar="role=fichier")
+            p.add_argument("--piece", action="append", required=True, metavar="role=file")
     a = cli.parse_args()
     require(re.fullmatch("[a-z][a-z0-9-]{0,55}", a.nom) and
-            not re.fullmatch("con|prn|aux|nul|com[0-9]|lpt[0-9]", a.nom), "Nom d’essai invalide.")
+            not re.fullmatch("con|prn|aux|nul|com[0-9]|lpt[0-9]", a.nom), "Invalid trial name.")
     folder = BASE / a.nom
     journal = folder / "journal"
-    require(journal.resolve() == journal, "Le journal doit rester dans l’essai.")
+    require(journal.resolve() == journal, "The journal must stay inside the trial.")
     files = sorted(journal.glob("*.json"))
     op = a.operation
     if op == "ouvrir":
-        require(not folder.exists() or (journal.is_dir() and not files), "Essai existant. Consulter etat.")
+        require(not folder.exists() or (journal.is_dir() and not files), "This trial exists. Run etat.")
         journal.mkdir(parents=True, exist_ok=True)
         state = dict(nom=a.nom, revision=0, etape="plan", statut="preparer")
     else:
-        require(files, "Journal vide. Relancer ouvrir avec le même nom.")
-        require(files[-1].name == f"{len(files):06d}.json", "Journal incomplet.")
+        require(files, "Empty journal. Run ouvrir again with the same name.")
+        require(files[-1].name == f"{len(files):06d}.json", "Incomplete journal.")
         try:
             state = json.loads(files[-1].read_text(encoding="utf-8"))
         except ValueError:
             state = None
         require(isinstance(state, dict) and {"nom", "revision", "etape", "statut"} <= state.keys(),
-                "Journal illisible : " + files[-1].name + ". Conserver ce fichier et relire le précédent.")
-        require(state["nom"] == a.nom and state["revision"] == len(files), "Journal incohérent.")
+                "Unreadable journal: " + files[-1].name + ". Keep this file and read the previous one.")
+        require(state["nom"] == a.nom and state["revision"] == len(files), "Inconsistent journal.")
     stage = state["etape"]
     if op != "etat":
-        require(a.note.strip(), "Note vide.")
+        require(a.note.strip(), "Empty note.")
         if op != "ouvrir":
-            require(state["revision"] == a.revision, "Révision périmée. Consulter etat.")
+            require(state["revision"] == a.revision, "Outdated revision. Run etat.")
         status = state["statut"]
         if op in ("montrer", "livrer"):
             require(status == "preparer" and (op == "livrer") == (stage == "livraison"),
-                    "Étape incompatible ou réponse attendue.")
+                    "Wrong step, or an answer is expected.")
             state["pieces"] = evidence(folder, stage, a.piece)
             state["statut"] = "livre" if op == "livrer" else "attendre"
         if op == "repondre":
-            require(status == "attendre", "Aucune proposition en attente.")
+            require(status == "attendre", "No proposal is waiting.")
             if a.decision == "valider":
                 pieces = state["pieces"]
                 check = evidence(folder, stage, [k+"="+v["fichier"] for k,v in pieces.items()])
-                require(check == pieces, "Présentation modifiée. Présenter la correction.")
+                require(check == pieces, "The presentation has changed. Present the corrected version.")
                 state["etape"] = PHASES[PHASES.index(stage)+1]
             state["statut"] = "preparer"
             state.pop("pieces")

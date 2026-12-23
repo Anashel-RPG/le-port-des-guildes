@@ -1,23 +1,23 @@
-# Choisir le plan qui répond à la question
+# Choosing the shot that answers the question
 
-## Exemple du treuil
+## Example of the winch
 
-Le créateur souhaite guider le regard vers la manivelle sans afficher de flèche. Le quai actuel, les dimensions du treuil et le déplacement restent fixes.
+The creator wants to guide the eye to the crank without showing an arrow. The current quay, the dimensions of the winch and the movement stay fixed.
 
-| Plan | Ce que le joueur apprend | Ce qui peut tromper | Première preuve |
+| Shot | What the player learns | What can mislead | First proof |
 |---|---|---|---|
-| Arrivée oblique, caméra haute derrière Maëlle | Le chemin de la place au treuil | Une vue trop haute masque les attaches | Regard rapide sur une silhouette en réduction |
-| Trois quarts bas depuis le bord du quai | La corde passe réellement dans le treuil | Une belle ombre cache une corde flottante | Vue opposée à hauteur du moyeu |
-| Caméra à l’épaule en course | Le treuil se reconnaît avant la fin du trajet | La cape ou le personnage peut le masquer | Trois secondes de déplacement en vue normale |
+| Oblique arrival, high camera behind Maëlle | The way from the square to the winch | A view that is too high hides the attachments | Quick look at a reduced silhouette |
+| Low three-quarter from the edge of the quay | The rope really passes through the winch | A nice shadow hides a floating rope | Opposite view at hub height |
+| Shoulder camera while running | The winch is recognized before the end of the path | The cape or the character can hide it | Three seconds of movement in normal view |
 
-Pour tester la lisibilité en jeu, choisir la course. Pour un problème d’assemblage, commencer par le trois quarts. Pour la silhouette, examiner d’abord une capture brute. Quand un plan est fixé, changer de question avant de changer de caméra.
+To test readability in play, choose the run. For an assembly problem, start with the three-quarter view. For the silhouette, look at a raw screenshot first. When a shot is fixed, change the question before you change the camera.
 
-## Exemple prêt à adapter
+## Example ready to adapt
 
-Image 1, direction peinte de référence. Image 2, capture brute du quai qui fixe le cadrage. Rends une seule reprise de l’image 2, au même format. Préserve l’horizon, les contours, la focale, la posture, la distance de jeu et le point d’attache. Guide le regard par le contraste entre le métal patiné de la manivelle et le chanvre. Garde l’ombre sous le moyeu courte et liée au bois. Laisse la trajectoire dégagée. Garde la scène sans texte ni interface. N’ajoute aucun accessoire.
+Image 1, painted reference for the direction. Image 2, raw screenshot of the quay that fixes the framing. Return a single reworking of image 2, in the same format. Preserve the horizon, the outlines, the focal length, the posture, the playing distance and the attachment point. Guide the eye through the contrast between the weathered metal of the crank and the hemp. Keep the shadow under the hub short and tied to the wood. Leave the path clear. Keep the scene without text or interface. Add no accessory.
 
-Si la cible déplace la corde, utiliser sa palette comme référence et conserver l’attache réelle. Une vue de recherche ne fait pas foi pour une cote. Examiner l’angle opposé dans Unity avant de détailler davantage.
+If the target moves the rope, use its palette as a reference and keep the real attachment. A study view is not authoritative for a dimension. Examine the opposite angle in Unity before adding more detail.
 
-## Contrat pour une planche de personnage
+## Contract for a character sheet
 
-Conserver masse des cheveux, âge apparent, regard et expression. Isoler le profil de la mâchoire, le volume du chignon ou la jonction du col. Demander un angle par image seulement si le profil en jeu ne suffit pas. Comparer la silhouette à l’échelle du joueur, puis seulement en gros plan.
+Keep the mass of the hair, the apparent age, the gaze and the expression. Isolate the profile of the jaw, the volume of the bun or the junction of the collar. Ask for one angle per image only if the in-game profile isn't enough. Compare the silhouette at the player's scale first, and in close-up afterward.

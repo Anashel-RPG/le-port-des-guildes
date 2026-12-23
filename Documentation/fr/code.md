@@ -1,10 +1,10 @@
 # Comprendre le code
 
-<p><img src="Images/port.jpg" alt="Le port des guildes vu de la mer" width="100%"></p>
+<p><img src="../Images/port.jpg" alt="Le port des guildes vu de la mer" width="100%"></p>
 
 Ce guide s’adresse aux personnes qui veulent modifier le port elles-mêmes. Avec un assistant, tu peux t’en passer et décrire simplement le changement que tu veux.
 
-[Retour à l’accueil](../README.md)
+[Retour à l’accueil](README.md)
 
 ## Une scène construite au lancement
 
@@ -30,14 +30,19 @@ Les scripts sont dans **Jeu/Projet/Assets**. Leurs mesures sont en mètres, sauf
 | Les actions de la barre et le trajet vers le treuil | Conduite.cs |
 | La garde-robe et les autres panneaux | Panneau.cs |
 | Les sons | Sons.cs |
+| Les textes du jeu et leurs traductions | Langue.cs, Resources/Langues.txt |
 
 ## Travailler sans abîmer l’original
 
-**Assets/Depart/Quai.unity** est la scène témoin. Garde-la intacte pour pouvoir comparer. Crée la tienne avec le menu **Atelier → Nouvelle variante du quai**. Elle sera rangée dans **Assets/MonJeu**.
+**Assets/Depart/Quai.unity** est la scène témoin. Garde-la intacte pour pouvoir comparer. Crée la tienne avec le menu **Atelier → New quay variant**. Elle sera rangée dans **Assets/MonJeu**.
 
 Les deux scènes partagent les mêmes scripts. Après avoir modifié un script commun, essaie aussi la scène témoin. Garde chaque fichier .meta à côté de son fichier, parce que Unity s’en sert pour retrouver les ressources.
 
-La recette [FeuDuQuai.cs](../Atelier/Recettes/FeuDuQuai.cs) montre une petite règle complète, avec une lanterne qui dépend de la voile.
+La recette [FeuDuQuai.cs](../../Atelier/Recettes/FeuDuQuai.cs) montre une petite règle complète, avec une lanterne qui dépend de la voile.
+
+## Ajouter ou corriger une langue
+
+Le fichier **Resources/Langues.txt** contient une colonne par langue. La colonne fr sert de clé. Une nouvelle langue demande une colonne de plus dans ce fichier et une entrée dans Langue.cs. Le titre et l’objectif sont des images, rangées dans **Resources/Langues**.
 
 ## Vérifier le projet
 
@@ -50,7 +55,7 @@ Ferme le projet dans Unity et lance ces commandes depuis la racine du dossier. S
 | `python3 Outils/atelier.py verifier` | Les deux scènes dans Unity |
 | `python3 Outils/atelier.py broche` | Le rendu de la gemme |
 
-La [fiche Blender](../Outils/BLENDER.md) explique comment recalculer les ombres après une modification des volumes.
+La [fiche Blender](../../Outils/BLENDER.md) explique comment recalculer les ombres après une modification des volumes.
 
 ## Fabriquer une application
 

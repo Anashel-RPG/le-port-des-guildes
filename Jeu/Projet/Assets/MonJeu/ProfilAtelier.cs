@@ -6,11 +6,11 @@ namespace Port {
     [DisallowMultipleComponent]
     [RequireComponent(typeof(PortTest))]
     public sealed class ProfilAtelier : MonoBehaviour {
-        [Tooltip("Teinte du premier choix de gemme, sur la broche et les épaules.")]
+        [Tooltip("Color of the first gem choice, on the brooch and the shoulders.")]
         [ColorUsage(false)] public Color32 pierre = new Color32(245, 156, 44, 255);
-        [Tooltip("Libellé du premier choix dans la garde-robe.")]
+        [Tooltip("Name of the first choice in the wardrobe. A name found in Langues.txt is translated.")]
         public string nomGemme = "Ambre";
-        [Tooltip("Longueur du trajet en mètres qui déclenche la course lors du clic.")]
+        [Tooltip("Path length in meters that makes the character run after a click.")]
         [Range(1f,8f)] public float distanceCourse = 3f;
         internal int Couleur => (pierre.r<<16) | (pierre.g<<8) | pierre.b;
         internal string Nom => string.IsNullOrWhiteSpace(nomGemme) ? "Pierre" : nomGemme.Trim();

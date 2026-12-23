@@ -1,0 +1,89 @@
+fr	en	es	pt	de	ko	ja	zh
+Garde-robe	Wardrobe	Vestuario	Guarda-roupa	Garderobe	옷장	衣装	衣橱
+Construction	Building	Construcción	Construção	Bauen	건설	建築	建造
+Quitter la construction	Stop building	Salir de la construcción	Sair da construção	Bauen beenden	건설 끝내기	建築をやめる	退出建造
+Aller au treuil	Go to the winch	Ir al cabrestante	Ir ao guincho	Zur Winde gehen	윈치로 가기	ウインチへ行く	前往绞盘
+Visiter les détails du port	Tour the harbor details	Recorrer los detalles del puerto	Ver os detalhes do porto	Details des Hafens ansehen	항구 구석구석 보기	港の細部を見る	参观港口细节
+Affaler la voile	Lower the sail	Arriar la vela	Baixar a vela	Segel einholen	돛 내리기	帆を下ろす	降帆
+Hisser la voile	Raise the sail	Izar la vela	Içar a vela	Segel setzen	돛 올리기	帆を上げる	升帆
+Remettre le son	Turn the sound on	Activar el sonido	Ligar o som	Ton einschalten	소리 켜기	音を出す	打开声音
+Couper le son	Turn the sound off	Quitar el sonido	Desligar o som	Ton ausschalten	소리 끄기	音を消す	关闭声音
+Voir le marché	See the market	Ver el mercado	Ver o mercado	Markt ansehen	시장 보기	市場を見る	查看集市
+Revenir à Maëlle	Back to Maëlle	Volver con Maëlle	Voltar para Maëlle	Zurück zu Maëlle	Maëlle에게 돌아가기	Maëlleに戻る	回到 Maëlle
+Voir la rade	See the bay	Ver la bahía	Ver a baía	Bucht ansehen	만 전경 보기	入り江を見る	查看海湾
+Clic gauche   Poser       Clic droit   Retirer       Échap   Revenir au quai	Left click   Place       Right click   Remove       Esc   Back to the quay	Clic izquierdo   Colocar       Clic derecho   Quitar       Esc   Volver al muelle	Clique esquerdo   Colocar       Clique direito   Retirar       Esc   Voltar ao cais	Linksklick   Setzen       Rechtsklick   Entfernen       Esc   Zurück zum Kai	왼쪽 클릭   놓기       오른쪽 클릭   치우기       Esc   부두로 돌아가기	左クリック   置く       右クリック   取り除く       Esc   埠頭に戻る	左键   放置       右键   移除       Esc   返回码头
+Les primeurs	The produce stall	La frutería	A banca de frutas	Der Obststand	과일 가게	青果の屋台	果蔬摊
+Vue du dessus	View from above	Vista desde arriba	Vista de cima	Blick von oben	위에서 본 모습	上からの眺め	俯视图
+Les devantures	The shopfronts	Los escaparates	As fachadas das lojas	Die Ladenfronten	가게 앞	店先	店铺门面
+Trois-quarts	Three-quarter view	Vista en tres cuartos	Vista em três quartos	Schrägansicht	비스듬히 본 모습	斜めからの眺め	斜侧视图
+La rade	The bay	La bahía	A baía	Die Bucht	만 전경	入り江	海湾
+images/s	fps	fps	fps	fps	fps	fps	fps
+Fin de visite	End of tour	Fin del recorrido	Fim da visita	Rundgang beenden	둘러보기 끝내기	見学を終える	结束参观
+Vue suivante	Next view	Vista siguiente	Próxima vista	Nächste Ansicht	다음 장면	次の眺め	下一视角
+Molette   Zoomer       P   Pluie       L   Couchant       F1   Interface	Wheel   Zoom       P   Rain       L   Sunset       F1   Interface	Rueda   Zoom       P   Lluvia       L   Atardecer       F1   Interfaz	Roda   Zoom       P   Chuva       L   Pôr do sol       F1   Interface	Mausrad   Zoom       P   Regen       L   Abendlicht       F1   Anzeige	휠   확대/축소       P   비       L   노을       F1   화면 표시	ホイール   ズーム       P   雨       L   夕暮れ       F1   画面表示	滚轮   缩放       P   下雨       L   日落       F1   界面
+Clic droit   Pivoter       Molette   Zoomer       P   Pluie       L   Couchant	Right click   Turn       Wheel   Zoom       P   Rain       L   Sunset	Clic derecho   Girar       Rueda   Zoom       P   Lluvia       L   Atardecer	Clique direito   Girar       Roda   Zoom       P   Chuva       L   Pôr do sol	Rechtsklick   Drehen       Mausrad   Zoom       P   Regen       L   Abendlicht	오른쪽 클릭   회전       휠   확대/축소       P   비       L   노을	右クリック   回転       ホイール   ズーム       P   雨       L   夕暮れ	右键   旋转       滚轮   缩放       P   下雨       L   日落
+Clic droit   Pivoter       Molette   Zoomer       Échap   Retour	Right click   Turn       Wheel   Zoom       Esc   Back	Clic derecho   Girar       Rueda   Zoom       Esc   Volver	Clique direito   Girar       Roda   Zoom       Esc   Voltar	Rechtsklick   Drehen       Mausrad   Zoom       Esc   Zurück	오른쪽 클릭   회전       휠   확대/축소       Esc   돌아가기	右クリック   回転       ホイール   ズーム       Esc   戻る	右键   旋转       滚轮   缩放       Esc   返回
+Revenir au quai	Back to the quay	Volver al muelle	Voltar ao cais	Zurück zum Kai	부두로 돌아가기	埠頭に戻る	返回码头
+Couleurs du modèle	Model colors	Colores del modelo	Cores do modelo	Modellfarben	모델 색상	モデルの色	模型颜色
+Matières Sunburst	Sunburst materials	Materiales Sunburst	Materiais Sunburst	Sunburst-Materialien	Sunburst 재질	Sunburstの素材	Sunburst 材质
+Matières et projections	Materials and projections	Materiales y proyecciones	Materiais e projeções	Materialien und Projektionen	재질과 투영	素材と投影	材质与投影
+Coiffure	Hairstyle	Peinado	Penteado	Frisur	머리 모양	髪型	发型
+D’origine	Original	Original	Original	Original	원래대로	元に戻す	恢复原样
+Couleur	Color	Color	Cor	Farbe	색상	色	颜色
+Flèches pour changer la couleur	Arrow keys change the color	Las flechas cambian el color	As setas mudam a cor	Pfeiltasten ändern die Farbe	화살표 키로 색상 바꾸기	矢印キーで色を変える	用方向键更换颜色
+Visage	Face	Rostro	Rosto	Gesicht	얼굴	顔	面部
+Nuque	Back of head	Nuca	Nuca	Hinterkopf	뒷머리	後ろ姿	脑后
+En pied	Full length	Cuerpo entero	Corpo inteiro	Ganze Figur	전신	全身	全身
+Tenue de route	Travel outfit	Ropa de viaje	Traje de viagem	Reisekleidung	여행복	旅装	旅行装
+Revêtir l’armure	Put on the armor	Ponerse la armadura	Vestir a armadura	Rüstung anlegen	갑옷 입기	鎧を着る	穿上盔甲
+Cape et col	Cape and collar	Capa y cuello	Capa e gola	Umhang und Kragen	망토와 깃	マントと襟	披风与衣领
+Col et tabard	Collar and tabard	Cuello y tabardo	Gola e tabardo	Kragen und Wappenrock	깃과 겉옷	襟とタバード	衣领与罩衣
+Rouge garance	Madder red	Rojo granza	Vermelho garança	Krapprot	꼭두서니 빨강	茜色	茜草红
+Bleu paon	Peacock blue	Azul pavo real	Azul-pavão	Pfauenblau	공작 파랑	孔雀青	孔雀蓝
+Safran	Saffron	Azafrán	Açafrão	Safran	사프란 노랑	サフラン	藏红花黄
+Flèches pour choisir la teinte	Arrow keys choose the shade	Las flechas eligen el tono	As setas escolhem o tom	Pfeiltasten wählen den Farbton	화살표 키로 색조 고르기	矢印キーで色合いを選ぶ	用方向键选择色调
+Voir la silhouette	See the full figure	Ver la silueta	Ver a silhueta	Ganze Figur zeigen	전신 보기	全身を見る	查看全身
+Voir le visage	See the face	Ver el rostro	Ver o rosto	Gesicht zeigen	얼굴 보기	顔を見る	查看面部
+Retour à la tenue	Back to the outfit	Volver a la ropa	Voltar ao traje	Zurück zur Kleidung	의상으로 돌아가기	衣装に戻る	返回服装
+Coiffure et couleur	Hairstyle and color	Peinado y color	Penteado e cor	Frisur und Farbe	머리 모양과 색상	髪型と色	发型与颜色
+Métal	Metal	Metal	Metal	Metall	금속	金属	金属
+Gemme	Gem	Gema	Gema	Edelstein	보석	宝石	宝石
+Rune	Rune	Runa	Runa	Rune	룬	ルーン	符文
+Breloque	Charm	Dije	Pingente	Anhänger	장식	チャーム	挂饰
+Cape	Cape	Capa	Capa	Umhang	망토	マント	披风
+Acier bleui	Blued steel	Acero azulado	Aço azulado	Gebläuter Stahl	푸른 강철	青焼きの鋼	烤蓝钢
+Argent	Silver	Plata	Prata	Silber	은색	銀	银色
+Obsidienne	Obsidian	Obsidiana	Obsidiana	Obsidian	흑요석	黒曜石	黑曜石
+Cuivre	Copper	Cobre	Cobre	Kupfer	구릿빛	銅	铜色
+Turquoise	Turquoise	Turquesa	Turquesa	Türkis	터키석	ターコイズ	绿松石
+Ambre	Amber	Ámbar	Âmbar	Bernstein	호박	琥珀	琥珀
+Pierre	Stone	Piedra	Pedra	Stein	보석	石	宝石
+Grenat	Garnet	Granate	Granada	Granat	석류석	ガーネット	石榴石
+Améthyste	Amethyst	Amatista	Ametista	Amethyst	자수정	アメジスト	紫水晶
+Émeraude	Emerald	Esmeralda	Esmeralda	Smaragd	에메랄드	エメラルド	祖母绿
+Étoile	Star	Estrella	Estrela	Stern	별	星	星辰
+Marée	Tide	Marea	Maré	Gezeiten	물결	潮	潮汐
+Flamme	Flame	Llama	Chama	Flamme	불꽃	炎	火焰
+Aucune	None	Ninguna	Nenhuma	Keine	없음	なし	无
+Boussole	Compass	Brújula	Bússola	Kompass	나침반	羅針盤	罗盘
+Clé	Key	Llave	Chave	Schlüssel	열쇠	鍵	钥匙
+Ancre	Anchor	Ancla	Âncora	Anker	닻	錨	船锚
+Boucles libres	Loose curls	Rizos sueltos	Cachos soltos	Offene Locken	풀어 내린 곱슬머리	ゆるい巻き髪	散落卷发
+Couronne tressée	Braided crown	Corona trenzada	Coroa trançada	Flechtkranz	땋은 왕관 머리	編み込みクラウン	编发花冠
+Chignon haut	High bun	Moño alto	Coque alto	Hoher Dutt	높이 올린 머리	高めのお団子	高发髻
+Châtain	Chestnut	Castaño	Castanho	Kastanienbraun	밤색	栗色	栗色
+Blé doré	Golden wheat	Trigo dorado	Trigo dourado	Goldblond	황금 밀색	小麦色	金麦色
+Ébène	Ebony	Ébano	Ébano	Ebenholz	흑단색	黒檀色	乌木色
+Les pavés	The cobblestones	Los adoquines	O calçamento	Das Pflaster	포석	石畳	石板路
+Le seuil	The doorstep	El umbral	A soleira	Die Türschwelle	문턱	戸口	门槛
+Les pentures	The door hinges	Los herrajes	As ferragens	Die Türbänder	문 경첩	扉の蝶番	门铰链
+Les toits	The rooftops	Los tejados	Os telhados	Die Dächer	지붕	屋根	屋顶
+La bannière	The banner	El estandarte	O estandarte	Das Banner	깃발	旗	旗帜
+Les amarres	The mooring lines	Las amarras	As amarras	Die Festmacher	계류 밧줄	もやい綱	系船缆绳
+La cale	The slipway	La rampa	A rampa	Die Slipanlage	경사 선착장	船揚場	下水坡道
+Le large	The open sea	Mar abierto	Mar aberto	Das offene Meer	먼바다	沖合	远海
+Les jardinières	The window boxes	Las jardineras	As floreiras	Die Blumenkästen	창가 화분	窓辺の花箱	窗台花箱
+Les tuiles	The roof tiles	Las tejas	As telhas	Die Dachziegel	기와	屋根瓦	屋瓦
+Le château	The castle	El castillo	O castelo	Die Burg	성	城	城堡
+The Vanguard	The Vanguard	La vanguardia	A vanguarda	Die Vorhut	선봉대	先鋒	先锋
+The Messenger	The Messenger	La mensajera	A mensageira	Die Botin	전령	伝令	信使
